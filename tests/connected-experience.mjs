@@ -57,3 +57,43 @@ assert.ok(read('index.html').indexOf('Find my ecoregion</button><a class="explor
 for(const [key,entries] of Object.entries(guide.treeSites||{})){for(const id of Object.keys(entries)){assert.ok(guide.regions[key].plants.includes(id));assert.ok(guide.photos[guide.species[id][1]]);assert.ok(guide.planning[id].sources.length);assert.ok(entries[id].length>40);}}
 for(const key of ['2.2.1','2.2.2','2.2.6'])assert.equal(guide.treeSites?.[key],undefined,'Do not add trees to naturally treeless regions');
 console.log('Passed habitat-only browsing, retired-filter removal, footer cleanup, action order and sourced tree recommendation coverage.');
+
+assert.match(page, /data-open-saved-plants[^>]*>Saved plants \(0\)/);
+const savedButton={textContent:''};
+const saveButton={dataset:{savePlant:'swampMilkweed'},textContent:'',setAttribute(key,value){this[key]=value;}};
+context.document.querySelectorAll=selector=>selector==='[data-open-saved-plants]'?[savedButton]:[saveButton];
+memory.delete('nativeplantmaps-shopping-v1');
+assert.equal(context.setPlantSaved('swampMilkweed',true),true);
+assert.deepEqual([...context.shoppingList()],['swampMilkweed']);
+assert.equal(savedButton.textContent,'Saved plants (1)');
+assert.equal(saveButton['aria-pressed'],'true');
+assert.match(context.renderShoppingList(),/Swamp milkweed/);
+assert.equal(context.setPlantSaved('swampMilkweed',false),true);
+assert.match(context.renderShoppingList(),/No saved plants yet/);
+let locate;
+const dialog=node('community-dialog');
+dialog.showModal=()=>{dialog.open=true;};
+dialog.close=()=>{dialog.open=false;};
+node('map-workspace').focus=()=>{};
+context.revealSearchMap=()=>{node('map-workspace').shown=true;};
+context.selectVendor=(id,options)=>{locate={id,options};};
+const mapButton={dataset:{mapGrower:'both'},addEventListener(_event,handler){this.activate=handler;}};
+node('community-dialog-body').querySelectorAll=()=>[mapButton];
+base=[
+  {id:'both',name:'Map and website Nursery',area:'Example town',state:'WI',lat:43,lng:-89,website:'https://example.org/nursery',websiteStatus:'verified'},
+  {id:'map-only',name:'Map-only Nursery',area:'Example town',state:'WI',lat:43,lng:-89},
+  {id:'website-only',name:'Website-only Nursery',area:'Example town',state:'WI',website:'https://example.org/shop',websiteStatus:'verified'},
+];
+context.findPlantGrowers('swampMilkweed');
+const growers=node('community-dialog-body').innerHTML;
+assert.match(growers,/data-map-grower="both"/);
+assert.match(growers,/data-map-grower="map-only"/);
+assert.doesNotMatch(growers,/data-map-grower="website-only"/);
+assert.match(growers,/class="plant-dialog-button" href="https:\/\/example.org\/nursery"/);
+assert.equal(dialog.open,true);
+mapButton.activate();
+assert.equal(dialog.open,false);
+assert.equal(node('map-workspace').shown,true);
+assert.equal(locate.id,'both');
+assert.equal(locate.options.locateOnMap,true);
+console.log('Passed saved plant storage, count updates, and separate map and website actions for growers.');
