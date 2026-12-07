@@ -62,6 +62,14 @@ assert.equal(context.window.scrollY,203,'Sidebar selection preserves the page vi
 assert.equal(node('cards').innerHTML,stableMarkup,'Selecting another visible card must preserve card and image DOM');
 assert.ok(flyOptions.duration>=1100 && flyOptions.duration<=2600);assert.equal(flyOptions.minZoom,4,'Long-distance flights should pull back before moving across the map');
 assert.equal(flyOptions.zoom,12);
+context.clusterFocusIds=['vendor-16'];context.clusterFocusCount=1;
+context.selectVendor('vendor-110',{locateOnMap:true});
+assert.equal(context.clusterFocusIds,null);
+assert.equal(context.selectedId,'vendor-110');
+assert.equal(context.currentPage,3);
+assert.match(popupHtml,/Nursery 110/);
+context.selectVendor('vendor-110',{locateOnMap:true});
+assert.equal(context.selectedId,'vendor-110','Locating a grower twice keeps it selected');
 const before=context.selectedId;pin('missing');assert.equal(context.selectedId,before);
 context.window.accessMap=null;context.selectVendor('vendor-70',{fromMap:true,confirmed:true});assert.equal(context.selectedId,'vendor-70');assert.equal(context.currentPage,2);
 console.log('Passed: actual map pin handler opens and reveals the correct paginated sidebar card, repeated clicks stay open, cluster transitions work, ecoregion popups close, sidebar toggle and fallback selection remain supported.');

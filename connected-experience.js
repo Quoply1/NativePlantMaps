@@ -92,21 +92,102 @@ function plantTraits(id){
 }
 function matchesPlantFilters(id){const t=plantTraits(id);return (!plantFilters.light||t.light.includes(plantFilters.light))&&(!plantFilters.moisture||t.moisture.includes(plantFilters.moisture))&&(!plantFilters.planttype||t.type===plantFilters.planttype)&&(!plantFilters.wildlife||({pollinators:/\bbees?\b|butterfl|hummingbird|pollinators|pollinating insects|flower flies/,birds:/\bbirds?\b|hummingbird/,host:/caterpillar|\bhost\b/})[plantFilters.wildlife].test(t.note));}
 function shoppingList(){try{const ids=JSON.parse(localStorage.getItem(shoppingKey)||'[]');return Array.isArray(ids)?ids.filter(id=>guideData.species[id]):[];}catch{return [];}}
-function renderPlantFilterControls(){return '<details id="shopping-list"><summary>Saved plants ('+shoppingList().length+')</summary>'+renderShoppingList()+'</details><p><a href="https://nativeplantfinder.nwf.org/" target="_blank" rel="noreferrer">NWF Native Plant Finder</a> · <a href="/browse/">State nursery directories</a></p><details class="society-resources"><summary>State native plant societies</summary><ul>'+Object.entries(stateSocieties).map(([code,society])=>'<li><a href="'+html(society.url)+'" target="_blank" rel="noreferrer">'+html(stateLabels[code])+': '+html(society.name)+'</a></li>').join('')+'</ul></details>';
+function renderPlantFilterControls(){return '<p><a href="https://nativeplantfinder.nwf.org/" target="_blank" rel="noreferrer">NWF Native Plant Finder</a> · <a href="/browse/">State nursery directories</a></p><details class="society-resources"><summary>State native plant societies</summary><ul>'+Object.entries(stateSocieties).map(([code,society])=>'<li><a href="'+html(society.url)+'" target="_blank" rel="noreferrer">'+html(stateLabels[code])+': '+html(society.name)+'</a></li>').join('')+'</ul></details>';
 }
-function renderPlantActions(id){return '<div class="plant-actions"><button type="button" data-save-plant="'+html(id)+'" aria-pressed="'+shoppingList().includes(id)+'">'+(shoppingList().includes(id)?'Saved':'Save plant')+'</button><button type="button" data-find-plant="'+html(id)+'">Find growers nearby</button></div>';}
-function renderShoppingList(){const ids=shoppingList();return '<p>Saved on this browser. Export includes saved plants and the currently filtered nurseries. Availability is not confirmed.</p>'+(ids.length?'<ul>'+ids.map(id=>'<li>'+html(guideData.species[id][0])+' <button type="button" data-remove-plant="'+html(id)+'">Remove</button></li>').join('')+'</ul><button type="button" data-export-plan>Export shopping CSV</button>':'<p>No saved plants yet.</p>');}
+function renderPlantActions(id){
+  const saved=shoppingList().includes(id);
+  return '<div class="plant-actions"><button type="button" data-save-plant="'+html(id)+'" aria-pressed="'+saved+'">'+(saved?'Saved':'Save plant')+'</button><button type="button" data-find-plant="'+html(id)+'" aria-haspopup="dialog" aria-controls="community-dialog">Find growers nearby</button></div>';
+}
+function updateSavedPlantControls(ids=shoppingList()){
+  document.querySelectorAll('[data-open-saved-plants]').forEach(button=>{
+    button.textContent='Saved plants ('+ids.length+')';
+  });
+  document.querySelectorAll('[data-save-plant]').forEach(button=>{
+    const saved=ids.includes(button.dataset.savePlant);
+    button.setAttribute('aria-pressed',String(saved));
+    button.textContent=saved?'Saved':'Save plant';
+  });
+}
+function setPlantSaved(id,saved){
+  const ids=new Set(shoppingList());
+  if(saved)ids.add(id);else ids.delete(id);
+  try{localStorage.setItem(shoppingKey,JSON.stringify([...ids]));}
+  catch{return false;}
+  updateSavedPlantControls([...ids]);
+  return true;
+}
+function renderShoppingList(ids=shoppingList()){
+  if(!ids.length)return '<p>No saved plants yet. Use <strong>Save plant</strong> on any plant card to add it here.</p>';
+  return '<ul class="plant-dialog-list">'+ids.map(id=>{
+    const [name,scientific]=guideData.species[id];
+    return '<li><span><strong>'+html(name)+'</strong><br><em>'+html(scientific)+'</em></span><button class="plant-dialog-button" type="button" data-remove-plant="'+html(id)+'" aria-label="Remove '+html(name)+'">Remove</button></li>';
+  }).join('')+'</ul><button class="plant-dialog-button" type="button" data-export-plan>Download shopping list</button>';
+}
+function openSavedPlants({restoreFocus=false}={}){
+  const dialog=document.getElementById('community-dialog');
+  const body=document.getElementById('community-dialog-body');
+  document.getElementById('community-dialog-title').textContent='Saved plants';
+  document.getElementById('community-dialog-description').textContent='Your list is saved in this browser.';
+  body.innerHTML=renderShoppingList();
+  body.querySelectorAll('[data-remove-plant]').forEach(button=>button.addEventListener('click',()=>{
+    if(setPlantSaved(button.dataset.removePlant,false))openSavedPlants({restoreFocus:true});
+    else button.textContent='Couldn’t remove';
+  }));
+  body.querySelector('[data-export-plan]')?.addEventListener('click',exportShoppingCsv);
+  if(!dialog.open)dialog.showModal();
+  if(restoreFocus)(body.querySelector('[data-remove-plant]')||document.getElementById('community-dialog-close')).focus();
+}
+function setupSavedPlants(){
+  updateSavedPlantControls();
+  document.addEventListener('click',event=>{
+    if(event.target.closest('[data-open-saved-plants]'))openSavedPlants();
+  });
+  window.addEventListener('storage',event=>{
+    if(event.key!==null&&event.key!==shoppingKey)return;
+    updateSavedPlantControls();
+    if(document.getElementById('community-dialog').open&&document.getElementById('community-dialog-title').textContent==='Saved plants')openSavedPlants({restoreFocus:true});
+  });
+}
 function bindPlantExtras(root){
-  root.querySelectorAll('[data-plant-filter]').forEach(select=>select.addEventListener('change',()=>{plantFilters[select.dataset.plantFilter]=select.value;renderPlantingProfile(selectedPlantingKey,selectedHabitat);}));
-  root.querySelector('[data-clear-plant-filters]')?.addEventListener('click',()=>{Object.keys(plantFilters).forEach(key=>plantFilters[key]='');renderPlantingProfile(selectedPlantingKey,selectedHabitat)});
-  root.querySelectorAll('[data-save-plant],[data-remove-plant]').forEach(button=>button.addEventListener('click',()=>{const id=button.dataset.savePlant||button.dataset.removePlant,set=new Set(shoppingList());if(set.has(id))set.delete(id);else set.add(id);try{localStorage.setItem(shoppingKey,JSON.stringify([...set]));}catch{button.textContent='Storage unavailable';return;}renderPlantingProfile(selectedPlantingKey,selectedHabitat);root.querySelector('[data-save-plant="'+id+'"]')?.focus({preventScroll:true});}));
-  root.querySelector('[data-export-plan]')?.addEventListener('click',exportShoppingCsv);
+  root.querySelectorAll('[data-save-plant]').forEach(button=>button.addEventListener('click',()=>{
+    const id=button.dataset.savePlant,saving=button.getAttribute('aria-pressed')!=='true';
+    const updated=setPlantSaved(id,saving);
+    if(!updated)button.textContent=saving?"Couldn’t save":"Couldn’t remove";
+    document.getElementById('plant-save-status').textContent=updated
+      ? (saving?guideData.species[id][0]+' added to Saved plants.':guideData.species[id][0]+' removed from Saved plants.')
+      : 'Saved plants are unavailable in this browser.';
+  }));
   root.querySelectorAll('[data-find-plant]').forEach(button=>button.addEventListener('click',()=>findPlantGrowers(button.dataset.findPlant)));
 }
 function findPlantGrowers(id){
-  const [name,scientific]=guideData.species[id],matches=filtered().filter(v=>(v.fieldReports||[]).some(r=>String(r.plantNames||'').toLowerCase().includes(scientific.toLowerCase())));
-  const dialog=document.getElementById('community-dialog');document.getElementById('community-dialog-title').textContent='Find '+name;document.getElementById('community-dialog-description').textContent='These are native-plant sources in your current search. Ask about this species, seed origin and current inventory; a listing does not confirm stock.';
-  const catalog=guideData.planning[id]?.catalog;document.getElementById('community-dialog-body').innerHTML=(catalog?'<p><a href="'+html(catalog.url)+'" target="_blank" rel="noreferrer">'+html(catalog.label||'Nursery catalog reference')+'</a>. Catalog reference only; stock and shipping are not confirmed.</p>':'')+(matches.length?'<h3>Past visitor mentions</h3><p>Reports describe a previous visit, not current stock.</p><ul>'+matches.map(v=>'<li>'+html(v.name)+'</li>').join('')+'</ul>':'')+'<h3>Growers to ask</h3><ul>'+rankListings(filtered()).filter(v=>nurseryPrimaryUrl(v)).slice(0,10).map(v=>'<li><a href="'+html(nurseryPrimaryUrl(v))+'" target="_blank" rel="noreferrer">'+html(v.name)+'</a> · '+html(v.state)+'</li>').join('')+'</ul>'+(!filtered().length?'<p>Search a town or widen your radius to find growers.</p>':'');if(!dialog.open)dialog.showModal();
+  const [name,scientific]=guideData.species[id];
+  const dialog=document.getElementById('community-dialog');
+  const body=document.getElementById('community-dialog-body');
+  document.getElementById('community-dialog-title').textContent='Find '+name;
+  document.getElementById('community-dialog-description').textContent='Ask these growers if they carry this plant.';
+  const catalog=guideData.planning[id]?.catalog,catalogUrl=publicHttpUrl(catalog?.url);
+  const results=rankListings(filtered()).map(v=>({
+    v,
+    website:nurseryPrimaryUrl(v),
+    mapped:v.lat!=null&&v.lng!=null&&Number.isFinite(Number(v.lat))&&Number.isFinite(Number(v.lng)),
+    mentioned:(v.fieldReports||[]).some(r=>String(r.plantNames||'').toLowerCase().includes(scientific.toLowerCase()))
+  })).filter(row=>row.website||row.mapped);
+  results.sort((a,b)=>Number(b.mentioned)-Number(a.mentioned));
+  body.innerHTML=(catalogUrl?'<p><a class="plant-dialog-button" href="'+html(catalogUrl)+'" target="_blank" rel="noreferrer">View plant catalog ↗</a></p>':'')+
+    (results.length?'<ul class="plant-dialog-list">'+results.slice(0,10).map(({v,website,mapped,mentioned})=>
+      '<li><span><strong>'+html(v.name)+'</strong><br>'+html([v.area,v.state].filter(Boolean).join(', '))+(mentioned?' · Mentioned in a past visit':'')+
+      '</span><div class="plant-dialog-actions">'+
+      (mapped?'<button class="plant-dialog-button" type="button" data-map-grower="'+html(v.id)+'" aria-label="View '+html(v.name)+' on map">View on map</button>':'')+
+      (website?'<a class="plant-dialog-button" href="'+html(website)+'" target="_blank" rel="noreferrer" aria-label="Visit '+html(v.name)+' website">Visit website ↗</a>':'')+'</div></li>'
+    ).join('')+'</ul>':'<p>No growers match your filters. Try a town search or a wider radius.</p>');
+  body.querySelectorAll('[data-map-grower]').forEach(button=>button.addEventListener('click',()=>{
+    dialog.close();
+    const workspace=document.getElementById('map-workspace');
+    workspace.focus({preventScroll:true});
+    revealSearchMap();
+    selectVendor(button.dataset.mapGrower,{locateOnMap:true});
+  }));
+  if(!dialog.open)dialog.showModal();
 }
 function exportShoppingCsv(){
   const keys=['record_type','name','scientific_name','state','website','ecoregion','height','spread','bloom','spacing','establishment_watering','inventory_note'];

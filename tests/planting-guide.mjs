@@ -48,7 +48,7 @@ const node = id => {
 };
 node('ecoregion-guide-data').textContent = JSON.stringify(data);
 node('ecoregion-directory-data').textContent = JSON.stringify(directory);
-const context = vm.createContext({revealSearchMap(){},syncMapEcoregionSelection(){},setDirectoryView(){},clearMapArea(){},clearPlaceConnection(){},connectPlaceToPlants(){},renderPlaceSummary(){},renderTrustDetails(){return ''},bindDirectoryExtras(){},matchesPlantFilters(){return true},renderPlantFilterControls(){return '<details id="shopping-list"></details>'},renderPlantActions(){return ''},bindPlantExtras(){},scheduleDirectoryState(){},renderPlantPlanning(){return ""},
+const context = vm.createContext({revealSearchMap(){},syncMapEcoregionSelection(){},setDirectoryView(){},clearMapArea(){},clearPlaceConnection(){},connectPlaceToPlants(){},renderPlaceSummary(){},renderTrustDetails(){return ''},bindDirectoryExtras(){},matchesPlantFilters(){return true},renderPlantFilterControls(){return '<details class="society-resources"></details>'},shoppingList(){return []},renderPlantActions(){return ''},bindPlantExtras(){},scheduleDirectoryState(){},renderPlantPlanning(){return ""},
   document: {getElementById: node},
   AbortSignal,
   fetch: async url => {
@@ -130,8 +130,8 @@ assert.equal(prevented,true);
 assert.equal(evalGuide('selectedPlantingKey'),'8.5.4');
 const profile=node('planting-profile').innerHTML;
 assert.match(profile, /Atlantic Coastal Pine Barrens/);
-assert.match(profile, /<\/h3>\s*<div class="habitat-options"[^>]*>.*?<\/div>\s*<div class="plant-grid">/s);
-assert.ok(profile.indexOf('class="plant-grid"')<profile.indexOf('id="shopping-list"'));
+assert.match(profile, /<\/h3>\s*<button[^>]+data-open-saved-plants[^>]*>Saved plants \(0\)<\/button>\s*<\/div>\s*<div class="habitat-options"[^>]*>.*?<\/div>\s*<div class="plant-grid">/s);
+assert.ok(profile.indexOf('class="plant-grid"')<profile.indexOf('class="society-resources"'));
 assert.doesNotMatch(profile, /profile-note|Use these starter plants/);
 await evalGuide("updateEcoregionPicker('NY')");
 assert.equal(evalGuide('selectedPlantingKey'), '8.5.4');
