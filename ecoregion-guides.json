@@ -2,7 +2,7 @@
   "regions": {
     "2.2.1": {
       "name": "Arctic Coastal Plain",
-      "scope": "Wet polygon tundra and thaw-pond margins; use local material for disturbed sites on permafrost.",
+      "scope": "Low Arctic tundra overlies continuous permafrost. Ice-wedge polygons, shallow thaw ponds and wet sedge flats mark the coastal plain.",
       "plants": [
         "arcticWillow",
         "cottonGrass",
@@ -14,7 +14,7 @@
     },
     "2.2.2": {
       "name": "Arctic Foothills",
-      "scope": "Exposed gravel ridges grade into moist tussock tundra and streamside willow scrub.",
+      "scope": "Rolling foothills rise toward the Brooks Range, with exposed gravel ridges, moist tussock tundra and streamside willow thickets.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -28,7 +28,7 @@
     },
     "2.2.3": {
       "name": "Subarctic Coastal Plains",
-      "scope": "Separate brackish coastal meadows from inland freshwater sedge bogs and willow thickets.",
+      "scope": "Coastal meadows and tidal flats meet inland sedge bogs, freshwater ponds and willow thickets.",
       "plants": [
         "lyngbye",
         "waterSedge",
@@ -41,7 +41,7 @@
     },
     "2.2.4": {
       "name": "Seward Peninsula",
-      "scope": "Dry alpine ridges, moist lowland tundra and sheltered drainage lines call for different plants.",
+      "scope": "Alpine ridges overlook broad lowland tundra. Sheltered draws and river valleys hold more moisture than the windswept uplands.",
       "plants": [
         "dryas",
         "crowberry",
@@ -55,7 +55,7 @@
     },
     "2.2.5": {
       "name": "Bristol Bay-Nushagak Lowlands",
-      "scope": "Use dwarf shrubs in acidic heath and sedges in wet lowlands and bog margins.",
+      "scope": "Wet lowlands and bogs occupy much of this Bristol Bay landscape, with dwarf-shrub heath on better-drained ground.",
       "plants": [
         "crowberry",
         "lingonberry",
@@ -70,7 +70,7 @@
     },
     "2.2.6": {
       "name": "Aleutian Islands",
-      "scope": "Match wind exposure on maritime heath and coastal meadows; check the source island for seed.",
+      "scope": "Ocean winds and cool, wet weather shape the islands’ treeless coastal meadows and low maritime heath.",
       "plants": [
         "crowberry",
         "beachRye",
@@ -83,7 +83,7 @@
     },
     "2.3.1": {
       "name": "Brooks Range/Richardson Mountains",
-      "scope": "Alpine gravel and exposed slopes differ from moist sedge and willow valley bottoms.",
+      "scope": "High ridges and gravel slopes support sparse alpine tundra. Sedges and willows grow in the moister valley bottoms.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -97,7 +97,7 @@
     },
     "3.1.1": {
       "name": "Interior Forested Lowlands and Uplands",
-      "scope": "Distinguish well-drained forest edges from cold, acidic forest floors and wet depressions.",
+      "scope": "Boreal woodland covers much of Alaska’s interior. Dry forest edges contrast with cold spruce understories and wet depressions.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -118,7 +118,7 @@
     },
     "3.1.2": {
       "name": "Interior Bottomlands",
-      "scope": "Use open floodplain terraces, shaded spruce margins and wet meadow edges as separate planting zones.",
+      "scope": "Interior rivers cross broad floodplains, with open terraces, spruce margins and wetlands along the river bottoms.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -137,7 +137,7 @@
     },
     "3.1.3": {
       "name": "Yukon Flats",
-      "scope": "Match drainage from open river terraces to boreal woodland and standing-water margins.",
+      "scope": "The Yukon River crosses a wide interior basin with forested terraces, oxbows, thaw lakes and wet margins.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -157,7 +157,7 @@
     },
     "3.2.1": {
       "name": "Ogilvie Mountains",
-      "scope": "Plant only where soil has developed. Compare rocky subalpine slopes with protected spruce openings.",
+      "scope": "Rocky subalpine slopes and ridges enclose sheltered valleys with spruce and low-growing vegetation.",
       "plants": [
         "dryas",
         "lingonberry",
@@ -175,7 +175,7 @@
     },
     "5.2.1": {
       "name": "Northern Lakes and Forests",
-      "scope": "Match sandy openings, cool forest floors and lake or bog margins.",
+      "scope": "Glaciation left a landscape of lakes, sandy soils and bogs interspersed with cool mixed forests.",
       "plants": [
         "bluestem",
         "bunchberry",
@@ -203,7 +203,7 @@
     },
     "5.2.2": {
       "name": "Northern Minnesota Wetlands",
-      "scope": "Use upland islands and wet peatland edges as separate sites. Avoid changing bog drainage.",
+      "scope": "Broad peatlands and sedge wetlands occupy this flat glacial plain. Forested upland islands rise above the wet ground.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -222,7 +222,7 @@
     },
     "5.3.1": {
       "name": "Northern Appalachian and Atlantic Maritime Highlands",
-      "scope": "Rocky openings, cool hardwood understories and freshwater edges occur across a strong north–south climate gradient.",
+      "scope": "The northern Appalachian uplands and maritime highlands have rocky slopes, cool mixed forests and freshwater lakes and streams.",
       "plants": [
         "columbine",
         "bunchberry",
@@ -251,7 +251,7 @@
     },
     "5.3.3": {
       "name": "North Central Appalachians",
-      "scope": "Use well-drained plateau openings, moist hardwood understories and freshwater depressions.",
+      "scope": "Dissected plateaus support hardwood forests, with sunny upland openings, moist understories and low stream corridors.",
       "plants": [
         "bluestem",
         "geranium",
@@ -277,7 +277,7 @@
     },
     "6.1.1": {
       "name": "Interior Highlands and Klondike Plateau",
-      "scope": "Match warm exposed slopes, cool spruce floors and poorly drained tussock ground.",
+      "scope": "Interior hills and plateaus include warm exposed slopes, cool spruce woods and poorly drained tussock tundra.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -296,7 +296,7 @@
     },
     "6.1.2": {
       "name": "Alaska Range",
-      "scope": "Work with existing vegetation on rocky slopes; protected low valleys can support taller plants.",
+      "scope": "High alpine ridges and glaciers dominate the range. Lower sheltered valleys support shrubs and taller vegetation.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -314,7 +314,7 @@
     },
     "6.1.3": {
       "name": "Copper Plateau",
-      "scope": "Separate gravel terraces and spruce woodland from wet river and meadow edges.",
+      "scope": "The Copper River basin has gravel terraces and spruce woodlands alongside river flats, bogs and wet meadows.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -333,7 +333,7 @@
     },
     "6.1.4": {
       "name": "Wrangell and St. Elias Mountains",
-      "scope": "Choose plants by elevation and drainage on sparsely vegetated slopes and sheltered valley bottoms.",
+      "scope": "Glaciated peaks and sparsely vegetated slopes rise above sheltered river valleys and scattered patches of tundra and woodland.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -351,7 +351,7 @@
     },
     "6.2.3": {
       "name": "Columbia Mountains/Northern Rockies",
-      "scope": "Rocky openings, cool conifer understories and moist valley floors require different planting choices.",
+      "scope": "Rugged ranges and conifer forests enclose moist valleys and streams. Exposed slopes and openings tend to be much drier.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -373,7 +373,7 @@
     },
     "6.2.4": {
       "name": "Canadian Rockies",
-      "scope": "Match dry valley slopes, cool subalpine woodland and moist meadows to local elevation.",
+      "scope": "High ridges and subalpine forests overlook drier valleys, with wet meadows in sheltered low spots.",
       "plants": [
         "bluebunch",
         "barberry",
@@ -392,7 +392,7 @@
     },
     "6.2.5": {
       "name": "North Cascades",
-      "scope": "Dry eastern openings, moist western forests and higher meadows require local seed and elevation matching.",
+      "scope": "Moist forests west of the Cascade crest give way to drier east-side slopes. High meadows lie above much of the forest.",
       "plants": [
         "buckwheat",
         "bunchberry",
@@ -416,7 +416,7 @@
     },
     "6.2.7": {
       "name": "Cascades",
-      "scope": "Use dry meadow openings, cool conifer shade and streamside sites as distinct planting zones.",
+      "scope": "Conifer forests cover these volcanic mountains, interrupted by meadow openings and streams draining the high slopes.",
       "plants": [
         "woolly",
         "salal",
@@ -439,7 +439,7 @@
     },
     "6.2.8": {
       "name": "Eastern Cascades Slopes and Foothills",
-      "scope": "Open ponderosa slopes dry out in summer; stream margins have a different water regime.",
+      "scope": "Dry ponderosa pine slopes and open foothills lie in the Cascade rain shadow. Stream corridors provide pockets of moist soil.",
       "plants": [
         "bluebunch",
         "barberry",
@@ -460,7 +460,7 @@
     },
     "6.2.9": {
       "name": "Blue Mountains",
-      "scope": "Match bunchgrass slopes and open pine woodland separately from seasonally wet mountain meadows.",
+      "scope": "Bunchgrass slopes, open pine forest and seasonally wet mountain meadows share these interior uplands.",
       "plants": [
         "bluebunch",
         "buckwheat",
@@ -482,7 +482,7 @@
     },
     "6.2.10": {
       "name": "Middle Rockies",
-      "scope": "Plant dry foothill openings, open conifer woods or moist meadows according to elevation.",
+      "scope": "Dry foothills rise into conifer woodland, with moist mountain meadows and stream corridors at higher elevations.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -505,7 +505,7 @@
     },
     "6.2.11": {
       "name": "Klamath Mountains",
-      "scope": "Dry oak openings, shaded mixed forest and streambanks differ sharply over short distances.",
+      "scope": "Steep terrain and varied bedrock bring dry oak openings, mixed forest and moist streambanks close together.",
       "plants": [
         "woolly",
         "oregonGrape",
@@ -531,7 +531,7 @@
     },
     "6.2.12": {
       "name": "Sierra Nevada",
-      "scope": "Choose for elevation first; lower rocky openings, open woodland and high meadow soils differ.",
+      "scope": "The Sierra Nevada rises from dry, rocky foothills through conifer forest to high meadows and alpine terrain.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -554,7 +554,7 @@
     },
     "6.2.13": {
       "name": "Wasatch and Uinta Mountains",
-      "scope": "Separate dry foothill sites from shaded mountain edges and wet meadows.",
+      "scope": "Dry foothills and open mountain slopes rise into forests and high-elevation wet meadows.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -574,7 +574,7 @@
     },
     "6.2.14": {
       "name": "Southern Rockies",
-      "scope": "Match warm foothills, cool woodland edges and mountain wet meadows by elevation.",
+      "scope": "Warm foothills give way to cooler montane forests and high peaks. Mountain valleys hold wet meadows and headwater streams.",
       "plants": [
         "blueGrama",
         "blueColumbine",
@@ -596,7 +596,7 @@
     },
     "6.2.15": {
       "name": "Idaho Batholith",
-      "scope": "Deep warm canyons differ from cool uplands; choose plants from comparable elevation and exposure.",
+      "scope": "The central Idaho mountains contain deep, warm canyons and cooler forested uplands.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -615,7 +615,7 @@
     },
     "7.1.1": {
       "name": "Ahklun and Kilbuck Mountains",
-      "scope": "Use exposed tundra plants on cool slopes and sedges or iris in wetter protected valleys.",
+      "scope": "Cool, exposed tundra covers much of the uplands. Streams and protected valleys support wetter meadows and sedges.",
       "plants": [
         "crowberry",
         "arcticWillow",
@@ -648,7 +648,7 @@
     },
     "7.1.3": {
       "name": "Cook Inlet",
-      "scope": "Compare open glacial deposits, spruce-birch woodland and freshwater wetland edges.",
+      "scope": "Glacial deposits around Cook Inlet support spruce and birch woodland, along with extensive freshwater wetlands.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -671,7 +671,7 @@
     },
     "7.1.4": {
       "name": "Pacific Coastal Mountains",
-      "scope": "Alpine exposure, conifer shade and moist lowland openings vary strongly with elevation.",
+      "scope": "Steep coastal mountains rise from wet lowland forests and stream valleys to exposed alpine terrain.",
       "plants": [
         "crowberry",
         "bunchberry",
@@ -692,7 +692,7 @@
     },
     "7.1.5": {
       "name": "Coastal Western Hemlock-Sitka Spruce Forests",
-      "scope": "Use exposed coastal meadows, humid forest understory and wet beach or estuary margins as separate sites.",
+      "scope": "A cool, rainy coast supports hemlock and Sitka spruce forest, with meadows, beaches and estuaries along the shore.",
       "plants": [
         "beachRye",
         "bunchberry",
@@ -711,7 +711,7 @@
     },
     "7.1.7": {
       "name": "Strait of Georgia/Puget Lowland",
-      "scope": "Match dry glacial outwash, shaded forest margins and seasonally moist prairie depressions.",
+      "scope": "Glacial outwash, forests and prairie remnants occupy these sheltered coastal lowlands. Wet depressions interrupt well-drained gravels.",
       "plants": [
         "clarkia",
         "salal",
@@ -736,7 +736,7 @@
     },
     "7.1.8": {
       "name": "Coast Range",
-      "scope": "Compare exposed maritime openings, forest floors and freshwater stream edges.",
+      "scope": "Wet maritime forests cover much of the Coast Range. Exposed openings and stream corridors have distinct growing conditions.",
       "plants": [
         "woolly",
         "salal",
@@ -762,7 +762,7 @@
     },
     "7.1.9": {
       "name": "Willamette Valley",
-      "scope": "Summer-dry prairie openings, oak woodland and seasonally wet meadow sites need different plants.",
+      "scope": "The valley historically supported prairie and oak woodland, with seasonally wet meadows and floodplains on lower ground.",
       "plants": [
         "clarkia",
         "oregonGrape",
@@ -786,7 +786,7 @@
     },
     "8.1.1": {
       "name": "Eastern Great Lakes Lowlands",
-      "scope": "Compare dry glacial deposits with mixed-forest understory and freshwater shorelines.",
+      "scope": "Glacial deposits and lake plains give this Great Lakes region its low relief. Mixed woods and freshwater shores sit alongside extensive farmland.",
       "plants": [
         "bluestem",
         "geranium",
@@ -817,7 +817,7 @@
     },
     "8.1.3": {
       "name": "Northern Allegheny Plateau",
-      "scope": "Use sunny forest openings, woodland slopes and streamsides according to soil moisture.",
+      "scope": "The rolling Allegheny Plateau has wooded slopes and ridges cut by stream valleys, with drier openings along the uplands.",
       "plants": [
         "njTea",
         "columbine",
@@ -843,7 +843,7 @@
     },
     "8.1.4": {
       "name": "North Central Hardwood Forests",
-      "scope": "Separate dry oak openings from hardwood shade and moist meadow depressions.",
+      "scope": "Hardwood forests and oak openings mark a transition between prairie and northern forest. Moist depressions punctuate the glacial terrain.",
       "plants": [
         "bergamot",
         "geranium",
@@ -874,7 +874,7 @@
     },
     "8.1.5": {
       "name": "Driftless Area",
-      "scope": "Exposed bluff prairies, wooded ravines and wet valley bottoms need distinct plants.",
+      "scope": "Steep bluffs, wooded ravines and broad valley bottoms break up this unglaciated landscape. Dry prairie survives on some exposed slopes.",
       "plants": [
         "sideoats",
         "columbine",
@@ -914,7 +914,7 @@
     },
     "8.1.6": {
       "name": "Southern Michigan/Northern Indiana Drift Plains",
-      "scope": "Match dry outwash openings, oak woodland and glacial wetland edges.",
+      "scope": "Sandy outwash, oak woodland and glacial wetlands form a patchwork across these low, rolling plains.",
       "plants": [
         "bluestem",
         "geranium",
@@ -951,7 +951,7 @@
     },
     "8.1.7": {
       "name": "Northeastern Coastal Zone",
-      "scope": "Match sandy or rocky openings, oak-pine shade and freshwater pond margins.",
+      "scope": "Rocky and sandy uplands support oak and pine woods, with freshwater ponds and wetlands interspersed across the glacial terrain.",
       "plants": [
         "njTea",
         "columbine",
@@ -974,7 +974,7 @@
     },
     "8.1.8": {
       "name": "Acadian Plains and Hills",
-      "scope": "Distinguish exposed glacial soils, cool mixed-forest floors and freshwater edges.",
+      "scope": "Glaciated plains and hills support cool mixed forests, with rocky openings and freshwater wetlands along streams and lakes.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -1002,7 +1002,7 @@
     },
     "8.1.10": {
       "name": "Erie Drift Plain",
-      "scope": "Use open glacial uplands, beech-maple understory and moist glacial depressions.",
+      "scope": "Rolling glacial uplands historically supported beech and maple woods. Wet depressions and valley floors interrupt the better-drained ground.",
       "plants": [
         "bergamot",
         "geranium",
@@ -1031,7 +1031,7 @@
     },
     "8.2.1": {
       "name": "Southeastern Wisconsin Till Plains",
-      "scope": "Plant dry oak-savanna openings separately from forest edges and wet till-plain depressions.",
+      "scope": "Glacial till forms rolling uplands with oak-savanna remnants, woodland edges and wet depressions.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1067,7 +1067,7 @@
     },
     "8.2.2": {
       "name": "Huron/Erie Lake Plains",
-      "scope": "Compare sandy beach ridges, woodland and low freshwater lakeplain soils.",
+      "scope": "Flat, former lakebeds lie below old sandy beach ridges. The lowest soils drain slowly and support freshwater wetlands.",
       "plants": [
         "bluestem",
         "geranium",
@@ -1097,7 +1097,7 @@
     },
     "8.2.3": {
       "name": "Central Corn Belt Plains",
-      "scope": "Match drained prairie soils, woodland edges and wet swales.",
+      "scope": "Farms now cover much of this former tallgrass prairie. Prairie remnants, wooded stream edges and low swales persist.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1135,7 +1135,7 @@
     },
     "8.2.4": {
       "name": "Eastern Corn Belt Plains",
-      "scope": "Choose for open ground, shaded beech woodland or wet depressions on glacial soils.",
+      "scope": "Rolling glacial plains and fertile farmland dominate. Beech woods and moist depressions survive where land has escaped cultivation.",
       "plants": [
         "bergamot",
         "waterleaf",
@@ -1171,7 +1171,7 @@
     },
     "8.3.1": {
       "name": "Northern Piedmont",
-      "scope": "Rocky or dry open beds, oak woodland and freshwater rain gardens call for different plants.",
+      "scope": "Low rolling hills and valleys lie between the Appalachians and the Atlantic Coastal Plain. Oak and hickory woods, rocky openings and stream corridors mark differences in slope and drainage.",
       "plants": [
         "njTea",
         "columbine",
@@ -1203,7 +1203,7 @@
     },
     "8.3.2": {
       "name": "Interior River Valleys and Hills",
-      "scope": "Separate dry bluffs and woodland edges from low river terraces and floodplain soils.",
+      "scope": "Major rivers wind between wooded hills and rocky bluffs. Floodplains and low river terraces contrast with drier slopes above.",
       "plants": [
         "bluestem",
         "waterleaf",
@@ -1242,7 +1242,7 @@
     },
     "8.3.3": {
       "name": "Interior Plateau",
-      "scope": "Match limestone openings, moist woodland and streamside gardens; check soil pH on glades.",
+      "scope": "Limestone terrain supports rocky glades, hardwood forest and stream valleys, sometimes with very different soils only a short distance apart.",
       "plants": [
         "poppyMallow",
         "geranium",
@@ -1280,7 +1280,7 @@
     },
     "8.3.4": {
       "name": "Piedmont",
-      "scope": "Dry uplands, mixed woodland edges and sunny freshwater swales require different plants.",
+      "scope": "Rolling uplands between the mountains and the coastal plain support mixed forest, with gentler, moister land along rivers and creeks.",
       "plants": [
         "butterflyMilkweed",
         "coralHoneysuckle",
@@ -1306,7 +1306,7 @@
     },
     "8.3.5": {
       "name": "Southeastern Plains",
-      "scope": "Compare sandy uplands, pine woodland edges and wet freshwater depressions.",
+      "scope": "Sandy uplands and pine woodlands cover much of these rolling plains. Freshwater wetlands occupy low spots and stream valleys.",
       "plants": [
         "spottedBeebalm",
         "mistflower",
@@ -1331,7 +1331,7 @@
     },
     "8.3.6": {
       "name": "Mississippi Valley Loess Plains",
-      "scope": "Use open loess slopes, shaded ravines and moist terraces as separate garden sites.",
+      "scope": "Wind-deposited silt forms bluffs and rolling hills above the Mississippi floodplain, cut by shaded ravines and moist terraces.",
       "plants": [
         "whiteIndigo",
         "spicebush",
@@ -1354,7 +1354,7 @@
     },
     "8.3.7": {
       "name": "South Central Plains",
-      "scope": "Choose between dry pine openings, woodland margins and wet bottomland sites.",
+      "scope": "Pine forest and woodland cover the better-drained ground, with hardwood bottomlands and wetlands along rivers.",
       "plants": [
         "spottedBeebalm",
         "coralHoneysuckle",
@@ -1376,7 +1376,7 @@
     },
     "8.3.8": {
       "name": "East Central Texas Plains",
-      "scope": "Match dry post oak openings, woodland edges and seasonally wet creek margins.",
+      "scope": "The Post Oak Savanna has sandy uplands dotted with oaks and grassland openings, with wetter creek bottoms.",
       "plants": [
         "sideoats",
         "redbud",
@@ -1392,7 +1392,7 @@
     },
     "8.4.1": {
       "name": "Ridge and Valley",
-      "scope": "Dry ridges, sheltered woodland and valley bottoms differ in drainage and bedrock chemistry.",
+      "scope": "Long, parallel ridges flank valleys with different bedrock and soils. Dry ridgelines and sheltered woodland contrast with moist valley bottoms.",
       "plants": [
         "bluestem",
         "mossPhlox",
@@ -1425,7 +1425,7 @@
     },
     "8.4.2": {
       "name": "Central Appalachians",
-      "scope": "Separate exposed slopes, cool coves and stream bottoms; adjust for elevation.",
+      "scope": "Forested mountains and plateaus are deeply cut by streams. Exposed slopes give way to cool coves and narrow valley floors.",
       "plants": [
         "mossPhlox",
         "ragwort",
@@ -1454,7 +1454,7 @@
     },
     "8.4.3": {
       "name": "Western Allegheny Plateau",
-      "scope": "Compare sunny upland gaps, moist wooded slopes and valley wetlands.",
+      "scope": "Dissected uplands support woods on steep slopes and valley wetlands along streams.",
       "plants": [
         "njTea",
         "waterleaf",
@@ -1486,7 +1486,7 @@
     },
     "8.4.4": {
       "name": "Blue Ridge",
-      "scope": "Exposed ridges and moist coves can be close together; use elevation and shade to choose.",
+      "scope": "High ridges and moist, sheltered coves sit close together in the Blue Ridge. Elevation and slope strongly shape its forests.",
       "plants": [
         "mossPhlox",
         "ragwort",
@@ -1511,7 +1511,7 @@
     },
     "8.4.5": {
       "name": "Ozark Highlands",
-      "scope": "Match limestone glades, oak woodland margins and valley wetlands.",
+      "scope": "Rocky limestone and dolomite glades break up oak forests. Springs, streams and wetlands occupy lower valleys.",
       "plants": [
         "sideoats",
         "redbud",
@@ -1546,7 +1546,7 @@
     },
     "8.4.6": {
       "name": "Boston Mountains",
-      "scope": "Compare open sandstone slopes, sheltered ravine shade and streamside soils.",
+      "scope": "Sandstone uplands rise above deeply cut ravines, with drier open slopes and cool sheltered woods along streams.",
       "plants": [
         "bluestem",
         "geranium",
@@ -1569,7 +1569,7 @@
     },
     "8.4.7": {
       "name": "Arkansas Valley",
-      "scope": "Choose for dry valley terraces, oak edges or freshwater floodplain gardens.",
+      "scope": "The broad Arkansas River valley contains dry terraces and wooded slopes above freshwater floodplains.",
       "plants": [
         "whiteIndigo",
         "redbud",
@@ -1592,7 +1592,7 @@
     },
     "8.4.8": {
       "name": "Ouachita Mountains",
-      "scope": "Rocky pine-oak openings dry quickly; lower stream edges stay moist.",
+      "scope": "Rocky ridges support pine and oak forest, while lower valleys and stream edges hold moisture longer.",
       "plants": [
         "bluestem",
         "coralHoneysuckle",
@@ -1609,7 +1609,7 @@
     },
     "8.4.9": {
       "name": "Southwestern Appalachians",
-      "scope": "Match exposed upland openings, shady ravines and wet freshwater edges.",
+      "scope": "Forested plateaus and hills have exposed uplands, shady ravines and wet stream corridors.",
       "plants": [
         "butterflyMilkweed",
         "ragwort",
@@ -1635,7 +1635,7 @@
     },
     "8.5.1": {
       "name": "Middle Atlantic Coastal Plain",
-      "scope": "Separate dry coastal sands from acidic woodland and freshwater lowlands. Beach plum is a northern and mid-Atlantic coastal choice.",
+      "scope": "Low coastal terraces include sandy uplands, acidic woodland and freshwater wetlands. Salt exposure increases close to the shore.",
       "plants": [
         "beachPlum",
         "bayberry",
@@ -1663,7 +1663,7 @@
     },
     "8.5.2": {
       "name": "Mississippi Alluvial Plain",
-      "scope": "Choose for elevated terraces, wooded floodplain edges or depressions with prolonged freshwater flooding.",
+      "scope": "The Mississippi River built a broad low floodplain of terraces, backwater depressions and bottomland forests with varied flooding patterns.",
       "plants": [
         "switchgrass",
         "pecan",
@@ -1685,7 +1685,7 @@
     },
     "8.5.3": {
       "name": "Southern Coastal Plain",
-      "scope": "Distinguish dry sandy openings from moist flatwoods edges and sunny freshwater lowlands.",
+      "scope": "Low coastal plains contain sandy pine flatwoods, drier upland openings and freshwater wetlands.",
       "plants": [
         "spottedBeebalm",
         "clethra",
@@ -1710,7 +1710,7 @@
     },
     "8.5.4": {
       "name": "Atlantic Coastal Pine Barrens",
-      "scope": "Use dry acidic sand for barrens plants and wetter acidic soil for freshwater lowland plants.",
+      "scope": "Dry, acidic sands support pitch pine and scrub oak. Lower pockets hold acidic wetlands, including bogs and the edges of freshwater streams.",
       "plants": [
         "sweetfern",
         "beachPlum",
@@ -1727,7 +1727,7 @@
     },
     "9.2.1": {
       "name": "Aspen Parkland/Northern Glaciated Plains",
-      "scope": "Mixed prairie slopes, aspen edges and seasonally wet glacial depressions need different choices.",
+      "scope": "Rolling glacial terrain supports prairie and aspen groves, with seasonal ponds and wet depressions between hills.",
       "plants": [
         "prairieClover",
         "aspen",
@@ -1753,7 +1753,7 @@
     },
     "9.2.2": {
       "name": "Lake Manitoba and Lake Agassiz Plain",
-      "scope": "Use dry prairie remnants, wooded river edges and wet lakeplain soils as distinct habitats.",
+      "scope": "The former bed of glacial Lake Agassiz is broad and flat, with prairie remnants, river woods and poorly drained lowlands.",
       "plants": [
         "bluestem",
         "burOak",
@@ -1775,7 +1775,7 @@
     },
     "9.2.3": {
       "name": "Western Corn Belt Plains",
-      "scope": "Separate open prairie, oak edges and freshwater swales on the agricultural plains.",
+      "scope": "Deep soils and former tallgrass prairie underlie extensive farmland. Oak edges, remnant grasslands and freshwater swales remain.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1808,7 +1808,7 @@
     },
     "9.2.4": {
       "name": "Central Irregular Plains",
-      "scope": "Choose for prairie slopes, oak woodland edges or moist stream terraces.",
+      "scope": "Prairie and oak woods intergrade across rolling hills. Stream terraces and valley floors have deeper, moister soils.",
       "plants": [
         "sideoats",
         "burOak",
@@ -1836,7 +1836,7 @@
     },
     "9.3.1": {
       "name": "Northwestern Glaciated Plains",
-      "scope": "Use dry mixed-grass prairie plants on slopes and wetland plants only in true moist depressions.",
+      "scope": "Glaciation left rolling mixed-grass prairie and countless shallow depressions that hold water seasonally.",
       "plants": [
         "blueGrama",
         "prairieClover",
@@ -1858,7 +1858,7 @@
     },
     "9.3.3": {
       "name": "Northwestern Great Plains",
-      "scope": "Match shortgrass breaks, dry mixed-grass slopes and locally moist stream bottoms.",
+      "scope": "Dry grasslands cover plains and breaks. Stream bottoms provide wetter corridors in this otherwise semi-arid region.",
       "plants": [
         "blueGrama",
         "westernWheat",
@@ -1880,7 +1880,7 @@
     },
     "9.3.4": {
       "name": "Nebraska Sand Hills",
-      "scope": "Separate loose dune sands from interdunal meadows and their variable groundwater levels.",
+      "scope": "Grass-covered sand dunes rise above interdunal meadows and wetlands, where groundwater can reach the surface.",
       "plants": [
         "sandBluestem",
         "blueGrama",
@@ -1900,7 +1900,7 @@
     },
     "9.4.1": {
       "name": "High Plains",
-      "scope": "Open shortgrass prairie, sandy uplands and riparian corridors call for different plants.",
+      "scope": "Broad, dry uplands support shortgrass prairie, with sandy districts and more sheltered river corridors.",
       "plants": [
         "blueGrama",
         "buffaloGrass",
@@ -1921,7 +1921,7 @@
     },
     "9.4.2": {
       "name": "Central Great Plains",
-      "scope": "Match dry mixed-grass prairie, deeper soils and river terraces.",
+      "scope": "Mixed-grass prairie once covered much of these plains. Deeper soils and river terraces offer more moisture than the open slopes.",
       "plants": [
         "blueGrama",
         "sideoats",
@@ -1946,7 +1946,7 @@
     },
     "9.4.3": {
       "name": "Southwestern Tablelands",
-      "scope": "Use drought-adapted grasses on exposed tablelands and distinct species in alkaline low spots.",
+      "scope": "Exposed tablelands, escarpments and canyons support drought-tolerant vegetation. Some low spots have alkaline soils.",
       "plants": [
         "blueGrama",
         "sideoats",
@@ -1965,7 +1965,7 @@
     },
     "9.4.4": {
       "name": "Flint Hills",
-      "scope": "Match rocky prairie slopes, deeper upland soils and moist swales.",
+      "scope": "Tallgrass prairie persists on shallow limestone soils across these rolling hills. Deeper soils and moist swales interrupt the rocky slopes.",
       "plants": [
         "bluestem",
         "bigBluestem",
@@ -1990,7 +1990,7 @@
     },
     "9.4.5": {
       "name": "Cross Timbers",
-      "scope": "Compare prairie openings, dry oak woodland edges and more mesic grassland soils.",
+      "scope": "Bands of post oak and blackjack oak woodland alternate with prairie openings across this transition between forest and grassland.",
       "plants": [
         "bluestem",
         "postOak",
@@ -2009,7 +2009,7 @@
     },
     "9.4.6": {
       "name": "Edwards Plateau",
-      "scope": "Shallow limestone uplands, oak shade and freshwater stream edges need separate choices.",
+      "scope": "Shallow limestone soils and oak-juniper woodland cover the plateau. Streams and springs create cooler, moister pockets.",
       "plants": [
         "sideoats",
         "escarpmentOak",
@@ -2028,7 +2028,7 @@
     },
     "9.4.7": {
       "name": "Texas Blackland Prairies",
-      "scope": "Match shrink-swell clay prairies and wetter floodplain soils; avoid treating clay as coastal sand.",
+      "scope": "Dark clay soils that swell when wet and crack when dry once supported extensive prairie. Floodplains are wetter and more wooded.",
       "plants": [
         "bigBluestem",
         "switchgrass",
@@ -2051,7 +2051,7 @@
     },
     "9.5.1": {
       "name": "Western Gulf Coastal Plain",
-      "scope": "Distinguish coastal prairie, sheltered woodland and freshwater or saline marsh edges.",
+      "scope": "Low coastal prairie and woodland grade into freshwater, brackish and salt marshes toward the Gulf.",
       "plants": [
         "bluestem",
         "switchgrass",
@@ -2075,7 +2075,7 @@
     },
     "9.6.1": {
       "name": "Southern Texas Plains/Interior Plains and Hills with Xerophytic Shrub and Oak Forest",
-      "scope": "Use heat-adapted plants for thornscrub openings and lowlands; match local frost and soil salinity.",
+      "scope": "Hot plains and low hills support dense thornscrub and open grassland, with locally wetter and sometimes saline lowlands.",
       "plants": [
         "sideoats",
         "honeyMesquite",
@@ -2089,7 +2089,7 @@
     },
     "10.1.2": {
       "name": "Columbia Plateau",
-      "scope": "Match dry loess and rocky steppe sites; plant deeper-rooted grasses where soils allow.",
+      "scope": "Windblown silt and exposed basalt underlie much of this dry plateau, where grasslands and shrub steppe dominate uncultivated ground.",
       "plants": [
         "bluebunch",
         "idahoFescue",
@@ -2107,7 +2107,7 @@
     },
     "10.1.3": {
       "name": "Northern Basin and Range",
-      "scope": "Valley shrub steppe and cooler upland slopes require different seed sources.",
+      "scope": "Dry shrub steppe occupies broad valleys between cooler, rockier upland ranges.",
       "plants": [
         "bluebunch",
         "sagebrush",
@@ -2127,7 +2127,7 @@
     },
     "10.1.4": {
       "name": "Wyoming Basin",
-      "scope": "Dry windy basins grade into rocky uplands and saline flats; match soil chemistry.",
+      "scope": "Windy basins support sagebrush and dry grasslands, with rocky uplands and local salt flats.",
       "plants": [
         "blueGrama",
         "sagebrush",
@@ -2145,7 +2145,7 @@
     },
     "10.1.5": {
       "name": "Central Basin and Range",
-      "scope": "Separate dry gravel slopes, sandy basin floors and alkaline flats.",
+      "scope": "Dry mountain ranges alternate with sandy basin floors and alkaline playas.",
       "plants": [
         "ricegrass",
         "fourwing",
@@ -2162,7 +2162,7 @@
     },
     "10.1.6": {
       "name": "Colorado Plateaus",
-      "scope": "Match exposed canyon gravel, dry upland slopes and alkaline lower terraces.",
+      "scope": "Layered rock forms mesas, canyon walls and terraces, with dry vegetation shaped by exposure, elevation and soil chemistry.",
       "plants": [
         "ricegrass",
         "buckwheat",
@@ -2183,7 +2183,7 @@
     },
     "10.1.7": {
       "name": "Arizona/New Mexico Plateau",
-      "scope": "Match dry plateau grasslands, sandy soils and saline or alkaline basins.",
+      "scope": "Dry grasslands and shrublands occupy broad uplands, with sandy soils and alkaline basins in places.",
       "plants": [
         "blueGrama",
         "fourwing",
@@ -2204,7 +2204,7 @@
     },
     "10.1.8": {
       "name": "Snake River Plain",
-      "scope": "Choose drought-adapted grasses and shrubs for drained soils in the sagebrush plain.",
+      "scope": "Basalt plains and dry, well-drained ground support sagebrush and bunchgrasses outside cultivated areas.",
       "plants": [
         "bluebunch",
         "ricegrass",
@@ -2223,7 +2223,7 @@
     },
     "10.2.1": {
       "name": "Mojave Basin and Range",
-      "scope": "Use low-desert plants in hot gravelly sites; check winter temperatures and elevation.",
+      "scope": "Hot basins and gravelly slopes support sparse desert scrub. Higher slopes experience more winter cold.",
       "plants": [
         "creosote",
         "desertMarigold",
@@ -2240,7 +2240,7 @@
     },
     "10.2.2": {
       "name": "Sonoran Desert",
-      "scope": "Separate hot rocky slopes from sandy washes; match frost exposure to seed origin.",
+      "scope": "Desert scrub and cacti occupy hot rocky slopes, while sandy washes collect water after storms.",
       "plants": [
         "creosote",
         "fairyDuster",
@@ -2257,7 +2257,7 @@
     },
     "10.2.4": {
       "name": "Chihuahuan Desert",
-      "scope": "Match desert grasslands, hot scrub and periodically flooded alkaline flats.",
+      "scope": "Desert grasslands and shrubs cover open basins and slopes. Some alkaline flats flood briefly after heavy rain.",
       "plants": [
         "blackGrama",
         "creosote",
@@ -2274,7 +2274,7 @@
     },
     "11.1.1": {
       "name": "California Coastal Sage, Chaparral, and Oak Woodlands",
-      "scope": "Plant in summer-dry coastal scrub or oak edges; avoid wetting dry-adapted crowns in summer.",
+      "scope": "Mild, wet winters and dry summers shape coastal sage scrub, chaparral and oak woodland.",
       "plants": [
         "calBuckwheat",
         "calFuchsia",
@@ -2294,7 +2294,7 @@
     },
     "11.1.2": {
       "name": "Central California Valley",
-      "scope": "Separate drained valley uplands from shaded riparian edges and alkaline seasonal wetlands.",
+      "scope": "The broad agricultural valley has dry uplands, remnant river woodland and seasonal wetlands, including alkaline basins.",
       "plants": [
         "calFuchsia",
         "calRose",
@@ -2312,7 +2312,7 @@
     },
     "11.1.3": {
       "name": "Southern and Baja California Pine-Oak Mountains",
-      "scope": "Match elevation, sun and winter cold across chaparral openings and montane woodland.",
+      "scope": "Chaparral occupies many lower slopes, while pine and oak woodland occur higher in the mountains.",
       "plants": [
         "buckwheat",
         "calFuchsia",
@@ -2328,7 +2328,7 @@
     },
     "12.1.1": {
       "name": "Madrean Archipelago",
-      "scope": "Warm grassland basins and cooler oak uplands require different species and seed elevations.",
+      "scope": "Isolated mountains rise like islands from warm, dry grassland basins. Oak and pine woodlands occupy cooler elevations.",
       "plants": [
         "blackGrama",
         "sideoats",
@@ -2346,7 +2346,7 @@
     },
     "13.1.1": {
       "name": "Arizona/New Mexico Mountains",
-      "scope": "Choose for dry lower openings, sheltered woodland edges or moist mountain sites by elevation.",
+      "scope": "Dry lower slopes rise into sheltered conifer woodland and cooler mountain meadows with more moisture.",
       "plants": [
         "blueGrama",
         "buckwheat",
@@ -2368,7 +2368,7 @@
     },
     "15.4.1": {
       "name": "Southern Florida Coastal Plain",
-      "scope": "Match dry uplands, sunny freshwater marsh edges or seasonally flooded swamps; check salinity and hydroperiod.",
+      "scope": "Low, warm terrain supports extensive marshes and seasonally flooded swamps. Slightly higher or drier sites support pine and hardwood vegetation.",
       "plants": [
         "spottedBeebalm",
         "scarletMallow",
@@ -2383,7 +2383,7 @@
     },
     "OC0106": {
       "name": "Hawaiʻi Tropical Moist Forest",
-      "scope": "Match windward rain, forest shade and local elevation. Source plants from your island.",
+      "scope": "Windward rain sustains humid forests across a range of elevations on the Hawaiian Islands.",
       "plants": [
         "ohia",
         "uluhe",
@@ -2395,7 +2395,7 @@
     },
     "OC0202": {
       "name": "Hawaiʻi Tropical Dry Forest",
-      "scope": "Use locally propagated dry-forest plants on warm, well-drained sites with seasonal drought.",
+      "scope": "Seasonal drought and well-drained soils shape the dry forests of the islands’ warmer, leeward sites.",
       "plants": [
         "ilima",
         "aalii",
@@ -2409,7 +2409,7 @@
     },
     "OC0701": {
       "name": "Hawaiʻi Tropical High Shrubland",
-      "scope": "Use high-elevation sources for cool, exposed shrubland and well-drained volcanic soils.",
+      "scope": "High volcanic slopes support low shrubs adapted to cool temperatures, sun and strong winds.",
       "plants": [
         "pukiawe",
         "ohelo",
@@ -2422,7 +2422,7 @@
     },
     "OC0702": {
       "name": "Hawaiʻi Tropical Low Shrubland",
-      "scope": "Match coastal wind, salt spray and sun on well-drained lowland sites.",
+      "scope": "Low volcanic and coastal ground supports shrubs adapted to sun, wind and, near the shore, salt spray.",
       "plants": [
         "naupaka",
         "ilima",
