@@ -172,6 +172,12 @@ assert.equal((node('plant-region-description').innerHTML.match(/<p>/g)||[]).leng
 assert.equal(node('plant-name-picker').open,false);
 assert.equal(focusedNamePicker,true);
 assert.equal(evalGuide("plantingMapExtent([],false,true)(-157,20).every(Number.isFinite)"),true);
+evalGuide("renderPlantingProfile('7.1.9')");
+assert.equal(node('plant-selected-name').textContent,'Willamette Valley');
+assert.match(node('plant-region-description').innerHTML,/<strong>In the garden<\/strong>.*Oregon iris.*small camas/);
+assert.match(node('planting-profile').innerHTML,/Oregon iris/);
+evalGuide("renderPlantingProfile('8.3.1')");
+assert.doesNotMatch(node('plant-region-description').innerHTML,/In the garden/);
 for(const {scope} of Object.values(data.regions)){
   const paragraphs=scope.split('\n\n');
   assert.ok(paragraphs.length<=2&&paragraphs.every(paragraph=>paragraph.trim()),'Profiles contain one or two paragraphs');

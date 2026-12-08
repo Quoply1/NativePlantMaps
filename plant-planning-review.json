@@ -1,16 +1,16 @@
 {
-  "checkedOn": "2026-11-26",
+  "checkedOn": "2026-12-08",
   "metadata": {
-    "checkedOn": "2026-11-26",
-    "species": 215,
+    "checkedOn": "2026-12-08",
+    "species": 224,
     "counts": {
-      "height": 215,
-      "spread": 195,
-      "bloom": 215,
-      "spacing": 203,
-      "speciesWateringNotes": 18,
+      "height": 224,
+      "spread": 198,
+      "bloom": 224,
+      "spacing": 207,
+      "speciesWateringNotes": 22,
       "catalogs": 59,
-      "bloomMonths": 122
+      "bloomMonths": 126
     },
     "method": "Primary extension, university, government, botanical and nursery species profiles. Source measurements and regional bloom timing retained; spacing based on mature spread is explicitly an allowance. Missing values remain null. Shared establishment guidance is distinguished from species-specific notes. Nursery catalogs do not establish current inventory."
   },
@@ -892,6 +892,25 @@
       "wateringGroup": "woody"
     },
     {
+      "id": "calSagebrush",
+      "scientificName": "Artemisia californica",
+      "height": "Up to 5–8 ft",
+      "spread": null,
+      "bloom": "Mostly late summer–fall, with local variation",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "USDA NRCS: California sagebrush plant guide",
+          "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_arca11.pdf"
+        },
+        {
+          "label": "USDA Forest Service: California sagebrush",
+          "url": "https://research.fs.usda.gov/feis/species-reviews/artcal"
+        }
+      ],
+      "wateringNote": "Water while the shrub establishes, then taper summer irrigation on fast-draining sites."
+    },
+    {
       "id": "camas",
       "scientificName": "Camassia quamash",
       "height": "1–2 feet",
@@ -1031,6 +1050,25 @@
         "label": "California Flora Nursery: coast live oak",
         "url": "https://www.calfloranursery.com/plants/quercus-agrifolia/"
       }
+    },
+    {
+      "id": "coffeeberry",
+      "scientificName": "Frangula californica",
+      "height": "1–15 ft across forms",
+      "spread": "1–15 ft across forms",
+      "bloom": "Common coffeeberry typically flowers May–June, with other forms earlier or later",
+      "spacing": "Use the mature width of the local form you buy; forms vary widely.",
+      "sources": [
+        {
+          "label": "USDA NRCS: California coffeeberry plant guide",
+          "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_frca12.pdf"
+        },
+        {
+          "label": "UC Davis Arboretum: California coffeeberry",
+          "url": "https://arboretum.ucdavis.edu/all-stars/california-coffeeberry"
+        }
+      ],
+      "wateringGroup": "general"
     },
     {
       "id": "columbine",
@@ -1233,6 +1271,25 @@
       "wateringGroup": "wet"
     },
     {
+      "id": "desertBluebells",
+      "scientificName": "Phacelia campanularia",
+      "height": "0.5–2 ft",
+      "spread": "0.5–2 ft",
+      "bloom": "February–May at Joshua Tree, depending on cool-season rains",
+      "spacing": "Allow up to 2 ft of spread when thinning seedlings.",
+      "sources": [
+        {
+          "label": "California Flora Nursery: Desert bluebells",
+          "url": "https://www.calfloranursery.com/plants/phacelia-campanularia/"
+        },
+        {
+          "label": "National Park Service: Desertbells at Joshua Tree",
+          "url": "https://www.nps.gov/jotr/learn/nature/phacelia_campanularia_subsp_campanularia.htm"
+        }
+      ],
+      "wateringNote": "Keep the seedbed lightly moist during emergence in dry weather, then let the surface dry between waterings."
+    },
+    {
       "id": "desertMarigold",
       "scientificName": "Baileya multiradiata",
       "height": "18 in",
@@ -1281,6 +1338,25 @@
         }
       ],
       "wateringGroup": "woody"
+    },
+    {
+      "id": "douglasAster",
+      "scientificName": "Symphyotrichum subspicatum",
+      "height": "1–4 ft",
+      "spread": "About 2 ft per clump, spreading",
+      "bloom": "Late summer–fall",
+      "spacing": "Allow about 2 ft per starter clump and room for rhizomes.",
+      "sources": [
+        {
+          "label": "Oregon Metro: Native Plants for Willamette Valley Yards",
+          "url": "https://www.oregonmetro.gov/sites/default/files/2020/06/30/native-plants-for-Willamette-Valley-yards-booklet-high-res-20200107.pdf"
+        },
+        {
+          "label": "Oregon State Extension: Native plant picks for bees",
+          "url": "https://extension.oregonstate.edu/catalog/em-9363-native-plant-picks-bees"
+        }
+      ],
+      "wateringGroup": "wet"
     },
     {
       "id": "dropseed",
@@ -2248,6 +2324,44 @@
       "wateringGroup": "general"
     },
     {
+      "id": "oregonIris",
+      "scientificName": "Iris tenax",
+      "height": "6–14 in",
+      "spread": null,
+      "bloom": "April–June",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "University of Washington Burke Herbarium",
+          "url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax"
+        },
+        {
+          "label": "USDA Pacific Northwest native seed guide",
+          "url": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf"
+        }
+      ],
+      "wateringNote": "Water during establishment when the root zone dries. Allow a seasonal dry period once established."
+    },
+    {
+      "id": "oregonWhiteOak",
+      "scientificName": "Quercus garryana",
+      "height": "40–90 ft",
+      "spread": null,
+      "bloom": "Spring",
+      "spacing": "Allow space for a broad crown, away from buildings and overhead lines.",
+      "sources": [
+        {
+          "label": "Oregon State University Landscape Plants: Oregon white oak",
+          "url": "https://landscapeplants.oregonstate.edu/plants/quercus-garryana"
+        },
+        {
+          "label": "Audubon: Oregon white oak",
+          "url": "https://www.audubon.org/native-plants/species/oregon-white-oak"
+        }
+      ],
+      "wateringGroup": "woody"
+    },
+    {
       "id": "pacificBleedingheart",
       "scientificName": "Dicentra formosa",
       "height": "1–2 ft",
@@ -2937,6 +3051,44 @@
       "wateringGroup": "general"
     },
     {
+      "id": "scarletGilia",
+      "scientificName": "Ipomopsis aggregata",
+      "height": "Up to 3 ft",
+      "spread": null,
+      "bloom": "Summer, with timing varying by elevation",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "USDA NRCS: Scarlet gilia plant guide",
+          "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_ipag.pdf"
+        },
+        {
+          "label": "Utah State Extension: Scarlet gilia",
+          "url": "https://extension.usu.edu/rangeplants/forbs-herbaceous/scarlet-gilia"
+        }
+      ],
+      "wateringNote": "Water seedlings during dry stretches as needed. Avoid keeping the taproot wet in poorly drained soil."
+    },
+    {
+      "id": "scarletGlobemallow",
+      "scientificName": "Sphaeralcea coccinea",
+      "height": "6–12 in",
+      "spread": null,
+      "bloom": "May–July in Intermountain guidance, sometimes again after rain",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "Oregon State Extension: Central Oregon native plants",
+          "url": "https://extension.oregonstate.edu/pub/ec-1623"
+        },
+        {
+          "label": "USDA Forest Service: Scarlet globemallow",
+          "url": "https://research.fs.usda.gov/feis/species-reviews/sphcoc"
+        }
+      ],
+      "wateringGroup": "general"
+    },
+    {
       "id": "scarletMallow",
       "scientificName": "Hibiscus coccineus",
       "height": "6–8 ft",
@@ -3001,6 +3153,25 @@
         {
           "label": "University of Florida IFAS — seaside goldenrod",
           "url": "https://ask.ifas.ufl.edu/publication/SG185"
+        }
+      ],
+      "wateringGroup": "general"
+    },
+    {
+      "id": "showyFleabane",
+      "scientificName": "Erigeron speciosus",
+      "height": "1–2 ft",
+      "spread": null,
+      "bloom": "Summer into fall, depending on elevation and moisture",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "Utah Pollinator Habitat Program",
+          "url": "https://ag.utah.gov/wp-content/uploads/Erigeron-speciosus.pdf"
+        },
+        {
+          "label": "Colorado State Extension: Native herbaceous perennials",
+          "url": "https://extension.colostate.edu/resource/native-herbaceous-perennials-for-colorado-landscapes/"
         }
       ],
       "wateringGroup": "general"
