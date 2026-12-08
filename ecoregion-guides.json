@@ -2,7 +2,7 @@
   "regions": {
     "2.2.1": {
       "name": "Arctic Coastal Plain",
-      "scope": "Low Arctic tundra overlies continuous permafrost. Ice-wedge polygons, shallow thaw ponds and wet sedge flats mark the coastal plain.",
+      "scope": "From the Brooks Range foothills north to the Arctic Ocean, the land levels out into a plain where frozen ground keeps water near the surface. Ice wedges divide the tundra into polygons, some with wet centers and some with water pooled around the edges. In summer, thaw ponds and sedge flats provide feeding and breeding habitat for migratory birds.",
       "plants": [
         "arcticWillow",
         "cottonGrass",
@@ -14,7 +14,7 @@
     },
     "2.2.2": {
       "name": "Arctic Foothills",
-      "scope": "Rolling foothills rise toward the Brooks Range, with exposed gravel ridges, moist tussock tundra and streamside willow thickets.",
+      "scope": "The Arctic Foothills are the transition from the coastal plain to the Brooks Range. Wind can strip snow from a gravel ridge while adjacent hollows stay insulated under drifts, creating very different growing seasons just a short distance apart. Tussock tundra covers much of the rolling ground, and willows grow taller in sheltered stream corridors.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -28,7 +28,7 @@
     },
     "2.2.3": {
       "name": "Subarctic Coastal Plains",
-      "scope": "Coastal meadows and tidal flats meet inland sedge bogs, freshwater ponds and willow thickets.",
+      "scope": "Where western Alaska’s low coast meets the Bering Sea, water moves between tidal flats, salt-influenced meadows and inland freshwater wetlands. Small changes in elevation determine how often seawater reaches a site. Farther from the tide, sedges, peat-forming plants and willow thickets occupy a broad landscape broken by rivers and lagoons.",
       "plants": [
         "lyngbye",
         "waterSedge",
@@ -41,7 +41,7 @@
     },
     "2.2.4": {
       "name": "Seward Peninsula",
-      "scope": "Alpine ridges overlook broad lowland tundra. Sheltered draws and river valleys hold more moisture than the windswept uplands.",
+      "scope": "The Seward Peninsula projects into the Bering Strait, where marine weather reaches a landscape of tundra lowlands and inland mountain ranges. Exposed crests favor low alpine vegetation, while snow and moisture gather in valley bottoms and protected draws. Shrubs along streams can stand much taller than plants only a short climb uphill.",
       "plants": [
         "dryas",
         "crowberry",
@@ -55,7 +55,7 @@
     },
     "2.2.5": {
       "name": "Bristol Bay-Nushagak Lowlands",
-      "scope": "Wet lowlands and bogs occupy much of this Bristol Bay landscape, with dwarf-shrub heath on better-drained ground.",
+      "scope": "Rivers flowing into Bristol Bay cross a low landscape of lakes, bogs and wet meadows. Better-drained rises carry low heath, while peat and standing water limit what can grow in the hollows. The rivers link these wetlands to the bay, carrying returning salmon into a landscape where streams and floodplains are closely connected.",
       "plants": [
         "crowberry",
         "lingonberry",
@@ -70,7 +70,7 @@
     },
     "2.2.6": {
       "name": "Aleutian Islands",
-      "scope": "Ocean winds and cool, wet weather shape the islands’ treeless coastal meadows and low maritime heath.",
+      "scope": "The Aleutian chain stretches into the North Pacific, and its cool maritime climate and strong winds favor low vegetation across exposed ground. Grassy coastal slopes and heath give way to bare rock and alpine ground on higher volcanic islands. Seabird colonies connect sea and land, bringing nutrients ashore on islands where birds can nest in relative safety.",
       "plants": [
         "crowberry",
         "beachRye",
@@ -83,7 +83,7 @@
     },
     "2.3.1": {
       "name": "Brooks Range/Richardson Mountains",
-      "scope": "High ridges and gravel slopes support sparse alpine tundra. Sedges and willows grow in the moister valley bottoms.",
+      "scope": "The Brooks Range and Richardson Mountains form an Arctic mountain belt of exposed peaks, gravel ridges and glacially shaped valleys. Wind, snow cover and drainage help explain why sparse alpine plants occupy one slope while sedges and willows flourish below. Through the long summer daylight, plants in sheltered valleys use a short growing season to put on most of their annual growth.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -97,7 +97,7 @@
     },
     "3.1.1": {
       "name": "Interior Forested Lowlands and Uplands",
-      "scope": "Boreal woodland covers much of Alaska’s interior. Dry forest edges contrast with cold spruce understories and wet depressions.",
+      "scope": "Much of interior Alaska lies far from the ocean’s moderating influence, with warm summer days and intensely cold winters. Drainage and exposure can matter as much as the regional climate. Well-drained sites support taller boreal woodland, while cold and wet soils, sometimes underlain by permafrost, favor slower-growing spruce and peat-forming vegetation.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -118,7 +118,7 @@
     },
     "3.1.2": {
       "name": "Interior Bottomlands",
-      "scope": "Interior rivers cross broad floodplains, with open terraces, spruce margins and wetlands along the river bottoms.",
+      "scope": "Interior rivers repeatedly rearrange these lowlands, carving banks and depositing fresh silt on bars and terraces. Willows can establish on young deposits before longer-lived trees settle on higher, more stable ground. Older channels and backwaters hold wet meadows and ponds that remain distinct from the better-drained forest margins.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -137,7 +137,7 @@
     },
     "3.1.3": {
       "name": "Yukon Flats",
-      "scope": "The Yukon River crosses a wide interior basin with forested terraces, oxbows, thaw lakes and wet margins.",
+      "scope": "The Yukon Flats spread across a broad low basin where the Yukon and its tributaries leave oxbows, marshes and shifting bars. Many ponds differ from year to year as flooding and water levels change. Forested terraces and willow-covered riverbanks sit close to open water and sedge wetlands, making the basin a major gathering place for summer waterbirds.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -157,7 +157,7 @@
     },
     "3.2.1": {
       "name": "Ogilvie Mountains",
-      "scope": "Rocky subalpine slopes and ridges enclose sheltered valleys with spruce and low-growing vegetation.",
+      "scope": "In these mountains near the Alaska–Yukon border, ridges and exposed slopes sit above sheltered valleys with sparse boreal woodland. Loose rock and a short growing season limit plant cover on the high ground. Below, accumulated soil and protection from wind allow spruce and shrubs to take hold in places where the upper slopes remain open.",
       "plants": [
         "dryas",
         "lingonberry",
@@ -175,7 +175,7 @@
     },
     "5.2.1": {
       "name": "Northern Lakes and Forests",
-      "scope": "Glaciation left a landscape of lakes, sandy soils and bogs interspersed with cool mixed forests.",
+      "scope": "Glaciers left behind the lakes, sandy deposits and poorly drained hollows that define this part of the upper Great Lakes country. Pine and other trees can establish on well-drained sand, while cool mixed forests occupy more sheltered ground. Along lake shores and in isolated bogs, the water table shapes plant communities almost from one step to the next.",
       "plants": [
         "bluestem",
         "bunchberry",
@@ -203,7 +203,7 @@
     },
     "5.2.2": {
       "name": "Northern Minnesota Wetlands",
-      "scope": "Broad peatlands and sedge wetlands occupy this flat glacial plain. Forested upland islands rise above the wet ground.",
+      "scope": "A nearly flat former glacial lakebed allowed water to drain slowly and peat to build over thousands of years. Some areas are rain-fed bogs, while others receive mineral-rich water moving through the landscape. Forested islands and old beach ridges rise slightly above the peatlands, creating strips of firmer ground through an otherwise wet region.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -222,7 +222,7 @@
     },
     "5.3.1": {
       "name": "Northern Appalachian and Atlantic Maritime Highlands",
-      "scope": "The northern Appalachian uplands and maritime highlands have rocky slopes, cool mixed forests and freshwater lakes and streams.",
+      "scope": "From northern Appalachian mountains to Atlantic-facing uplands, elevation and the ocean both influence temperature and moisture. Hardwood forests are common on many lower slopes, and cooler high ground favors spruce and fir. Glacially shaped lakes, streams and rocky openings interrupt the forest and bring wet and dry habitats into close contact.",
       "plants": [
         "columbine",
         "bunchberry",
@@ -251,7 +251,7 @@
     },
     "5.3.3": {
       "name": "North Central Appalachians",
-      "scope": "Dissected plateaus support hardwood forests, with sunny upland openings, moist understories and low stream corridors.",
+      "scope": "Streams have carved deep valleys into this elevated stretch of the Appalachian Plateau. The upland forest includes cool, moist stands, while steep slopes and stream bottoms offer different light and soil conditions. The high ground changes slowly, but the valleys concentrate runoff and connect habitats that can feel quite different from the plateaus above.",
       "plants": [
         "bluestem",
         "geranium",
@@ -277,7 +277,7 @@
     },
     "6.1.1": {
       "name": "Interior Highlands and Klondike Plateau",
-      "scope": "Interior hills and plateaus include warm exposed slopes, cool spruce woods and poorly drained tussock tundra.",
+      "scope": "In these hills of interior Alaska and the Yukon, slope direction helps decide where forest grows and how tall it gets. Sunny exposed slopes warm and dry more readily than sheltered, cold ground. Spruce woodland, poorly drained tussock tundra and better-drained openings can therefore occur on different faces of the same hill.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -296,7 +296,7 @@
     },
     "6.1.2": {
       "name": "Alaska Range",
-      "scope": "High alpine ridges and glaciers dominate the range. Lower sheltered valleys support shrubs and taller vegetation.",
+      "scope": "Glaciated peaks and braided rivers shape the Alaska Range, with moving ice and meltwater continually exposing new ground. Plants on the high slopes endure wind, cold and short summers. In sheltered lower valleys, deeper soils and a longer growing season allow taller shrubs and woodland to form patches along terraces and streams.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -314,7 +314,7 @@
     },
     "6.1.3": {
       "name": "Copper Plateau",
-      "scope": "The Copper River basin has gravel terraces and spruce woodlands alongside river flats, bogs and wet meadows.",
+      "scope": "The Copper Plateau sits within a great ring of Alaskan mountain ranges, where glacial history left broad terraces and poorly drained low ground. The Copper River and its tributaries continue to move gravel and silt through the basin. Spruce woodland on firmer soils gives way to wet meadows and bogs below.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -333,7 +333,7 @@
     },
     "6.1.4": {
       "name": "Wrangell and St. Elias Mountains",
-      "scope": "Glaciated peaks and sparsely vegetated slopes rise above sheltered river valleys and scattered patches of tundra and woodland.",
+      "scope": "Some of North America’s largest mountain glaciers lie in the Wrangell and St. Elias ranges. Ice, exposed rock and snow dominate the highest elevations, but meltwater also feeds river corridors where sediment accumulates in valleys. Low tundra and scattered woodland develop where surfaces are stable enough and the season long enough for roots to establish.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -351,7 +351,7 @@
     },
     "6.2.3": {
       "name": "Columbia Mountains/Northern Rockies",
-      "scope": "Rugged ranges and conifer forests enclose moist valleys and streams. Exposed slopes and openings tend to be much drier.",
+      "scope": "Rugged northern mountain ranges channel moisture into valleys while exposed slopes dry more quickly. Conifer forest gives way to openings on rocky ground and to wet meadows or streams at valley bottoms. A sunny south-facing slope can feel much warmer and drier than a forested slope across the same valley.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -373,7 +373,7 @@
     },
     "6.2.4": {
       "name": "Canadian Rockies",
-      "scope": "High ridges and subalpine forests overlook drier valleys, with wet meadows in sheltered low spots.",
+      "scope": "Valleys cut by ice and rivers sit below the high, often bare ridges of the Canadian Rockies. Subalpine forests thrive where snow provides summer moisture and terrain offers shelter. Warm, exposed valley sides dry earlier, while meltwater can keep meadows and stream edges wet well into the growing season.",
       "plants": [
         "bluebunch",
         "barberry",
@@ -392,7 +392,7 @@
     },
     "6.2.5": {
       "name": "North Cascades",
-      "scope": "Moist forests west of the Cascade crest give way to drier east-side slopes. High meadows lie above much of the forest.",
+      "scope": "The Cascade crest divides weather as well as water. Moist Pacific air rises on the west side, helping sustain lush forests, while eastern slopes lie in a rain shadow and dry more readily. Snow lingers at elevation, making the season much shorter in high meadows than in even nearby lowland woods.",
       "plants": [
         "buckwheat",
         "bunchberry",
@@ -416,7 +416,7 @@
     },
     "6.2.7": {
       "name": "Cascades",
-      "scope": "Conifer forests cover these volcanic mountains, interrupted by meadow openings and streams draining the high slopes.",
+      "scope": "Volcanic peaks, lava and ash helped build the Cascades, and streams continue to cut through the range. Conifer forests cover much of the lower and middle slopes, with snowmelt feeding meadow openings and streamside soils. Along the climb to a high ridge, forest thins and the growing season can shrink by weeks.",
       "plants": [
         "woolly",
         "salal",
@@ -439,7 +439,7 @@
     },
     "6.2.8": {
       "name": "Eastern Cascades Slopes and Foothills",
-      "scope": "Dry ponderosa pine slopes and open foothills lie in the Cascade rain shadow. Stream corridors provide pockets of moist soil.",
+      "scope": "East of the Cascade crest, summers are drier and the open woods often look very different from the rain-fed forests to the west. Ponderosa pine can share the uplands with grasses and low shrubs, especially where fire historically kept stands open. Creeks shelter wetter plants that rarely thrive on the exposed slopes above.",
       "plants": [
         "bluebunch",
         "barberry",
@@ -460,7 +460,7 @@
     },
     "6.2.9": {
       "name": "Blue Mountains",
-      "scope": "Bunchgrass slopes, open pine forest and seasonally wet mountain meadows share these interior uplands.",
+      "scope": "The Blue Mountains rise above arid interior basins. Their slopes catch enough moisture to support pine and other conifers, while drier ridges and lower ground carry bunchgrasses. Snowmelt collects in high meadows and valley bottoms, where wet spring conditions can give way to much drier soils by late summer.",
       "plants": [
         "bluebunch",
         "buckwheat",
@@ -482,7 +482,7 @@
     },
     "6.2.10": {
       "name": "Middle Rockies",
-      "scope": "Dry foothills rise into conifer woodland, with moist mountain meadows and stream corridors at higher elevations.",
+      "scope": "The Middle Rockies span several ranges and basin edges, so the landscape changes sharply along an elevation gradient. Dry foothills and open woodland transition to cooler conifer forests on higher slopes. Snow-fed streams and damp meadows thread through both, with steep changes in exposure and moisture across a single hillside.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -505,7 +505,7 @@
     },
     "6.2.11": {
       "name": "Klamath Mountains",
-      "scope": "Steep terrain and varied bedrock bring dry oak openings, mixed forest and moist streambanks close together.",
+      "scope": "The Klamath Mountains bring together steep terrain, a mix of rock types and influences from both the coast and the interior. Some soils derived from serpentine rock support distinctive plant communities. Dry oak openings can sit near cool conifer forest or lush stream corridors, a patchwork that helps explain the region’s botanical diversity.",
       "plants": [
         "woolly",
         "oregonGrape",
@@ -531,7 +531,7 @@
     },
     "6.2.12": {
       "name": "Sierra Nevada",
-      "scope": "The Sierra Nevada rises from dry, rocky foothills through conifer forest to high meadows and alpine terrain.",
+      "scope": "The Sierra Nevada rises from foothill grasslands and oak woods through bands of conifer forest, then reaches high meadows and sparse alpine ground. Winter snow helps supply water to streams and wet meadows long after the foothills dry. The east side drops more steeply toward the much drier Great Basin.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -554,7 +554,7 @@
     },
     "6.2.13": {
       "name": "Wasatch and Uinta Mountains",
-      "scope": "Dry foothills and open mountain slopes rise into forests and high-elevation wet meadows.",
+      "scope": "The Wasatch and Uinta mountains rise above dry basins and foothills. Higher slopes catch and hold snow that feeds streams and mountain wetlands into the summer. Open, sunny lower ground can dry early, while north-facing slopes and high meadows remain cool, especially where water moves slowly through the valley floors.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -574,7 +574,7 @@
     },
     "6.2.14": {
       "name": "Southern Rockies",
-      "scope": "Warm foothills give way to cooler montane forests and high peaks. Mountain valleys hold wet meadows and headwater streams.",
+      "scope": "The Southern Rockies have an unusually large span of elevations, from warm foothills to alpine tundra above treeline. Forests change upslope, and slopes that face away from the sun can hold snow longer than nearby exposed ridges. Snow-fed valleys and mountain meadows offer wet habitat amid a generally much drier landscape.",
       "plants": [
         "blueGrama",
         "blueColumbine",
@@ -596,7 +596,7 @@
     },
     "6.2.15": {
       "name": "Idaho Batholith",
-      "scope": "The central Idaho mountains contain deep, warm canyons and cooler forested uplands.",
+      "scope": "The granitic Idaho Batholith underlies mountains and some of the deepest river canyons in the interior Northwest. Forest and meadow occupy the higher, cooler ground, while sun-baked canyon slopes can support open grass and shrubs. Narrow creeks and springs bring pockets of moisture into otherwise dry, rocky terrain.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -615,7 +615,7 @@
     },
     "7.1.1": {
       "name": "Ahklun and Kilbuck Mountains",
-      "scope": "Cool, exposed tundra covers much of the uplands. Streams and protected valleys support wetter meadows and sedges.",
+      "scope": "In southwestern Alaska, exposed ridges in the Ahklun and Kilbuck mountains stand above broad lowland valleys. Wind and a short season favor low tundra on the upper slopes. Streams and snowmelt keep parts of the valley floor wet long after the higher ground drains, supporting sedges and other moisture-loving vegetation.",
       "plants": [
         "crowberry",
         "arcticWillow",
@@ -632,7 +632,7 @@
     },
     "7.1.2": {
       "name": "Alaska Peninsula Mountains",
-      "scope": "Wind-exposed alpine heath grades into sheltered willow scrub and coastal meadows.",
+      "scope": "Ocean weather reaches both sides of the Alaska Peninsula, where volcanic mountains rise close to the shore. Alpine heath occupies windswept slopes, with taller willows in sheltered drainages. Coastal meadows and lake margins offer lower, wetter ground in a landscape strongly shaped by wind and elevation.",
       "plants": [
         "crowberry",
         "arcticWillow",
@@ -648,7 +648,7 @@
     },
     "7.1.3": {
       "name": "Cook Inlet",
-      "scope": "Glacial deposits around Cook Inlet support spruce and birch woodland, along with extensive freshwater wetlands.",
+      "scope": "Cook Inlet extends well inland between mountain ranges, and its surrounding lowlands preserve layers of glacial gravel, silt and clay. Spruce and birch grow on some well-drained surfaces, while peat builds slowly in freshwater bogs and marshes. Tidal influence along the inlet adds another set of conditions close to the shore.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -671,7 +671,7 @@
     },
     "7.1.4": {
       "name": "Pacific Coastal Mountains",
-      "scope": "Steep coastal mountains rise from wet lowland forests and stream valleys to exposed alpine terrain.",
+      "scope": "Pacific storms feed glaciers and dense lowland forests along the coastal mountains. In a short distance from sea level, the climate changes from mild and wet to snowy and exposed enough to limit tree growth. Meltwater moves through steep valleys, feeding streams and creating moist openings where the forest canopy breaks.",
       "plants": [
         "crowberry",
         "bunchberry",
@@ -692,7 +692,7 @@
     },
     "7.1.5": {
       "name": "Coastal Western Hemlock-Sitka Spruce Forests",
-      "scope": "A cool, rainy coast supports hemlock and Sitka spruce forest, with meadows, beaches and estuaries along the shore.",
+      "scope": "Coastal fog and frequent rain support tall western hemlock and Sitka spruce along the North Pacific. Downed trees can become seedbeds for new growth, giving the understory a varied structure. Beaches, estuaries and headlands break up the forests, exposing plants there to salt and wind that the forest interior largely escapes.",
       "plants": [
         "beachRye",
         "bunchberry",
@@ -711,7 +711,7 @@
     },
     "7.1.7": {
       "name": "Strait of Georgia/Puget Lowland",
-      "scope": "Glacial outwash, forests and prairie remnants occupy these sheltered coastal lowlands. Wet depressions interrupt well-drained gravels.",
+      "scope": "Glaciers scoured these lowlands and left behind gravels as well as fine sediments. Dry outwash supported some open prairies and oak woodland, and Native burning helped maintain open habitats in parts of the region. Poorly drained hollows and marine shorelines support very different plants from the gravel terraces above.",
       "plants": [
         "clarkia",
         "salal",
@@ -736,7 +736,7 @@
     },
     "7.1.8": {
       "name": "Coast Range",
-      "scope": "Wet maritime forests cover much of the Coast Range. Exposed openings and stream corridors have distinct growing conditions.",
+      "scope": "The Coast Range takes the first brunt of many Pacific storms. Its wet forests send streams down steep valleys, while windswept headlands and forest openings experience more sun and exposure. Deep shade, winter rain and summer drying can all occur within this maritime region, depending on where a site sits.",
       "plants": [
         "woolly",
         "salal",
@@ -762,7 +762,7 @@
     },
     "7.1.9": {
       "name": "Willamette Valley",
-      "scope": "The valley historically supported prairie and oak woodland, with seasonally wet meadows and floodplains on lower ground.",
+      "scope": "Between the Coast Range and Cascades, the Willamette Valley once held broad prairies and open oak woodland, some maintained by Indigenous burning. Winter rains recharge the soils, but uplands dry in summer. Floodplains and seasonal wetlands hold water longer and still interrupt a landscape now largely given to farms and towns.",
       "plants": [
         "clarkia",
         "oregonGrape",
@@ -786,7 +786,7 @@
     },
     "8.1.1": {
       "name": "Eastern Great Lakes Lowlands",
-      "scope": "Glacial deposits and lake plains give this Great Lakes region its low relief. Mixed woods and freshwater shores sit alongside extensive farmland.",
+      "scope": "Ice and meltwater flattened parts of the eastern Great Lakes basin and laid down sand, gravel and fine lake sediments. Those deposits still influence which woods or wetlands can grow on a site. Much of the region is farmland today, but freshwater shores, old wetlands and mixed woods retain parts of the earlier landscape.",
       "plants": [
         "bluestem",
         "geranium",
@@ -817,7 +817,7 @@
     },
     "8.1.3": {
       "name": "Northern Allegheny Plateau",
-      "scope": "The rolling Allegheny Plateau has wooded slopes and ridges cut by stream valleys, with drier openings along the uplands.",
+      "scope": "The Northern Allegheny Plateau looks gently rolling at its highest points, but streams have cut through it into a network of valleys. Hardwood forest is widespread, with sunnier, drier conditions on ridges and more shelter lower on the slopes. Soil depth and slope position often tell you more about a site’s moisture than the hill’s height alone.",
       "plants": [
         "njTea",
         "columbine",
@@ -843,7 +843,7 @@
     },
     "8.1.4": {
       "name": "North Central Hardwood Forests",
-      "scope": "Hardwood forests and oak openings mark a transition between prairie and northern forest. Moist depressions punctuate the glacial terrain.",
+      "scope": "These glaciated hardwood uplands lie between the northern forests and the prairie country farther south and west. Oak openings share the region with richer hardwood woods and wetland pockets. Remnants often survive on terrain less suited to farming, including steep slopes, shallow soils and hollows where water collects.",
       "plants": [
         "bergamot",
         "geranium",
@@ -874,7 +874,7 @@
     },
     "8.1.5": {
       "name": "Driftless Area",
-      "scope": "Steep bluffs, wooded ravines and broad valley bottoms break up this unglaciated landscape. Dry prairie survives on some exposed slopes.",
+      "scope": "Much of the Driftless Area escaped the most recent ice sheets, leaving rivers time to carve steep bluffs and deep ravines. Prairie plants persist on some sunny, dry slopes, while shaded ravines stay cool and retain moisture. Floodplains and spring-fed streams add another kind of habitat at the bottom of the same slopes.",
       "plants": [
         "sideoats",
         "columbine",
@@ -914,7 +914,7 @@
     },
     "8.1.6": {
       "name": "Southern Michigan/Northern Indiana Drift Plains",
-      "scope": "Sandy outwash, oak woodland and glacial wetlands form a patchwork across these low, rolling plains.",
+      "scope": "The retreating ice left this region with sandy outwash, rolling terrain and low basins where water lingers. Oak woodland and dry openings can occur on coarse deposits that drain quickly. Nearby wetlands and lake margins hold finer sediments or higher groundwater, helping explain the patchwork of vegetation across seemingly similar lowlands.",
       "plants": [
         "bluestem",
         "geranium",
@@ -951,7 +951,7 @@
     },
     "8.1.7": {
       "name": "Northeastern Coastal Zone",
-      "scope": "Rocky and sandy uplands support oak and pine woods, with freshwater ponds and wetlands interspersed across the glacial terrain.",
+      "scope": "Glacial ice left behind shallow rocky soils, sandy deposits and kettle ponds across the northeastern coastal uplands. Oak and pine woods reflect that varied ground and the influence of a milder coastal climate. Freshwater wetlands and pond margins can sustain wetter vegetation even where nearby uplands dry early in summer.",
       "plants": [
         "njTea",
         "columbine",
@@ -974,7 +974,7 @@
     },
     "8.1.8": {
       "name": "Acadian Plains and Hills",
-      "scope": "Glaciated plains and hills support cool mixed forests, with rocky openings and freshwater wetlands along streams and lakes.",
+      "scope": "In coastal Maine and the adjacent Maritimes, glacial soils and a cool maritime climate help shape a landscape of mixed woods, lakes and streams. Bedrock exposures and thin soils leave scattered openings, while sheltered valleys and freshwater edges hold moisture. The ocean moderates the season along the coast, with stronger temperature swings inland.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -1002,7 +1002,7 @@
     },
     "8.1.10": {
       "name": "Erie Drift Plain",
-      "scope": "Rolling glacial uplands historically supported beech and maple woods. Wet depressions and valley floors interrupt the better-drained ground.",
+      "scope": "South of Lake Erie, glacial drift forms rolling uplands cut by streams. Beech and maple once covered much of the better-drained ground, while thicker sediments and poorly drained basins support wetland patches. Season, slope and drainage still distinguish these habitats even where farming and towns have changed the landscape.",
       "plants": [
         "bergamot",
         "geranium",
@@ -1031,7 +1031,7 @@
     },
     "8.2.1": {
       "name": "Southeastern Wisconsin Till Plains",
-      "scope": "Glacial till forms rolling uplands with oak-savanna remnants, woodland edges and wet depressions.",
+      "scope": "Glacial till built much of southeastern Wisconsin’s rolling terrain, leaving mixtures of clay, sand and stone. Prairie and oak savanna historically occupied drier openings, while woods and wetlands grew where shade and water favored them. Slight changes in elevation can separate a well-drained oak site from a depression that stays wet well into summer.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1067,7 +1067,7 @@
     },
     "8.2.2": {
       "name": "Huron/Erie Lake Plains",
-      "scope": "Flat, former lakebeds lie below old sandy beach ridges. The lowest soils drain slowly and support freshwater wetlands.",
+      "scope": "The Huron and Erie lake plains were once under larger glacial lakes. Their old shorelines survive as sandy beach ridges that rise above flatter, finer-grained ground. Those ridges drain quickly, while wet woods and marshes historically occupied many of the lower areas before widespread drainage and farming.",
       "plants": [
         "bluestem",
         "geranium",
@@ -1097,7 +1097,7 @@
     },
     "8.2.3": {
       "name": "Central Corn Belt Plains",
-      "scope": "Farms now cover much of this former tallgrass prairie. Prairie remnants, wooded stream edges and low swales persist.",
+      "scope": "Deep soils and relatively flat ground made these former tallgrass prairies some of the most extensively farmed land in the country. Prairie remnants now often occupy small sites such as old rail corridors or protected reserves. Stream edges and low swales add wetter conditions to a landscape whose original plant communities formed along subtle differences in drainage.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1135,7 +1135,7 @@
     },
     "8.2.4": {
       "name": "Eastern Corn Belt Plains",
-      "scope": "Rolling glacial plains and fertile farmland dominate. Beech woods and moist depressions survive where land has escaped cultivation.",
+      "scope": "The eastern Corn Belt’s fertile glacial plains formerly held a mix of hardwood woods, wetlands and openings. As fields expanded and wet soils were drained, many of the surviving woods and marshes became isolated. Clay-rich low spots can hold water into spring, while gently rolling uplands dry earlier and support different plants.",
       "plants": [
         "bergamot",
         "waterleaf",
@@ -1171,7 +1171,7 @@
     },
     "8.3.1": {
       "name": "Northern Piedmont",
-      "scope": "Low rolling hills and valleys lie between the Appalachians and the Atlantic Coastal Plain. Oak and hickory woods, rocky openings and stream corridors mark differences in slope and drainage.",
+      "scope": "The Northern Piedmont is the first rise of higher ground inland from the Atlantic Coastal Plain. Its bedrock varies from weathered crystalline rock to the red sandstone and shale of old rift basins. That variation helps explain why nearby hills can have very different soils, from shallow and stony on exposed slopes to deeper and better watered in creek valleys.\n\nMuch of this region became farmland or suburbs, yet stream corridors and wooded rocky slopes still hold patches of oak and hickory forest. Open fields and rocky outcrops receive full sun but can drain very differently, while lower stream terraces may flood in spring. Those differences are often more useful for choosing a planting site than the regional label alone.",
       "plants": [
         "njTea",
         "columbine",
@@ -1203,7 +1203,7 @@
     },
     "8.3.2": {
       "name": "Interior River Valleys and Hills",
-      "scope": "Major rivers wind between wooded hills and rocky bluffs. Floodplains and low river terraces contrast with drier slopes above.",
+      "scope": "Large interior rivers cross this region between wooded hills, dry bluffs and wide valley floors. High terraces may sit beyond ordinary flooding, while lower forests and wetlands are regularly renewed by sediment. The best clue to how much water a site will hold may be where it sits above the river, even when the land looks flat from a distance.",
       "plants": [
         "bluestem",
         "waterleaf",
@@ -1242,7 +1242,7 @@
     },
     "8.3.3": {
       "name": "Interior Plateau",
-      "scope": "Limestone terrain supports rocky glades, hardwood forest and stream valleys, sometimes with very different soils only a short distance apart.",
+      "scope": "Limestone underlies much of the Interior Plateau, and water can dissolve it to form caves, springs and sinkholes. Bare or shallow limestone glades may heat up and dry quickly, even as nearby woods and spring-fed stream valleys stay cool. That sharp moisture and soil contrast allows very different plant communities to share a small area.",
       "plants": [
         "poppyMallow",
         "geranium",
@@ -1280,7 +1280,7 @@
     },
     "8.3.4": {
       "name": "Piedmont",
-      "scope": "Rolling uplands between the mountains and the coastal plain support mixed forest, with gentler, moister land along rivers and creeks.",
+      "scope": "The southern Piedmont rises gradually from the coastal plain toward the Appalachian foothills. Deeply weathered soils, old farmland and regenerating woods are common across its rolling terrain. The old pattern of mixed forest and wetlands is easiest to see along creeks, where flowing water and periodic flooding create cooler ground than the adjacent uplands.",
       "plants": [
         "butterflyMilkweed",
         "coralHoneysuckle",
@@ -1306,7 +1306,7 @@
     },
     "8.3.5": {
       "name": "Southeastern Plains",
-      "scope": "Sandy uplands and pine woodlands cover much of these rolling plains. Freshwater wetlands occupy low spots and stream valleys.",
+      "scope": "Across the Southeastern Plains, sandy and loamy sediments form low hills cut by shallow stream valleys. Pine woods occupy much of the better-drained ground, while hardwoods and wetlands follow streams. A sunny sandhill can dry rapidly after rain even when a low depression nearby holds fresh water for much of the season.",
       "plants": [
         "spottedBeebalm",
         "mistflower",
@@ -1331,7 +1331,7 @@
     },
     "8.3.6": {
       "name": "Mississippi Valley Loess Plains",
-      "scope": "Wind-deposited silt forms bluffs and rolling hills above the Mississippi floodplain, cut by shaded ravines and moist terraces.",
+      "scope": "Wind deposited deep layers of silt along the eastern side of the Mississippi Valley. Streams carve that soft material into steep ravines and bluffs, where sheltered woodland can be cooler and moister than the exposed hilltops. The bluff edge drops toward terraces and floodplains that have a different water regime from the loess uplands.",
       "plants": [
         "whiteIndigo",
         "spicebush",
@@ -1354,7 +1354,7 @@
     },
     "8.3.7": {
       "name": "South Central Plains",
-      "scope": "Pine forest and woodland cover the better-drained ground, with hardwood bottomlands and wetlands along rivers.",
+      "scope": "In the South Central Plains, pine forest covers many uplands while broad river bottoms support more flood-tolerant hardwoods. Fire helped maintain openings in some upland woods, and flooding continues to shape lower forests. Sloughs, old channels and low flats can hold standing water after the surrounding ground has drained.",
       "plants": [
         "spottedBeebalm",
         "coralHoneysuckle",
@@ -1376,7 +1376,7 @@
     },
     "8.3.8": {
       "name": "East Central Texas Plains",
-      "scope": "The Post Oak Savanna has sandy uplands dotted with oaks and grassland openings, with wetter creek bottoms.",
+      "scope": "The Post Oak Savanna lies where eastern forests give way to more open Texas grasslands. Sandy uplands support post oak and grasses, with woodland shade and wetter soils along creeks. The balance between open grassland and woody cover has been shaped by fire, grazing and changes in how land is used.",
       "plants": [
         "sideoats",
         "redbud",
@@ -1392,7 +1392,7 @@
     },
     "8.4.1": {
       "name": "Ridge and Valley",
-      "scope": "Long, parallel ridges flank valleys with different bedrock and soils. Dry ridgelines and sheltered woodland contrast with moist valley bottoms.",
+      "scope": "From above, this Appalachian region has a striped appearance, with ridges tracking bands of erosion-resistant rock and valleys carved in softer material. Some valleys have limestone soils while many ridges have more acidic, rocky ground. Those differences matter for vegetation, alongside the usual contrast between exposed ridges and sheltered stream bottoms.",
       "plants": [
         "bluestem",
         "mossPhlox",
@@ -1425,7 +1425,7 @@
     },
     "8.4.2": {
       "name": "Central Appalachians",
-      "scope": "Forested mountains and plateaus are deeply cut by streams. Exposed slopes give way to cool coves and narrow valley floors.",
+      "scope": "Steep slopes and branching stream valleys divide the central Appalachian uplands. Cooler coves and north-facing slopes shelter plants that would struggle on dry, exposed ridges. Streams carry runoff from large forested areas through relatively narrow valley bottoms, making flood and moisture patterns important even within small stretches of woods.",
       "plants": [
         "mossPhlox",
         "ragwort",
@@ -1454,7 +1454,7 @@
     },
     "8.4.3": {
       "name": "Western Allegheny Plateau",
-      "scope": "Dissected uplands support woods on steep slopes and valley wetlands along streams.",
+      "scope": "The Western Allegheny Plateau is a dissected upland, with forested hills separated by deep stream valleys. Steep ground can keep woods intact where gentler slopes have been converted to farms or settlements. Rich soils accumulate in sheltered ravines and stream bottoms, while the exposed upper slopes often stay drier.",
       "plants": [
         "njTea",
         "waterleaf",
@@ -1486,7 +1486,7 @@
     },
     "8.4.4": {
       "name": "Blue Ridge",
-      "scope": "High ridges and moist, sheltered coves sit close together in the Blue Ridge. Elevation and slope strongly shape its forests.",
+      "scope": "The Blue Ridge rises steeply from the surrounding foothills, with strong differences in climate across elevations. Sun and wind dry out some ridges, while moisture and deeper soils collect in coves. These protected hollows can hold diverse hardwood forests, even close to places where high peaks and exposed slopes support a very different mix of plants.",
       "plants": [
         "mossPhlox",
         "ragwort",
@@ -1511,7 +1511,7 @@
     },
     "8.4.5": {
       "name": "Ozark Highlands",
-      "scope": "Rocky limestone and dolomite glades break up oak forests. Springs, streams and wetlands occupy lower valleys.",
+      "scope": "The Ozark Highlands are a plateau deeply cut by rivers, with limestone and dolomite close to the surface in many places. Thin soils on glades support open, sun-loving vegetation, often within a matrix of oak forest. Water can move underground through cracks and caves and reappear at springs that feed clear streams and valley wetlands.",
       "plants": [
         "sideoats",
         "redbud",
@@ -1546,7 +1546,7 @@
     },
     "8.4.6": {
       "name": "Boston Mountains",
-      "scope": "Sandstone uplands rise above deeply cut ravines, with drier open slopes and cool sheltered woods along streams.",
+      "scope": "The Boston Mountains are the high, rugged edge of the Ozarks, with sandstone slopes and deeply cut streams. Rocky openings on the uplands can be hot and dry in summer. A sheltered ravine below may hold cooler air and moist soil, with hardwoods and understory plants that rarely occupy the exposed ridges.",
       "plants": [
         "bluestem",
         "geranium",
@@ -1569,7 +1569,7 @@
     },
     "8.4.7": {
       "name": "Arkansas Valley",
-      "scope": "The broad Arkansas River valley contains dry terraces and wooded slopes above freshwater floodplains.",
+      "scope": "The Arkansas River crosses a broad valley between the Ozark and Ouachita uplands. Older river terraces and rolling hills sit above active floodplains, with drier oak habitat on some slopes. Along low banks and former channels, water and sediment create wetter soil than on terraces that may be only slightly higher.",
       "plants": [
         "whiteIndigo",
         "redbud",
@@ -1592,7 +1592,7 @@
     },
     "8.4.8": {
       "name": "Ouachita Mountains",
-      "scope": "Rocky ridges support pine and oak forest, while lower valleys and stream edges hold moisture longer.",
+      "scope": "Long ridges in the Ouachitas run broadly east to west. Across a single ridge, sunny slopes can support open pine and oak while sheltered slopes retain more moisture. The streams below cut through the rugged terrain and provide narrow corridors where soil and shade favor a different set of plants.",
       "plants": [
         "bluestem",
         "coralHoneysuckle",
@@ -1609,7 +1609,7 @@
     },
     "8.4.9": {
       "name": "Southwestern Appalachians",
-      "scope": "Forested plateaus and hills have exposed uplands, shady ravines and wet stream corridors.",
+      "scope": "Here the Appalachian uplands form forested plateaus, gorges and escarpments. Rocky ledges and exposed openings can be dry, even where tall forests occupy adjacent sheltered slopes. Streams join through deep ravines, supporting moist woodland and floodplain habitat well below the uplands.",
       "plants": [
         "butterflyMilkweed",
         "ragwort",
@@ -1635,7 +1635,7 @@
     },
     "8.5.1": {
       "name": "Middle Atlantic Coastal Plain",
-      "scope": "Low coastal terraces include sandy uplands, acidic woodland and freshwater wetlands. Salt exposure increases close to the shore.",
+      "scope": "The Middle Atlantic Coastal Plain is built of younger sediments laid down by rivers and seas. Sandy terraces drain quickly, while broad lowlands can hold seasonally high groundwater. Near the shore, tides and salt shape habitat, so a freshwater swamp and a tidal marsh may be close together while supporting quite different vegetation.",
       "plants": [
         "beachPlum",
         "bayberry",
@@ -1663,7 +1663,7 @@
     },
     "8.5.2": {
       "name": "Mississippi Alluvial Plain",
-      "scope": "The Mississippi River built a broad low floodplain of terraces, backwater depressions and bottomland forests with varied flooding patterns.",
+      "scope": "The Mississippi and its tributaries deposited the sediments that make up this broad, flat plain. Old channels, natural levees and backswamps record repeated floods and shifts in the river’s course. Much of the historic bottomland forest is now farmland, but remaining patches still show how small differences in elevation determine the duration of flooding.",
       "plants": [
         "switchgrass",
         "pecan",
@@ -1685,7 +1685,7 @@
     },
     "8.5.3": {
       "name": "Southern Coastal Plain",
-      "scope": "Low coastal plains contain sandy pine flatwoods, drier upland openings and freshwater wetlands.",
+      "scope": "The Southern Coastal Plain includes sandy terraces, pine flatwoods and a network of freshwater wetlands. Flatwoods can flood or saturate in wet months and dry substantially in other seasons. Fire, along with that alternating water cycle, helped maintain open pine habitat and its understory in parts of the region.",
       "plants": [
         "spottedBeebalm",
         "clethra",
@@ -1710,7 +1710,7 @@
     },
     "8.5.4": {
       "name": "Atlantic Coastal Pine Barrens",
-      "scope": "Dry, acidic sands support pitch pine and scrub oak. Lower pockets hold acidic wetlands, including bogs and the edges of freshwater streams.",
+      "scope": "The Pine Barrens take their name from sandy, acidic soils with low fertility. Pitch pine and scrub oak thrive in some of the driest places, where periodic fire has helped maintain open growth. Below those sand ridges, the high water table supports wetland vegetation along streams and in bogs, some only a short walk from dry barrens.",
       "plants": [
         "sweetfern",
         "beachPlum",
@@ -1727,7 +1727,7 @@
     },
     "9.2.1": {
       "name": "Aspen Parkland/Northern Glaciated Plains",
-      "scope": "Rolling glacial terrain supports prairie and aspen groves, with seasonal ponds and wet depressions between hills.",
+      "scope": "Aspen groves and prairie meet across these rolling glaciated plains. The same ice that shaped the hills left depressions that collect rain and snowmelt, creating seasonal ponds important to breeding waterbirds. Sunny slopes dry quickly, while aspen edges and sheltered pond margins offer shade or moisture that the open prairie lacks.",
       "plants": [
         "prairieClover",
         "aspen",
@@ -1753,7 +1753,7 @@
     },
     "9.2.2": {
       "name": "Lake Manitoba and Lake Agassiz Plain",
-      "scope": "The former bed of glacial Lake Agassiz is broad and flat, with prairie remnants, river woods and poorly drained lowlands.",
+      "scope": "This flat plain lay beneath glacial Lake Agassiz, whose fine sediments now support productive farmland. Old shorelines and river levees stand a little higher than much of the former lakebed. Prairie remnants and river woods share the region with low, poorly drained ground that historically held extensive wetlands.",
       "plants": [
         "bluestem",
         "burOak",
@@ -1775,7 +1775,7 @@
     },
     "9.2.3": {
       "name": "Western Corn Belt Plains",
-      "scope": "Deep soils and former tallgrass prairie underlie extensive farmland. Oak edges, remnant grasslands and freshwater swales remain.",
+      "scope": "Deep soils supported tallgrass prairie for thousands of years before much of the land was put into crops. Fire and grazing helped maintain the open landscape, while less exposed stream valleys could hold trees. Remnant slopes and swales still illustrate how subtly different soils and drainage create distinct prairie and wet meadow habitats.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1808,7 +1808,7 @@
     },
     "9.2.4": {
       "name": "Central Irregular Plains",
-      "scope": "Prairie and oak woods intergrade across rolling hills. Stream terraces and valley floors have deeper, moister soils.",
+      "scope": "The Central Irregular Plains extend across rolling country where prairie and eastern woodland meet. Oak woodland historically occupied some slopes and stream edges, with prairie on open, well-lit ground. Deeper soils and more reliable moisture along streams support vegetation that changes again beyond the better-drained terraces.",
       "plants": [
         "sideoats",
         "burOak",
@@ -1836,7 +1836,7 @@
     },
     "9.3.1": {
       "name": "Northwestern Glaciated Plains",
-      "scope": "Glaciation left rolling mixed-grass prairie and countless shallow depressions that hold water seasonally.",
+      "scope": "Glaciers left the northern plains with rolling terrain and shallow basins where snowmelt and rain collect. Some prairie potholes dry each summer and others hold water much longer. These wetlands are especially important for breeding ducks, while the ground between them supports dry mixed-grass prairie.",
       "plants": [
         "blueGrama",
         "prairieClover",
@@ -1858,7 +1858,7 @@
     },
     "9.3.3": {
       "name": "Northwestern Great Plains",
-      "scope": "Dry grasslands cover plains and breaks. Stream bottoms provide wetter corridors in this otherwise semi-arid region.",
+      "scope": "Broad mixed-grass plains in this drier region are cut by river valleys and rugged breaks. Water is concentrated in the valleys and along stream terraces, where shrubs and trees may form narrow strips of cover. Uplands away from those corridors see more wind and less dependable moisture, favoring drought-tolerant grasses.",
       "plants": [
         "blueGrama",
         "westernWheat",
@@ -1880,7 +1880,7 @@
     },
     "9.3.4": {
       "name": "Nebraska Sand Hills",
-      "scope": "Grass-covered sand dunes rise above interdunal meadows and wetlands, where groundwater can reach the surface.",
+      "scope": "Grass roots stabilize one of the continent’s largest dune landscapes. Rain readily sinks through the sand, helping recharge groundwater that can reach the surface in lower swales. The result is striking: dry, shifting-looking slopes can rise directly above wet meadows, ponds and marshes between the dunes.",
       "plants": [
         "sandBluestem",
         "blueGrama",
@@ -1900,7 +1900,7 @@
     },
     "9.4.1": {
       "name": "High Plains",
-      "scope": "Broad, dry uplands support shortgrass prairie, with sandy districts and more sheltered river corridors.",
+      "scope": "The High Plains slope eastward from the Rockies, with broad uplands that get more wind and less rain than much of the central Plains. Shortgrass prairie takes advantage of brief moisture pulses and can persist through long dry spells. Springs, draws and rivers interrupt the open landscape with narrow corridors of wetter soils.",
       "plants": [
         "blueGrama",
         "buffaloGrass",
@@ -1921,7 +1921,7 @@
     },
     "9.4.2": {
       "name": "Central Great Plains",
-      "scope": "Mixed-grass prairie once covered much of these plains. Deeper soils and river terraces offer more moisture than the open slopes.",
+      "scope": "Between the shortgrass country and the former tallgrass prairies, these plains support a mix of grasses adapted to highly variable rainfall. Rivers are spaced far apart in some areas, so terraces and low spots can offer islands of moisture. Land use and soil depth also vary, from rocky slopes to deeper ground used for farms.",
       "plants": [
         "blueGrama",
         "sideoats",
@@ -1946,7 +1946,7 @@
     },
     "9.4.3": {
       "name": "Southwestern Tablelands",
-      "scope": "Exposed tablelands, escarpments and canyons support drought-tolerant vegetation. Some low spots have alkaline soils.",
+      "scope": "Erosion cut through the edges of the Plains to leave broad tablelands, canyons and sharp escarpments. Exposed soils dry quickly in the wind, while runoff collects in draws and low spots that may also be alkaline. Grasses and low shrubs reflect those changes in soil chemistry and water availability as much as the region’s heat.",
       "plants": [
         "blueGrama",
         "sideoats",
@@ -1965,7 +1965,7 @@
     },
     "9.4.4": {
       "name": "Flint Hills",
-      "scope": "Tallgrass prairie persists on shallow limestone soils across these rolling hills. Deeper soils and moist swales interrupt the rocky slopes.",
+      "scope": "Bands of limestone and chert make the Flint Hills stony and difficult to plow, helping preserve an unusually large area of tallgrass prairie. Fire and grazing help keep much of it open. Shallow rocky slopes can dry out faster than deeper upland soils, while moist swales and stream bottoms support taller, denser growth.",
       "plants": [
         "bluestem",
         "bigBluestem",
@@ -1990,7 +1990,7 @@
     },
     "9.4.5": {
       "name": "Cross Timbers",
-      "scope": "Bands of post oak and blackjack oak woodland alternate with prairie openings across this transition between forest and grassland.",
+      "scope": "The Cross Timbers are a patchwork of dry oak woodland and prairie running through the southern Plains. Post oak and blackjack oak often grow where rocky or sandy soils drain readily. More open grassland occupies many adjacent sites, and the region’s history of fire helped shape how far the scattered woods extended into those openings.",
       "plants": [
         "bluestem",
         "postOak",
@@ -2009,7 +2009,7 @@
     },
     "9.4.6": {
       "name": "Edwards Plateau",
-      "scope": "Shallow limestone soils and oak-juniper woodland cover the plateau. Streams and springs create cooler, moister pockets.",
+      "scope": "Water dissolves and moves through the limestone of the Edwards Plateau, supplying springs and streams below its often dry surface. Thin upland soils support oak, juniper and open grassland. Canyons and spring-fed corridors create pockets of shade and persistent moisture that feel very different from the plateau above.",
       "plants": [
         "sideoats",
         "escarpmentOak",
@@ -2028,7 +2028,7 @@
     },
     "9.4.7": {
       "name": "Texas Blackland Prairies",
-      "scope": "Dark clay soils that swell when wet and crack when dry once supported extensive prairie. Floodplains are wetter and more wooded.",
+      "scope": "The dark soils of the Texas Blackland Prairies contain clays that swell when wet and open deep cracks as they dry. Their fertility made most of the prairie attractive to farmers, leaving scattered remnants. Floodplain soils respond differently to rain and can support woods or wetlands where adjacent prairie soils dry in summer.",
       "plants": [
         "bigBluestem",
         "switchgrass",
@@ -2051,7 +2051,7 @@
     },
     "9.5.1": {
       "name": "Western Gulf Coastal Plain",
-      "scope": "Low coastal prairie and woodland grade into freshwater, brackish and salt marshes toward the Gulf.",
+      "scope": "The western Gulf Coast rises slowly from tidal marshes to coastal prairie and low woodland. Small changes in freshwater flow and salinity determine where particular marsh plants can grow. Farther inland, seasonally wet prairie can sit close to better-drained ground, and rivers carry freshwater down through both toward the Gulf.",
       "plants": [
         "bluestem",
         "switchgrass",
@@ -2075,7 +2075,7 @@
     },
     "9.6.1": {
       "name": "Southern Texas Plains/Interior Plains and Hills with Xerophytic Shrub and Oak Forest",
-      "scope": "Hot plains and low hills support dense thornscrub and open grassland, with locally wetter and sometimes saline lowlands.",
+      "scope": "Dense thornscrub, open grass and scattered trees characterize these hot southern plains. Woody plants often grow close together on deep soils, while exposed, drier ground supports sparser cover. Flooding and occasional salt accumulation can create distinct conditions in low valleys, even where the surrounding uplands remain dry.",
       "plants": [
         "sideoats",
         "honeyMesquite",
@@ -2089,7 +2089,7 @@
     },
     "10.1.2": {
       "name": "Columbia Plateau",
-      "scope": "Windblown silt and exposed basalt underlie much of this dry plateau, where grasslands and shrub steppe dominate uncultivated ground.",
+      "scope": "Successive lava flows formed the Columbia Plateau, and winds later spread deep silt over parts of it. Catastrophic glacial floods scoured other areas down to basalt. Today, deeper loess supports crops or grasslands, while rocky breaks and thin soils still carry patches of shrub steppe and have less water available for deep roots.",
       "plants": [
         "bluebunch",
         "idahoFescue",
@@ -2107,7 +2107,7 @@
     },
     "10.1.3": {
       "name": "Northern Basin and Range",
-      "scope": "Dry shrub steppe occupies broad valleys between cooler, rockier upland ranges.",
+      "scope": "The Northern Basin and Range is a series of dry interior valleys and isolated mountains. Sagebrush steppe occupies many valley floors, while snow and cooler summers support different vegetation at higher elevations. Springs or small streams stand out sharply against the dry ground and can sustain ribbons of sedge or willow.",
       "plants": [
         "bluebunch",
         "sagebrush",
@@ -2127,7 +2127,7 @@
     },
     "10.1.4": {
       "name": "Wyoming Basin",
-      "scope": "Windy basins support sagebrush and dry grasslands, with rocky uplands and local salt flats.",
+      "scope": "The Wyoming Basin sits between ranges that capture much of the incoming moisture. Wind and cold winters shape open sagebrush country, while exposed rock and evaporating water help create local badlands and saline flats. Some protected draws hold more water, but most of the basin is shaped by scarcity rather than abundance of it.",
       "plants": [
         "blueGrama",
         "sagebrush",
@@ -2145,7 +2145,7 @@
     },
     "10.1.5": {
       "name": "Central Basin and Range",
-      "scope": "Dry mountain ranges alternate with sandy basin floors and alkaline playas.",
+      "scope": "Dry mountain ranges rise from broad basins, and streams coming down the slopes often lose water into gravel fans before reaching a basin floor. In enclosed valleys, evaporation can concentrate salts into playas. The shift from rocky slope to sandy fan to saline flat may change vegetation more completely than a long drive through any one of those settings.",
       "plants": [
         "ricegrass",
         "fourwing",
@@ -2162,7 +2162,7 @@
     },
     "10.1.6": {
       "name": "Colorado Plateaus",
-      "scope": "Layered rock forms mesas, canyon walls and terraces, with dry vegetation shaped by exposure, elevation and soil chemistry.",
+      "scope": "Rivers have cut deep canyons through the layered sedimentary rocks of the Colorado Plateaus. Exposed ledges heat up and dry quickly, while cracks, seeps and rivers can hold water long enough to sustain much greener patches. Slight changes in elevation also move sites between hot desert conditions and cooler, drier woodland.",
       "plants": [
         "ricegrass",
         "buckwheat",
@@ -2183,7 +2183,7 @@
     },
     "10.1.7": {
       "name": "Arizona/New Mexico Plateau",
-      "scope": "Dry grasslands and shrublands occupy broad uplands, with sandy soils and alkaline basins in places.",
+      "scope": "Broad plateaus, mesas and basins make up this dry Southwestern upland. Rainfall is uneven and often arrives in bursts, running quickly off stony ground or soaking into sandy soils. Grasslands and shrublands alternate with places where water collects and evaporates, leaving salts or alkaline soils in low basins.",
       "plants": [
         "blueGrama",
         "fourwing",
@@ -2204,7 +2204,7 @@
     },
     "10.1.8": {
       "name": "Snake River Plain",
-      "scope": "Basalt plains and dry, well-drained ground support sagebrush and bunchgrasses outside cultivated areas.",
+      "scope": "Basalt lies just below much of the Snake River Plain and is exposed in some places as young lava flows. Sagebrush and bunchgrasses are part of the dry native landscape away from irrigated land. Cracks in the basalt can carry water underground, feeding large springs lower down along parts of the Snake River.",
       "plants": [
         "bluebunch",
         "ricegrass",
@@ -2223,7 +2223,7 @@
     },
     "10.2.1": {
       "name": "Mojave Basin and Range",
-      "scope": "Hot basins and gravelly slopes support sparse desert scrub. Higher slopes experience more winter cold.",
+      "scope": "The Mojave’s hot basins get sparse, irregular rain, and many streams carry water only briefly after storms. Shrubs can be widely spaced on gravelly slopes, with greener vegetation where runoff gathers. Higher ground is substantially cooler and can receive winter snow, which helps explain abrupt changes between low-desert scrub and upland habitat.",
       "plants": [
         "creosote",
         "desertMarigold",
@@ -2240,7 +2240,7 @@
     },
     "10.2.2": {
       "name": "Sonoran Desert",
-      "scope": "Desert scrub and cacti occupy hot rocky slopes, while sandy washes collect water after storms.",
+      "scope": "Distinct rainy seasons can bring the Sonoran Desert moisture in both winter and summer, though their influence varies across the region. Cacti and woody desert plants use that water in different ways. Gravel fans, rocky slopes and sandy washes differ in how quickly runoff passes through or soaks in, so vegetation changes along subtle contours.",
       "plants": [
         "creosote",
         "fairyDuster",
@@ -2257,7 +2257,7 @@
     },
     "10.2.4": {
       "name": "Chihuahuan Desert",
-      "scope": "Desert grasslands and shrubs cover open basins and slopes. Some alkaline flats flood briefly after heavy rain.",
+      "scope": "Across the Chihuahuan Desert, grasslands and shrublands occupy high basins separated by mountain ranges. Summer storms can send water briefly across washes and into closed flats, where evaporation sometimes leaves salty or alkaline ground. The high elevation can also bring winter freezes, even where summer temperatures are extreme.",
       "plants": [
         "blackGrama",
         "creosote",
@@ -2274,7 +2274,7 @@
     },
     "11.1.1": {
       "name": "California Coastal Sage, Chaparral, and Oak Woodlands",
-      "scope": "Mild, wet winters and dry summers shape coastal sage scrub, chaparral and oak woodland.",
+      "scope": "The coast’s Mediterranean climate brings most rain in the cooler months, followed by summer drought. Fog can soften that drought near the ocean, while inland slopes experience stronger heat and drying. Coastal sage scrub, chaparral and oak woods occupy different parts of that gradient, with fire, slope and soil influencing which community grows where.",
       "plants": [
         "calBuckwheat",
         "calFuchsia",
@@ -2294,7 +2294,7 @@
     },
     "11.1.2": {
       "name": "Central California Valley",
-      "scope": "The broad agricultural valley has dry uplands, remnant river woodland and seasonal wetlands, including alkaline basins.",
+      "scope": "The Sacramento and San Joaquin rivers once spread out seasonally across broad areas of the Central Valley, replenishing floodplain forest and wetlands. Farming and water control have changed much of that pattern. The remaining wet areas, along with vernal pools and alkaline flats, show how water and soil can vary across an otherwise very flat-looking setting.",
       "plants": [
         "calFuchsia",
         "calRose",
@@ -2312,7 +2312,7 @@
     },
     "11.1.3": {
       "name": "Southern and Baja California Pine-Oak Mountains",
-      "scope": "Chaparral occupies many lower slopes, while pine and oak woodland occur higher in the mountains.",
+      "scope": "The southern California and Baja ranges are high enough to catch more moisture than the surrounding lowlands. Chaparral and other drought-adapted vegetation occupy many lower slopes, with pine and oak woods higher up. Sheltered slopes can hold snow or stay moist well after sunny slopes at the same elevation have dried.",
       "plants": [
         "buckwheat",
         "calFuchsia",
@@ -2328,7 +2328,7 @@
     },
     "12.1.1": {
       "name": "Madrean Archipelago",
-      "scope": "Isolated mountains rise like islands from warm, dry grassland basins. Oak and pine woodlands occupy cooler elevations.",
+      "scope": "The Madrean Sky Islands rise abruptly from desert grasslands, with each range forming an island of cooler mountain habitat. Oak woodland and higher forests offer refuges in a region where the surrounding valleys can be hot and dry. The gaps between ranges help explain why the plant and animal communities of neighboring mountains can differ.",
       "plants": [
         "blackGrama",
         "sideoats",
@@ -2346,7 +2346,7 @@
     },
     "13.1.1": {
       "name": "Arizona/New Mexico Mountains",
-      "scope": "Dry lower slopes rise into sheltered conifer woodland and cooler mountain meadows with more moisture.",
+      "scope": "These Southwestern mountains rise from dry grasslands and shrublands into pine forest, then cooler mixed conifers in some higher and wetter places. Summer storms replenish streams and meadows, while sheltered slopes retain moisture longer than exposed ones. Vegetation can change markedly across the climb from a low valley to a wooded ridge.",
       "plants": [
         "blueGrama",
         "buckwheat",
@@ -2368,7 +2368,7 @@
     },
     "15.4.1": {
       "name": "Southern Florida Coastal Plain",
-      "scope": "Low, warm terrain supports extensive marshes and seasonally flooded swamps. Slightly higher or drier sites support pine and hardwood vegetation.",
+      "scope": "In southern Florida, even a small rise can mark the difference between a pineland and months of standing water. The region contains freshwater marshes, cypress swamps and elevated islands of hardwoods, with tidal influence along the edges. Seasonal changes in water depth and duration shape the landscape as strongly as temperature does.",
       "plants": [
         "spottedBeebalm",
         "scarletMallow",
@@ -2383,7 +2383,7 @@
     },
     "OC0106": {
       "name": "Hawaiʻi Tropical Moist Forest",
-      "scope": "Windward rain sustains humid forests across a range of elevations on the Hawaiian Islands.",
+      "scope": "Trade winds bring moist air toward the islands’ mountains, and when that air rises it often drops rain on windward slopes. Humid forests can climb from lower elevations into cloudier uplands, with rainfall and substrate changing over short distances. Each island’s volcanic history creates its own mosaic of older soils and younger, rockier ground.",
       "plants": [
         "ohia",
         "uluhe",
@@ -2395,7 +2395,7 @@
     },
     "OC0202": {
       "name": "Hawaiʻi Tropical Dry Forest",
-      "scope": "Seasonal drought and well-drained soils shape the dry forests of the islands’ warmer, leeward sites.",
+      "scope": "On many leeward slopes, mountains intercept the trade-wind rain before it reaches lower, warmer ground. Native dry forests evolved through long dry stretches and shorter wet intervals, with plants often rooted among porous volcanic rocks. Much of that forest has been lost, and surviving patches preserve some of Hawaiʻi’s distinctive lowland plant communities.",
       "plants": [
         "ilima",
         "aalii",
@@ -2409,7 +2409,7 @@
     },
     "OC0701": {
       "name": "Hawaiʻi Tropical High Shrubland",
-      "scope": "High volcanic slopes support low shrubs adapted to cool temperatures, sun and strong winds.",
+      "scope": "On some high Hawaiian volcanoes, cool temperatures, wind and exposure limit the growth of tall trees. Shrubs and other low plants occupy volcanic slopes that can range from loose young material to weathered ground with more developed soils. Moisture may arrive from mist or passing storms, often unevenly across ridges and sheltered depressions.",
       "plants": [
         "pukiawe",
         "ohelo",
@@ -2422,7 +2422,7 @@
     },
     "OC0702": {
       "name": "Hawaiʻi Tropical Low Shrubland",
-      "scope": "Low volcanic and coastal ground supports shrubs adapted to sun, wind and, near the shore, salt spray.",
+      "scope": "Near Hawaiʻi’s coasts, salt spray and strong winds can favor low vegetation with tough leaves or spreading stems. Young lava, older rock and coastal sands differ in how much water they hold. Along the shoreline, shallow pockets of soil can support vegetation very different from what grows in exposed cracks just a few feet away.",
       "plants": [
         "naupaka",
         "ilima",

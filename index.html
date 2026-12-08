@@ -506,9 +506,6 @@
     .ecoregion-overview h3{margin:0;color:var(--forest);font:600 clamp(20px,2vw,26px)/1.2 Georgia,serif}
     .ecoregion-overview p{margin:9px 0 12px;line-height:1.55}
     .ecoregion-overview .ecoregion-source{margin:12px 0 0;font-size:12px}
-    .ecoregion-overview dl{margin:12px 0 0;font-size:14px}
-    .ecoregion-overview dl div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line)}
-    .ecoregion-overview dd{margin:0;font-weight:650}
     @media(max-width:820px){
       .ecoregion-map-layout{grid-template-columns:minmax(0,1fr)}
       .ecoregion-map-layout :is(.eco-map-panel,.ecoregion-overview){grid-column:1;grid-row:auto}
@@ -838,7 +835,7 @@
       <div class="flora-heading"><div><h2 id="flora-title">What to plant here</h2><p>Find your ecoregion with a town or ZIP, or choose an area on the map.</p></div></div>
       <div class="ecoregion-selected" id="plant-selected-ecoregion" hidden>
         <p role="status">Selected ecoregion<strong id="plant-selected-name"></strong></p>
-        <a class="plant-dialog-button" id="plant-recommendations-link" href="#planting-profile">View recommended plants</a>
+        <a class="plant-dialog-button" id="plant-recommendations-link" href="#planting-profile">View plant recommendations</a>
       </div>
       <div class="ecoregion-picker"><button type="button" class="find-ecoregion" data-find-ecoregion aria-haspopup="dialog" aria-controls="ecoregion-finder" disabled>Find my ecoregion</button>
         <p class="eco-region-title" id="plant-region-title">Which part of the U.S. are you in?</p>
@@ -846,8 +843,7 @@
         <div class="ecoregion-map-layout">
           <aside class="ecoregion-overview" id="plant-region-overview" aria-labelledby="plant-region-overview-title" hidden>
             <h3 id="plant-region-overview-title">About this ecoregion</h3>
-            <p id="plant-region-description"></p>
-            <dl id="plant-region-habitats" aria-label="Recommended plants by habitat"></dl>
+            <div id="plant-region-description"></div>
             <p class="ecoregion-source"><a id="plant-region-source" target="_blank" rel="noreferrer">Ecoregion source ↗</a></p>
           </aside>
           <div class="eco-map-panel" id="plant-map-panel" hidden>
@@ -1753,21 +1749,12 @@
       selected.hidden=overview.hidden=!region;
       if(!region)return;
       document.getElementById('plant-selected-name').textContent=region.name;
-      const count=region.plants.length;
-      document.getElementById('plant-recommendations-link').textContent='View '+count+' recommended '+(count===1?'plant':'plants');
-      document.getElementById('plant-region-description').textContent=region.scope;
+      document.getElementById('plant-region-description').innerHTML=region.scope.split('\n\n')
+        .map(paragraph=>'<p>'+html(paragraph)+'</p>').join('');
       const source=document.getElementById('plant-region-source');
       const isHawaii=key.startsWith('OC');
       source.href=isHawaii?hawaiiSource:epaSource;
       source.textContent=(isHawaii?'Hawaiʻi':'EPA Level III')+' ecoregion '+key+' ↗';
-      const counts=new Map();
-      for(const id of region.plants){
-        const habitat=guideData.species[id][2];
-        counts.set(habitat,(counts.get(habitat)||0)+1);
-      }
-      document.getElementById('plant-region-habitats').innerHTML=Object.entries(habitatLabels)
-        .filter(([habitat])=>counts.has(habitat))
-        .map(([habitat,label])=>'<div><dt>'+html(label)+'</dt><dd>'+counts.get(habitat)+'</dd></div>').join('');
     }
     function renderPlantingProfile(rawKey,habitat='all'){
       selectedHabitat=habitat;scheduleDirectoryState();
