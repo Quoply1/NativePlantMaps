@@ -368,8 +368,10 @@
         "oceanSpray",
         "redElderberry",
         "aspen",
-        "ponderosaPine"
-      ]
+        "ponderosaPine",
+        "showyFleabane"
+      ],
+      "gardenNote": "On a sunny, drained slope, pair sulphur-flower buckwheat with prairie smoke, whose feathery seed heads persist after flowering. Put western columbine on a cooler edge that holds some moisture, and reserve tufted hairgrass for the damp ground below. Shop for plants from a similar elevation and winter climate."
     },
     "6.2.4": {
       "name": "Canadian Rockies",
@@ -388,7 +390,8 @@
         "redOsier",
         "silkyLupine",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Use bluebunch wheatgrass or prairie smoke on sunny, gravelly ground and creeping barberry among roots on a drier woodland edge. Where snowmelt lingers, try tufted hairgrass. Plant for the conditions at your elevation, since the moist valley floor and the exposed ridge may have very different growing seasons."
     },
     "6.2.5": {
       "name": "North Cascades",
@@ -412,7 +415,8 @@
         "pacificBleedingheart",
         "redElderberry",
         "aspen"
-      ]
+      ],
+      "gardenNote": "On the west side, use western sword fern in moist shade or vine maple where it has room to arch. On drier eastern slopes, look for locally sourced sulphur-flower buckwheat for sunny gravel. Avoid using a wet west-side planting mix on an east-side site simply because both are in the North Cascades."
     },
     "6.2.7": {
       "name": "Cascades",
@@ -435,7 +439,8 @@
         "pacificBleedingheart",
         "redElderberry",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Plant redwood sorrel or inside-out flower where the forest floor stays cool and shaded. Give woolly sunflower an open, well-drained spot that dries in summer instead. At the bottom of a slope, where soil remains moist, Pacific ninebark can fill in a larger area."
     },
     "6.2.8": {
       "name": "Eastern Cascades Slopes and Foothills",
@@ -455,8 +460,10 @@
         "rabbitbrush",
         "oceanSpray",
         "aspen",
-        "ponderosaPine"
-      ]
+        "ponderosaPine",
+        "scarletGilia"
+      ],
+      "gardenNote": "Match a hot bank with bluebunch wheatgrass and blue flax. Scarlet gilia adds a taller, nectar-bearing flower where the soil drains freely. Along a creek or another reliably moist margin, use red-osier dogwood only where it has space to spread."
     },
     "6.2.9": {
       "name": "Blue Mountains",
@@ -477,8 +484,10 @@
         "rabbitbrush",
         "oceanSpray",
         "aspen",
-        "ponderosaPine"
-      ]
+        "ponderosaPine",
+        "showyFleabane"
+      ],
+      "gardenNote": "Try sulphur-flower buckwheat and bluebunch wheatgrass in an open slope planting. In a higher, cooler garden with moisture through spring, showy fleabane makes a better match for a meadow edge. Where snowmelt keeps the ground wet longer, use tufted hairgrass and keep the dry-slope plants uphill."
     },
     "6.2.10": {
       "name": "Middle Rockies",
@@ -500,8 +509,11 @@
         "smoothPenstemon",
         "rabbitbrush",
         "aspen",
-        "ponderosaPine"
-      ]
+        "ponderosaPine",
+        "showyFleabane",
+        "scarletGilia"
+      ],
+      "gardenNote": "Put scarlet gilia and blue flax in open ground with good drainage. Creeping barberry works under an open pine canopy, where the soil is drier than it is along a creek. Use tufted hairgrass in the low, damp part of the garden, rather than watering the whole bed on the same schedule."
     },
     "6.2.11": {
       "name": "Klamath Mountains",
@@ -527,7 +539,8 @@
         "oceanSpray",
         "pacificBleedingheart",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Try woolly sunflower in a dry clearing and redwood sorrel under a moist, shaded canopy. On the edge between the two, western redbud can suit a warm, drained site within its local range. Allow established dry-site plants to follow a different watering schedule from the woodland bed."
     },
     "6.2.12": {
       "name": "Sierra Nevada",
@@ -550,7 +563,8 @@
         "westernRedbud",
         "aspen",
         "ponderosaPine"
-      ]
+      ],
+      "gardenNote": "On a warm lower slope, use western redbud or California poppy within their local ranges. Farther upslope, look for local forms of sulphur-flower buckwheat for rocky, freely draining ground. Tufted hairgrass fits a much wetter mountain site, such as a meadow edge that continues to hold snowmelt."
     },
     "6.2.13": {
       "name": "Wasatch and Uinta Mountains",
@@ -569,12 +583,16 @@
         "showyGoldeneye",
         "silkyLupine",
         "rabbitbrush",
-        "aspen"
-      ]
+        "aspen",
+        "showyFleabane",
+        "scarletGilia",
+        "scarletGlobemallow"
+      ],
+      "gardenNote": "Plant Rocky Mountain penstemon and scarlet globemallow in sun where the soil drains readily. If a higher site holds spring moisture, try showy fleabane in the brighter meadow edge. Choose seed from a comparable elevation where possible, especially for exposed sites that lose snow cover early."
     },
     "6.2.14": {
       "name": "Southern Rockies",
-      "scope": "The Southern Rockies have an unusually large span of elevations, from warm foothills to alpine tundra above treeline. Forests change upslope, and slopes that face away from the sun can hold snow longer than nearby exposed ridges. Snow-fed valleys and mountain meadows offer wet habitat amid a generally much drier landscape.",
+      "scope": "A climb through the Southern Rockies can take you from dry foothills through pine forests, up into spruce and fir, and finally past treeline. Elevation explains much of that change, but slope direction matters within each band. A shaded draw can hold snow into spring while a sun-facing bank nearby is already dry. That difference shapes the growing season as much as the regional climate does.",
       "plants": [
         "blueGrama",
         "blueColumbine",
@@ -591,8 +609,12 @@
         "smoothPenstemon",
         "rabbitbrush",
         "aspen",
-        "ponderosaPine"
-      ]
+        "ponderosaPine",
+        "showyFleabane",
+        "scarletGilia",
+        "scarletGlobemallow"
+      ],
+      "gardenNote": "Use blue grama or scarlet globemallow at sunny, dry foothill sites. Try showy fleabane on a cooler open meadow edge and Colorado blue columbine where the soil stays moist but drains. A foothill species list is a poor fit for a garden that still has snow on it in late spring."
     },
     "6.2.15": {
       "name": "Idaho Batholith",
@@ -611,7 +633,8 @@
         "silkyLupine",
         "aspen",
         "ponderosaPine"
-      ]
+      ],
+      "gardenNote": "Pair sulphur-flower buckwheat and blue flax on sunny, well-drained ground. Use creeping barberry on an open woodland edge and western columbine where that edge stays cooler and moister. On steep lots, plant along the contour and keep existing ground cover wherever you can to help hold the slope."
     },
     "7.1.1": {
       "name": "Ahklun and Kilbuck Mountains",
@@ -628,7 +651,8 @@
         "dwarfBirch",
         "whiteSpruce",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "For a garden with existing disturbed ground, use low-growing black crowberry on a cool, drained slope and wild iris on a moist meadow edge. Leave intact tundra and wetlands alone. The substrate and water movement in those places are difficult to recreate after grading."
     },
     "7.1.2": {
       "name": "Alaska Peninsula Mountains",
@@ -644,7 +668,8 @@
         "dwarfBirch",
         "alaskaYarrow",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "On exposed coastal sand within its local range, consider American dunegrass where there is room for it to spread. On sheltered ground, low bearberry suits a drier patch. Use locally propagated material and keep planting out of intact dunes or tundra."
     },
     "7.1.3": {
       "name": "Cook Inlet",
@@ -667,7 +692,8 @@
         "whiteSpruce",
         "dwarfFireweed",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Use fireweed on an open, disturbed site where its spread is welcome. Try bunchberry beneath a cool, shaded woodland canopy, and wild iris at a moist meadow edge. Let the existing drainage guide the design before putting in fill or making a wet spot drier."
     },
     "7.1.4": {
       "name": "Pacific Coastal Mountains",
@@ -688,7 +714,8 @@
         "fringecup",
         "redElderberry",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "Put western columbine on a moist, open forest edge and bunchberry on the cooler floor of the woods. On a larger property, red-osier dogwood can take up space near a damp streamside edge. Choose nursery stock from a similar coastal climate and leave sensitive streambanks undisturbed."
     },
     "7.1.5": {
       "name": "Coastal Western Hemlock-Sitka Spruce Forests",
@@ -707,7 +734,8 @@
         "alaskaYarrow",
         "fringecup",
         "redElderberry"
-      ]
+      ],
+      "gardenNote": "Use western sword fern in moist, sheltered shade and salmonberry on a larger woodland edge where it can spread. American dunegrass fits sand where it occurs naturally, while Lyngbye’s sedge belongs in very wet settings. An ordinary shaded yard can borrow from the forest understory without trying to reproduce a tidal habitat."
     },
     "7.1.7": {
       "name": "Strait of Georgia/Puget Lowland",
@@ -731,8 +759,11 @@
         "pacificBleedingheart",
         "sloughSedge",
         "redElderberry",
-        "sitkaSpruce"
-      ]
+        "sitkaSpruce",
+        "douglasAster",
+        "oregonWhiteOak"
+      ],
+      "gardenNote": "On a sunny site with good drainage and enough room for a broad crown, consider Oregon white oak where it occurs locally. Small camas suits ground that is moist in spring and dries in summer. In the cooler part of the yard, use western sword fern for shade or Douglas aster along a moist, sunny edge that can accommodate its spread."
     },
     "7.1.8": {
       "name": "Coast Range",
@@ -757,12 +788,14 @@
         "oceanSpray",
         "pacificBleedingheart",
         "sloughSedge",
-        "redElderberry"
-      ]
+        "redElderberry",
+        "douglasAster"
+      ],
+      "gardenNote": "Try woolly sunflower at an exposed, well-drained opening. Western sword fern belongs where the soil stays cooler and shaded, and Douglas aster can fill a brighter moist edge with late-season flowers. Leave enough room for the aster to spread rather than tucking it into a narrow strip."
     },
     "7.1.9": {
       "name": "Willamette Valley",
-      "scope": "Between the Coast Range and Cascades, the Willamette Valley once held broad prairies and open oak woodland, some maintained by Indigenous burning. Winter rains recharge the soils, but uplands dry in summer. Floodplains and seasonal wetlands hold water longer and still interrupt a landscape now largely given to farms and towns.",
+      "scope": "Between the Coast Range and the Cascades, winter rains once filled broad floodplains while upland prairies and oak savannas dried out in summer. Indigenous communities maintained many open prairies with fire. Farms and towns now occupy much of the valley, but the same seasonal swing still shapes what grows there. Ground that is saturated in February can be dry by August.",
       "plants": [
         "clarkia",
         "oregonGrape",
@@ -781,8 +814,13 @@
         "fringecup",
         "oceanSpray",
         "pacificBleedingheart",
-        "sloughSedge"
-      ]
+        "sloughSedge",
+        "oregonIris",
+        "douglasAster",
+        "oregonWhiteOak",
+        "woolly"
+      ],
+      "gardenNote": "For a sunny bed, use Oregon iris and woolly sunflower on drained ground, and place small camas where winter and spring moisture gives way to a summer dry period. On a large sunny lot, Oregon white oak can anchor an open, savanna-style planting. Give its eventual canopy room and choose locally sourced plants, especially near the valley’s range edges."
     },
     "8.1.1": {
       "name": "Eastern Great Lakes Lowlands",
@@ -1853,7 +1891,8 @@
         "heathAster",
         "plainsConeflower",
         "beeplant",
-        "burOak"
+        "burOak",
+        "scarletGlobemallow"
       ]
     },
     "9.3.3": {
@@ -1875,7 +1914,8 @@
         "beeplant",
         "smoothPenstemon",
         "rabbitbrush",
-        "burOak"
+        "burOak",
+        "scarletGlobemallow"
       ]
     },
     "9.3.4": {
@@ -1916,7 +1956,8 @@
         "heathAster",
         "plainsConeflower",
         "beeplant",
-        "rabbitbrush"
+        "rabbitbrush",
+        "scarletGlobemallow"
       ]
     },
     "9.4.2": {
@@ -2089,7 +2130,7 @@
     },
     "10.1.2": {
       "name": "Columbia Plateau",
-      "scope": "Successive lava flows formed the Columbia Plateau, and winds later spread deep silt over parts of it. Catastrophic glacial floods scoured other areas down to basalt. Today, deeper loess supports crops or grasslands, while rocky breaks and thin soils still carry patches of shrub steppe and have less water available for deep roots.",
+      "scope": "The Columbia Plateau has two strikingly different surfaces. Ice Age floods stripped away soil in the Channeled Scablands, leaving channels cut into basalt. On the rounded hills of the Palouse, deep deposits of windblown silt stayed in place. A garden on shallow basalt will dry far sooner than one on deep soil, even under the same weather.",
       "plants": [
         "bluebunch",
         "idahoFescue",
@@ -2102,8 +2143,10 @@
         "redOsier",
         "silkyLupine",
         "beeplant",
-        "rabbitbrush"
-      ]
+        "rabbitbrush",
+        "scarletGilia"
+      ],
+      "gardenNote": "Use bluebunch wheatgrass and antelope bitterbrush on dry, open ground where there is room for the shrub. Scarlet gilia can add flowers in a sunny position with good drainage. At lower, reliably moist sites, red-osier dogwood can provide cover, but keep it off the dry basalt and gravel beds."
     },
     "10.1.3": {
       "name": "Northern Basin and Range",
@@ -2123,7 +2166,8 @@
         "silkyLupine",
         "rabbitbrush",
         "narrowleafMilkweed"
-      ]
+      ],
+      "gardenNote": "Great Basin sagebrush and bluebunch wheatgrass work in sunny, freely drained ground. Add firecracker penstemon to a warm, gravelly edge within its local range. Place it above any low spot that ponds through winter, and choose plants from a source that experiences comparable winter temperatures."
     },
     "10.1.4": {
       "name": "Wyoming Basin",
@@ -2140,8 +2184,10 @@
         "silkyLupine",
         "beeplant",
         "smoothPenstemon",
-        "rabbitbrush"
-      ]
+        "rabbitbrush",
+        "scarletGlobemallow"
+      ],
+      "gardenNote": "Try scarlet globemallow with blue grama on dry, open soils and save inland saltgrass for a genuinely saline location where it can spread. Smooth penstemon adds flowers without needing the same conditions as a wetland edge. Match cold tolerance to your valley, especially in frost pockets."
     },
     "10.1.5": {
       "name": "Central Basin and Range",
@@ -2158,11 +2204,12 @@
         "firecracker",
         "beeplant",
         "rabbitbrush"
-      ]
+      ],
+      "gardenNote": "Plant Indian ricegrass in a sandy spot and desert globemallow on hot, draining ground within its local range. Use fourwing saltbush when you have a larger open site that needs a shrub. On heavy soil, prioritize natural drainage and keep those dryland choices out of a depression that holds water after a storm."
     },
     "10.1.6": {
       "name": "Colorado Plateaus",
-      "scope": "Rivers have cut deep canyons through the layered sedimentary rocks of the Colorado Plateaus. Exposed ledges heat up and dry quickly, while cracks, seeps and rivers can hold water long enough to sustain much greener patches. Slight changes in elevation also move sites between hot desert conditions and cooler, drier woodland.",
+      "scope": "The Colorado Plateaus look dry from above, but water moving through sandstone can emerge halfway down a canyon wall. At Canyonlands, these seeps feed small hanging gardens surrounded by sun-baked rock. The difference between a cool, shaded seep and a ledge a few feet away can be as important to plants as the larger shift from warm river canyons to cooler upland woodland.",
       "plants": [
         "ricegrass",
         "buckwheat",
@@ -2178,8 +2225,10 @@
         "firecracker",
         "showyGoldeneye",
         "beeplant",
-        "rabbitbrush"
-      ]
+        "rabbitbrush",
+        "scarletGlobemallow"
+      ],
+      "gardenNote": "Use scarlet globemallow and Indian ricegrass in a dry, sunny planting. In a gravelly site with good drainage, firecracker penstemon adds height and red flowers. At higher elevations, choose locally adapted seed or starts, since cold winters on a mesa can rule out plants native to the much warmer canyon floor."
     },
     "10.1.7": {
       "name": "Arizona/New Mexico Plateau",
@@ -2199,8 +2248,10 @@
         "firecracker",
         "showyGoldeneye",
         "beeplant",
-        "rabbitbrush"
-      ]
+        "rabbitbrush",
+        "scarletGlobemallow"
+      ],
+      "gardenNote": "Pair blue grama with blackfoot daisy and scarlet globemallow in open ground with room for air and water to move around the roots. Alkali sacaton fits a larger low spot with periodic moisture or alkaline soil. Allow colonizing grasses room to establish without crowding smaller flowering plants."
     },
     "10.1.8": {
       "name": "Snake River Plain",
@@ -2219,11 +2270,12 @@
         "silkyLupine",
         "beeplant",
         "rabbitbrush"
-      ]
+      ],
+      "gardenNote": "Use bluebunch wheatgrass and Indian ricegrass on dry, open ground. Plant firecracker penstemon only where it occurs locally in the broader region and the site drains well. In a deeper pocket with reliable moisture, red-osier dogwood can give a yard cover that the dry steppe choices cannot provide."
     },
     "10.2.1": {
       "name": "Mojave Basin and Range",
-      "scope": "The Mojave’s hot basins get sparse, irregular rain, and many streams carry water only briefly after storms. Shrubs can be widely spaced on gravelly slopes, with greener vegetation where runoff gathers. Higher ground is substantially cooler and can receive winter snow, which helps explain abrupt changes between low-desert scrub and upland habitat.",
+      "scope": "In Death Valley, winter snow can cover the high peaks while the basin below stays mild and gets very little rain. Storms that do reach the Mojave can send brief floods down otherwise dry washes. These washes collect runoff from a much larger area, so plants growing along them have access to water that seldom reaches the exposed gravel slopes nearby.",
       "plants": [
         "creosote",
         "desertMarigold",
@@ -2235,8 +2287,10 @@
         "alaskaYarrow",
         "firecracker",
         "rabbitbrush",
-        "ocotillo"
-      ]
+        "ocotillo",
+        "desertBluebells"
+      ],
+      "gardenNote": "In a sunny, fast-draining bed, pair desert marigold with desert globemallow for perennial cover and sow desert bluebells for a seasonal flush of color. Give the annuals some open soil to reseed into. Keep all three out of a winter-wet pocket, and choose sources suited to the frost exposure at your elevation."
     },
     "10.2.2": {
       "name": "Sonoran Desert",
@@ -2252,8 +2306,10 @@
         "deergrass",
         "saguaro",
         "firecracker",
-        "ocotillo"
-      ]
+        "ocotillo",
+        "desertBluebells"
+      ],
+      "gardenNote": "Grow desert globemallow or fairy duster on a hot, freely drained site. For a larger site resembling a wash, desert willow can add shade and summer flowers within its local range. In the western part of the desert, locally sourced desert bluebells can fill open soil seasonally. Keep irrigation away from the base of an established saguaro."
     },
     "10.2.4": {
       "name": "Chihuahuan Desert",
@@ -2270,7 +2326,8 @@
         "chocolateFlower",
         "rockPenstemon",
         "ocotillo"
-      ]
+      ],
+      "gardenNote": "Use black grama and blackfoot daisy on dry, sunny ground with good drainage. Chocolate flower can add color on an open edge, while alkali sacaton can take a lower site that periodically receives runoff. Establish the dryland species separately from plants that need more regular watering."
     },
     "11.1.1": {
       "name": "California Coastal Sage, Chaparral, and Oak Woodlands",
@@ -2289,8 +2346,11 @@
         "tidytips",
         "hummingbirdSage",
         "westernRedbud",
-        "coastLiveOak"
-      ]
+        "coastLiveOak",
+        "coffeeberry",
+        "calSagebrush"
+      ],
+      "gardenNote": "California sagebrush and California buckwheat fit open coastal scrub gardens with sun and drainage, where locally native. Use California coffeeberry on a larger, lightly shaded woodland edge or where you want evergreen structure. Water new plants while they establish, then adjust to site and species rather than irrigating the whole garden evenly through summer."
     },
     "11.1.2": {
       "name": "Central California Valley",
@@ -2308,7 +2368,8 @@
         "blueEyedGrass",
         "tidytips",
         "westernRedbud"
-      ]
+      ],
+      "gardenNote": "In a sunny, well-drained garden, use California fuchsia for late flowers or California poppy for seasonal color. Place deergrass where its mature clump will fit, and use red-osier dogwood only in the locally appropriate wetter parts of the valley. A seasonally flooded vernal pool is a specialized habitat, so leave an intact one undisturbed."
     },
     "11.1.3": {
       "name": "Southern and Baja California Pine-Oak Mountains",
@@ -2323,8 +2384,10 @@
         "redOsier",
         "scarletBugler",
         "narrowleafMilkweed",
-        "blueEyedGrass"
-      ]
+        "blueEyedGrass",
+        "coffeeberry"
+      ],
+      "gardenNote": "Use locally occurring sulphur-flower buckwheat and California fuchsia on warm, drained ground. California coffeeberry can fit a lower woodland edge where the local form occurs and has enough room to mature. At higher elevations, check winter cold and local occurrence before buying plants from a warmer coastal source."
     },
     "12.1.1": {
       "name": "Madrean Archipelago",
@@ -2342,7 +2405,8 @@
         "chocolateFlower",
         "showyGoldeneye",
         "ocotillo"
-      ]
+      ],
+      "gardenNote": "On sunny, dry ground, try blackfoot daisy or sideoats grama. At an open foothill or woodland edge, Emory oak can provide a canopy where locally native and where it has room to mature. Use showy goldeneye in a bright opening within its local range, with stock sourced to a similar elevation if available."
     },
     "13.1.1": {
       "name": "Arizona/New Mexico Mountains",
@@ -2363,8 +2427,10 @@
         "beeplant",
         "rabbitbrush",
         "aspen",
-        "ponderosaPine"
-      ]
+        "ponderosaPine",
+        "scarletGilia"
+      ],
+      "gardenNote": "Use Rocky Mountain penstemon on a sunny, drained slope and creeping barberry underneath an open woodland canopy. At appropriate local elevations, scarlet gilia provides a tall flower for dry openings. Put red-osier dogwood near reliable moisture within its local range, and leave enough space for its stems to spread."
     },
     "15.4.1": {
       "name": "Southern Florida Coastal Plain",
@@ -2391,7 +2457,8 @@
         "kupukupu",
         "ulei",
         "hapuu"
-      ]
+      ],
+      "gardenNote": "In a shaded garden with dependable moisture, consider kupukupu or hāpuʻu pulu where they occur naturally on the island. For a larger site, use island-appropriate, nursery-propagated ʻōʻhiʻa lehua only where it suits local conditions. Source plants on-island rather than moving soil or plant material between islands."
     },
     "OC0202": {
       "name": "Hawaiʻi Tropical Dry Forest",
@@ -2405,7 +2472,8 @@
         "ulei",
         "akia",
         "aweoweo"
-      ]
+      ],
+      "gardenNote": "Choose an open, drained site for ʻilima or locally sourced ʻāweoweo. Give a shrub such as ʻaʻaliʻi room to mature if you want height and shelter. Match island and rainfall zone when buying plants, because a plant from a wetter site may establish poorly on a leeward slope."
     },
     "OC0701": {
       "name": "Hawaiʻi Tropical High Shrubland",
@@ -2418,7 +2486,8 @@
         "naio",
         "ulei",
         "aweoweo"
-      ]
+      ],
+      "gardenNote": "In suitable high-elevation, well-drained settings, consider island-appropriate pūkiawe or ʻōʻhelo ʻai. Ask a local native nursery about availability and provenance, and plan around what can be locally propagated. Leave native shrubland intact, especially where volcanic soils are thin or easily disturbed."
     },
     "OC0702": {
       "name": "Hawaiʻi Tropical Low Shrubland",
@@ -2433,7 +2502,8 @@
         "pohinahina",
         "akia",
         "aweoweo"
-      ]
+      ],
+      "gardenNote": "On salt-exposed coastal ground, use locally sourced naupaka kahakai for a spreading shrub or pōhuehue where its trailing stems have room. For a well-drained bed above the immediate shore, ʻilima can work where locally native. Buy propagated stock and keep plantings away from intact dunes and beach vegetation."
     }
   },
   "species": {
@@ -3941,6 +4011,69 @@
       "shade",
       "Sun to part shade · well-drained soil · broad evergreen canopy",
       "Native mainly west of California’s Coast Ranges from Mendocino County south into Baja California. It is not a general recommendation for inland valleys or deserts."
+    ],
+    "oregonIris": [
+      "Oregon iris",
+      "Iris tenax",
+      "open",
+      "Sun to light shade · well-drained soil, dry in summer",
+      "Native west of the Cascades from Washington through Oregon into northern California. Local varieties have narrower ranges."
+    ],
+    "douglasAster": [
+      "Douglas aster",
+      "Symphyotrichum subspicatum",
+      "wet",
+      "Sun to part shade · moist meadow, open bank or rain-garden edge",
+      "Native to western North America. In Oregon, use on the coast, in the Columbia Gorge and in the northern Willamette Valley."
+    ],
+    "showyFleabane": [
+      "Showy fleabane",
+      "Erigeron speciosus",
+      "open",
+      "Sun to light shade · well-drained meadow soil with some spring moisture",
+      "Native across much of western North America, especially mountain meadows, openings and slopes."
+    ],
+    "scarletGilia": [
+      "Scarlet gilia",
+      "Ipomopsis aggregata",
+      "open",
+      "Sun · dry, well-drained soil",
+      "Native to much of western North America. Look for a local form suited to your elevation and winter conditions."
+    ],
+    "scarletGlobemallow": [
+      "Scarlet globemallow",
+      "Sphaeralcea coccinea",
+      "open",
+      "Full sun · dry, well-drained clay, sand or gravel",
+      "Native from western Canada through much of the interior western United States and Great Plains south into Mexico."
+    ],
+    "coffeeberry": [
+      "California coffeeberry",
+      "Frangula californica",
+      "shade",
+      "Sun to light shade · drained woodland or scrub edge",
+      "Native from southern Oregon through California into Baja California, with local forms and subspecies occupying different settings."
+    ],
+    "calSagebrush": [
+      "California sagebrush",
+      "Artemisia californica",
+      "open",
+      "Full sun · dry, well-drained coastal scrub soils",
+      "Native to coastal scrub and foothills from southwestern Oregon through California into Baja California."
+    ],
+    "desertBluebells": [
+      "Desert bluebells",
+      "Phacelia campanularia",
+      "open",
+      "Full sun · fast-draining sandy or gravelly ground",
+      "Native to parts of the Mojave and western Sonoran deserts in southern California and Arizona. Local subspecies have narrower ranges."
+    ],
+    "oregonWhiteOak": [
+      "Oregon white oak",
+      "Quercus garryana",
+      "open",
+      "Sun · well-drained ground · large deciduous canopy",
+      "Native to parts of the Pacific Northwest from southwestern British Columbia through the western valleys into California. Choose a local form."
     ]
   },
   "photos": {
@@ -5448,6 +5581,69 @@
       "artist": "jkirkhart35 / Jerry Kirkhart",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "Iris tenax": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Iris_tenax.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iris_tenax.jpg",
+      "artist": "David W. Barts",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    "Symphyotrichum subspicatum": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Symphyotrichum_subspicatum_88467886.jpg/960px-Symphyotrichum_subspicatum_88467886.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Symphyotrichum_subspicatum_88467886.jpg",
+      "artist": "Jan Smith",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "Erigeron speciosus": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Erigeron_speciosus_kz01.jpg/960px-Erigeron_speciosus_kz01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Erigeron_speciosus_kz01.jpg",
+      "artist": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "Ipomopsis aggregata": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ipomopsis_aggregata_flora.jpg/960px-Ipomopsis_aggregata_flora.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ipomopsis_aggregata_flora.jpg",
+      "artist": "JerryFriedman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "Sphaeralcea coccinea": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sphaeralcea_coccinea_-_Flickr_-_aspidoscelis.jpg/960px-Sphaeralcea_coccinea_-_Flickr_-_aspidoscelis.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sphaeralcea_coccinea_-_Flickr_-_aspidoscelis.jpg",
+      "artist": "Patrick Alexander",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "Frangula californica": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/H20130822-9536%E2%80%94Frangula_californica_%28Syn_Rhamnus_californica%29%E2%80%94RPBG-1_%289619707671%29.jpg/960px-H20130822-9536%E2%80%94Frangula_californica_%28Syn_Rhamnus_californica%29%E2%80%94RPBG-1_%289619707671%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:H20130822-9536%E2%80%94Frangula_californica_%28Syn_Rhamnus_californica%29%E2%80%94RPBG-1_%289619707671%29.jpg",
+      "artist": "John Rusk",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "Artemisia californica": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Artemisia-californica.jpg/960px-Artemisia-californica.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Artemisia-californica.jpg",
+      "artist": "Node784",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "Phacelia campanularia": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Phaceliacampanularia.jpg/960px-Phaceliacampanularia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Phaceliacampanularia.jpg",
+      "artist": "Stickpen",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "Quercus garryana": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Quercus_garryana.jpg/960px-Quercus_garryana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Quercus_garryana.jpg",
+      "artist": "Jamidwyer",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
   "plantSources": {
@@ -5922,6 +6118,42 @@
     "hapuu": {
       "label": "Native Hawaiʻi Plants profile",
       "url": "https://nativeplants.hawaii.edu/plants/cibotium-glaucum/"
+    },
+    "oregonIris": {
+      "label": "University of Washington Burke Herbarium",
+      "url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax"
+    },
+    "douglasAster": {
+      "label": "Oregon Metro: Native Plants for Willamette Valley Yards",
+      "url": "https://www.oregonmetro.gov/sites/default/files/2020/06/30/native-plants-for-Willamette-Valley-yards-booklet-high-res-20200107.pdf"
+    },
+    "showyFleabane": {
+      "label": "Utah Pollinator Habitat Program",
+      "url": "https://ag.utah.gov/wp-content/uploads/Erigeron-speciosus.pdf"
+    },
+    "scarletGilia": {
+      "label": "USDA NRCS: Scarlet gilia plant guide",
+      "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_ipag.pdf"
+    },
+    "scarletGlobemallow": {
+      "label": "Oregon State Extension: Central Oregon native plants",
+      "url": "https://extension.oregonstate.edu/pub/ec-1623"
+    },
+    "coffeeberry": {
+      "label": "USDA NRCS: California coffeeberry plant guide",
+      "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_frca12.pdf"
+    },
+    "calSagebrush": {
+      "label": "USDA NRCS: California sagebrush plant guide",
+      "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_arca11.pdf"
+    },
+    "desertBluebells": {
+      "label": "California Flora Nursery: Desert bluebells",
+      "url": "https://www.calfloranursery.com/plants/phacelia-campanularia/"
+    },
+    "oregonWhiteOak": {
+      "label": "Oregon State University Landscape Plants: Oregon white oak",
+      "url": "https://landscapeplants.oregonstate.edu/plants/quercus-garryana"
     }
   },
   "stateRegions": {
@@ -6569,7 +6801,16 @@
     "riverBirch": "Mourning cloak, dreamy duskywing and eastern tiger swallowtail caterpillars feed on the leaves. Seeds and catkins also feed birds, giving this peeling-barked streamside tree food-web value through several seasons.",
     "blackCherry": "Black cherry feeds tiger swallowtail and red-spotted purple caterpillars, among many other insects. Native cherries belong to the highly productive Prunus host group; dark summer fruits add a direct food source for songbirds.",
     "ponderosaPine": "Nutcrackers, quail, squirrels and chipmunks use the seeds in its cones. Long needles and a tall evergreen crown create a persistent woodland layer above the open grasses and shrubs of native western pine habitat.",
-    "coastLiveOak": "Acorns feed wildlife, while butterfly and moth caterpillars use the foliage. A dense evergreen crown also keeps a year-round shelter layer in California oak woodland, including the broad, low branches of older trees."
+    "coastLiveOak": "Acorns feed wildlife, while butterfly and moth caterpillars use the foliage. A dense evergreen crown also keeps a year-round shelter layer in California oak woodland, including the broad, low branches of older trees.",
+    "oregonIris": "Violet flowers open above small fans of grasslike leaves in spring. This low iris fits open meadows and lightly shaded woodland edges where soil drains after winter rains.",
+    "douglasAster": "Purple flowers supply late-season forage for bees. The stems spread by rhizomes, making this a good choice for a patch with room to expand among taller meadow plants.",
+    "showyFleabane": "Lavender rays surround bright yellow disks on branching stems. Its flowers draw pollinating insects, and the relatively low growth fits between bunchgrasses along a sunny meadow edge.",
+    "scarletGilia": "Narrow red flowers rise on an upright stalk and attract hummingbirds. A plant may spend a year or more as a rosette and die after flowering, so allowing seed to mature can keep a patch going.",
+    "scarletGlobemallow": "Orange-red flowers sit above pale, deeply divided leaves. The low perennial can spread from underground stems and flowers again in some years after timely rain.",
+    "coffeeberry": "Small flowers draw pollinators, while the fruit ripens from green through red to dark purple or black and feeds wildlife. Dense evergreen foliage can form a substantial screen where the shrub has room.",
+    "calSagebrush": "Fine, aromatic leaves create a soft gray-green canopy. The shrub puts on much of its leafy growth after rains and can shed leaves as conditions dry in summer. Its structure provides cover in coastal scrub plantings.",
+    "desertBluebells": "Deep blue bells bring a splash of spring color to open soil. This is an annual desert wildflower, so leave gaps for seed to germinate in a favorable cool, moist season.",
+    "oregonWhiteOak": "Open-grown trees develop broad crowns and heavy, crooked limbs. Acorns feed wildlife, and leaves and twigs support gall-forming insects, giving a mature oak habitat value even after the neighboring prairie flowers are gone."
   },
   "planning": {
     "aalii": {
@@ -9801,6 +10042,159 @@
         "label": "California Flora Nursery: coast live oak",
         "url": "https://www.calfloranursery.com/plants/quercus-agrifolia/"
       }
+    },
+    "oregonIris": {
+      "height": "6–14 in",
+      "spread": null,
+      "bloom": "April–June",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "University of Washington Burke Herbarium",
+          "url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax"
+        },
+        {
+          "label": "USDA Pacific Northwest native seed guide",
+          "url": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf"
+        }
+      ],
+      "watering": "Water during establishment when the root zone dries. Allow a seasonal dry period once established."
+    },
+    "douglasAster": {
+      "height": "1–4 ft",
+      "spread": "About 2 ft per clump, spreading",
+      "bloom": "Late summer–fall",
+      "spacing": "Allow about 2 ft per starter clump and room for rhizomes.",
+      "sources": [
+        {
+          "label": "Oregon Metro: Native Plants for Willamette Valley Yards",
+          "url": "https://www.oregonmetro.gov/sites/default/files/2020/06/30/native-plants-for-Willamette-Valley-yards-booklet-high-res-20200107.pdf"
+        },
+        {
+          "label": "Oregon State Extension: Native plant picks for bees",
+          "url": "https://extension.oregonstate.edu/catalog/em-9363-native-plant-picks-bees"
+        }
+      ],
+      "wateringGroup": "wet"
+    },
+    "showyFleabane": {
+      "height": "1–2 ft",
+      "spread": null,
+      "bloom": "Summer into fall, depending on elevation and moisture",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "Utah Pollinator Habitat Program",
+          "url": "https://ag.utah.gov/wp-content/uploads/Erigeron-speciosus.pdf"
+        },
+        {
+          "label": "Colorado State Extension: Native herbaceous perennials",
+          "url": "https://extension.colostate.edu/resource/native-herbaceous-perennials-for-colorado-landscapes/"
+        }
+      ],
+      "wateringGroup": "general"
+    },
+    "scarletGilia": {
+      "height": "Up to 3 ft",
+      "spread": null,
+      "bloom": "Summer, with timing varying by elevation",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "USDA NRCS: Scarlet gilia plant guide",
+          "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_ipag.pdf"
+        },
+        {
+          "label": "Utah State Extension: Scarlet gilia",
+          "url": "https://extension.usu.edu/rangeplants/forbs-herbaceous/scarlet-gilia"
+        }
+      ],
+      "watering": "Water seedlings during dry stretches as needed. Avoid keeping the taproot wet in poorly drained soil."
+    },
+    "scarletGlobemallow": {
+      "height": "6–12 in",
+      "spread": null,
+      "bloom": "May–July in Intermountain guidance, sometimes again after rain",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "Oregon State Extension: Central Oregon native plants",
+          "url": "https://extension.oregonstate.edu/pub/ec-1623"
+        },
+        {
+          "label": "USDA Forest Service: Scarlet globemallow",
+          "url": "https://research.fs.usda.gov/feis/species-reviews/sphcoc"
+        }
+      ],
+      "wateringGroup": "general"
+    },
+    "coffeeberry": {
+      "height": "1–15 ft across forms",
+      "spread": "1–15 ft across forms",
+      "bloom": "Common coffeeberry typically flowers May–June, with other forms earlier or later",
+      "spacing": "Use the mature width of the local form you buy; forms vary widely.",
+      "sources": [
+        {
+          "label": "USDA NRCS: California coffeeberry plant guide",
+          "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_frca12.pdf"
+        },
+        {
+          "label": "UC Davis Arboretum: California coffeeberry",
+          "url": "https://arboretum.ucdavis.edu/all-stars/california-coffeeberry"
+        }
+      ],
+      "wateringGroup": "general"
+    },
+    "calSagebrush": {
+      "height": "Up to 5–8 ft",
+      "spread": null,
+      "bloom": "Mostly late summer–fall, with local variation",
+      "spacing": null,
+      "sources": [
+        {
+          "label": "USDA NRCS: California sagebrush plant guide",
+          "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_arca11.pdf"
+        },
+        {
+          "label": "USDA Forest Service: California sagebrush",
+          "url": "https://research.fs.usda.gov/feis/species-reviews/artcal"
+        }
+      ],
+      "watering": "Water while the shrub establishes, then taper summer irrigation on fast-draining sites."
+    },
+    "desertBluebells": {
+      "height": "0.5–2 ft",
+      "spread": "0.5–2 ft",
+      "bloom": "February–May at Joshua Tree, depending on cool-season rains",
+      "spacing": "Allow up to 2 ft of spread when thinning seedlings.",
+      "sources": [
+        {
+          "label": "California Flora Nursery: Desert bluebells",
+          "url": "https://www.calfloranursery.com/plants/phacelia-campanularia/"
+        },
+        {
+          "label": "National Park Service: Desertbells at Joshua Tree",
+          "url": "https://www.nps.gov/jotr/learn/nature/phacelia_campanularia_subsp_campanularia.htm"
+        }
+      ],
+      "watering": "Keep the seedbed lightly moist during emergence in dry weather, then let the surface dry between waterings."
+    },
+    "oregonWhiteOak": {
+      "height": "40–90 ft",
+      "spread": null,
+      "bloom": "Spring",
+      "spacing": "Allow space for a broad crown, away from buildings and overhead lines.",
+      "sources": [
+        {
+          "label": "Oregon State University Landscape Plants: Oregon white oak",
+          "url": "https://landscapeplants.oregonstate.edu/plants/quercus-garryana"
+        },
+        {
+          "label": "Audubon: Oregon white oak",
+          "url": "https://www.audubon.org/native-plants/species/oregon-white-oak"
+        }
+      ],
+      "wateringGroup": "woody"
     }
   },
   "wateringGuidance": {
@@ -9834,16 +10228,16 @@
     }
   },
   "planningMetadata": {
-    "checkedOn": "2026-11-26",
-    "species": 215,
+    "checkedOn": "2026-12-08",
+    "species": 224,
     "counts": {
-      "height": 215,
-      "spread": 195,
-      "bloom": 215,
-      "spacing": 203,
-      "speciesWateringNotes": 18,
+      "height": 224,
+      "spread": 198,
+      "bloom": 224,
+      "spacing": 207,
+      "speciesWateringNotes": 22,
       "catalogs": 59,
-      "bloomMonths": 122
+      "bloomMonths": 126
     },
     "method": "Primary extension, university, government, botanical and nursery species profiles. Source measurements and regional bloom timing retained; spacing based on mature spread is explicitly an allowance. Missing values remain null. Shared establishment guidance is distinguished from species-specific notes. Nursery catalogs do not establish current inventory."
   },
@@ -10197,14 +10591,16 @@
     },
     "7.1.7": {
       "sitkaSpruce": "For cool maritime sites within the coastal native range, below treeline. This is a very large tree; avoid dry inland gardens and small yards.",
-      "vineMaple": "A small tree for moist, drained forest edges in its Pacific Northwest native range, principally west of the Cascades. Use local nursery-grown stock."
+      "vineMaple": "A small tree for moist, drained forest edges in its Pacific Northwest native range, principally west of the Cascades. Use local nursery-grown stock.",
+      "oregonWhiteOak": "Give this open-grown oak enough room to develop a wide canopy. Use a sunny, well-drained site within the local range and keep permanent summer irrigation away from the trunk once established."
     },
     "7.1.8": {
       "sitkaSpruce": "For cool maritime sites within the coastal native range, below treeline. This is a very large tree; avoid dry inland gardens and small yards.",
       "vineMaple": "A small tree for moist, drained forest edges in its Pacific Northwest native range, principally west of the Cascades. Use local nursery-grown stock."
     },
     "7.1.9": {
-      "vineMaple": "A small tree for moist, drained forest edges in its Pacific Northwest native range, principally west of the Cascades. Use local nursery-grown stock."
+      "vineMaple": "A small tree for moist, drained forest edges in its Pacific Northwest native range, principally west of the Cascades. Use local nursery-grown stock.",
+      "oregonWhiteOak": "Give this open-grown oak enough room to develop a wide canopy. Use a sunny, well-drained site within the local range and keep permanent summer irrigation away from the trunk once established."
     },
     "8.5.4": {
       "redMaple": "For a moist woodland edge or roomy rain-garden margin within its native range. Surface roots need space away from paving and can make underplanting difficult; avoid alkaline soil."
@@ -11666,6 +12062,60 @@
       {
         "label": "California Flora Nursery: Quercus agrifolia",
         "url": "https://www.calfloranursery.com/plants/quercus-agrifolia/"
+      }
+    ],
+    "oregonIris": [
+      {
+        "label": "USDA Pacific Northwest native seed guide",
+        "url": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf"
+      }
+    ],
+    "douglasAster": [
+      {
+        "label": "Oregon State Extension: Native plant picks for bees",
+        "url": "https://extension.oregonstate.edu/catalog/em-9363-native-plant-picks-bees"
+      }
+    ],
+    "showyFleabane": [
+      {
+        "label": "Colorado State Extension: Native herbaceous perennials",
+        "url": "https://extension.colostate.edu/resource/native-herbaceous-perennials-for-colorado-landscapes/"
+      }
+    ],
+    "scarletGilia": [
+      {
+        "label": "Utah State Extension: Scarlet gilia",
+        "url": "https://extension.usu.edu/rangeplants/forbs-herbaceous/scarlet-gilia"
+      }
+    ],
+    "scarletGlobemallow": [
+      {
+        "label": "USDA Forest Service: Scarlet globemallow",
+        "url": "https://research.fs.usda.gov/feis/species-reviews/sphcoc"
+      }
+    ],
+    "coffeeberry": [
+      {
+        "label": "UC Davis Arboretum: California coffeeberry",
+        "url": "https://arboretum.ucdavis.edu/all-stars/california-coffeeberry"
+      }
+    ],
+    "calSagebrush": [
+      {
+        "label": "USDA Forest Service: California sagebrush",
+        "url": "https://research.fs.usda.gov/feis/species-reviews/artcal"
+      }
+    ],
+    "desertBluebells": [
+      {
+        "label": "National Park Service: Desertbells at Joshua Tree",
+        "url": "https://www.nps.gov/jotr/learn/nature/phacelia_campanularia_subsp_campanularia.htm"
+      }
+    ],
+    "oregonWhiteOak": [
+      {
+        "label": "Audubon: Oregon white oak",
+        "url": "https://www.audubon.org/native-plants/species/oregon-white-oak"
       }
     ]
   }
