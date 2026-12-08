@@ -132,7 +132,7 @@ assert.equal(prevented,true);
 assert.equal(evalGuide('selectedPlantingKey'),'8.5.4');
 assert.equal(node('plant-selected-ecoregion').hidden,false);
 assert.equal(node('plant-selected-name').textContent,'Atlantic Coastal Pine Barrens');
-assert.equal(node('plant-region-description').innerHTML,'<p>'+data.regions['8.5.4'].scope+'</p>');
+assert.match(node('plant-region-description').innerHTML,/<strong>What to plant<\/strong>.*sweetfern/i);
 assert.equal(node('plant-region-overview').hidden,false);
 assert.match(page, /id="plant-recommendations-link" href="#planting-profile">View plant recommendations/);
 assert.doesNotMatch(page, /plant-region-habitats/);
@@ -167,19 +167,20 @@ node('plant-name-picker').querySelector=()=>({focus(){focusedNamePicker=true}});
 node('plant-ecoregion-names').listeners.click({target:{closest:()=>({dataset:{plantingKey:'8.3.1'}})}});
 assert.equal(evalGuide('selectedPlantingKey'),'8.3.1');
 assert.equal(node('plant-selected-name').textContent,'Northern Piedmont');
-assert.equal(node('plant-region-description').innerHTML,data.regions['8.3.1'].scope.split('\n\n').map(paragraph=>'<p>'+paragraph+'</p>').join(''));
-assert.equal((node('plant-region-description').innerHTML.match(/<p>/g)||[]).length,2);
+assert.match(node('plant-region-description').innerHTML,/<strong>What to plant<\/strong>.*New Jersey tea/);
 assert.equal(node('plant-name-picker').open,false);
 assert.equal(focusedNamePicker,true);
 assert.equal(evalGuide("plantingMapExtent([],false,true)(-157,20).every(Number.isFinite)"),true);
 evalGuide("renderPlantingProfile('7.1.9')");
 assert.equal(node('plant-selected-name').textContent,'Willamette Valley');
-assert.match(node('plant-region-description').innerHTML,/<strong>In the garden<\/strong>.*Oregon iris.*small camas/);
+assert.match(node('plant-region-description').innerHTML,/<strong>What to plant<\/strong>.*Oregon iris.*small camas/);
 assert.match(node('planting-profile').innerHTML,/Oregon iris/);
-evalGuide("renderPlantingProfile('8.3.1')");
-assert.doesNotMatch(node('plant-region-description').innerHTML,/In the garden/);
-for(const {scope} of Object.values(data.regions)){
-  const paragraphs=scope.split('\n\n');
-  assert.ok(paragraphs.length<=2&&paragraphs.every(paragraph=>paragraph.trim()),'Profiles contain one or two paragraphs');
+for(const [key,{name,scope,gardenNote,plants}] of Object.entries(data.regions)){
+  assert.ok(scope.trim()&&!scope.includes('\n'),name+' has one landscape paragraph');
+  assert.ok(gardenNote?.trim()&&!gardenNote.includes('\n'),name+' has one planting paragraph');
+  const namedPlants=plants.filter(id=>gardenNote.toLowerCase().includes(data.species[id][0].toLowerCase()));
+  assert.ok(namedPlants.length>=2,name+' names at least two plants from its guide');
+  evalGuide('renderEcoregionOverview('+JSON.stringify(key)+')');
+  assert.match(node('plant-region-description').innerHTML,/^<p>[^<]+<\/p><p class="ecoregion-garden-note"><strong>What to plant<\/strong> [^<]+<\/p>$/);
 }
-console.log('Passed: regional profiles, state filtering, map geometry, name selection, Hawaiʻi, stale requests, and boundary failure fallback.');
+console.log('Passed: landscape and planting advice for all 108 profiles, state filtering, map geometry, name selection, Hawaiʻi, stale requests, and boundary failure fallback.');
