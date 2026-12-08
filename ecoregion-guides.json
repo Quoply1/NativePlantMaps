@@ -2,7 +2,7 @@
   "regions": {
     "2.2.1": {
       "name": "Arctic Coastal Plain",
-      "scope": "From the Brooks Range foothills north to the Arctic Ocean, the land levels out into a plain where frozen ground keeps water near the surface. Ice wedges divide the tundra into polygons, some with wet centers and some with water pooled around the edges. In summer, thaw ponds and sedge flats provide feeding and breeding habitat for migratory birds.",
+      "scope": "Frozen ground keeps water close to the surface on the plain north of the Brooks Range. From above, the tundra looks stitched together in polygons, with thaw ponds and sedge flats between them.",
       "plants": [
         "arcticWillow",
         "cottonGrass",
@@ -11,11 +11,11 @@
         "dwarfBirch",
         "dwarfFireweed"
       ],
-      "gardenNote": "On an already disturbed site, use Arctic willow on exposed gravel and water sedge where freshwater keeps the soil saturated. Tussock cottongrass fits a moist, peaty patch with room for its clumps. Keep the existing drainage and leave intact tundra and thaw ponds undisturbed."
+      "gardenNote": "On disturbed ground, Arctic willow can take exposed gravel. Water sedge suits a low spot with saturated freshwater soil. Leave the tundra’s existing drainage and thaw ponds alone."
     },
     "2.2.2": {
       "name": "Arctic Foothills",
-      "scope": "The Arctic Foothills are the transition from the coastal plain to the Brooks Range. Wind can strip snow from a gravel ridge while adjacent hollows stay insulated under drifts, creating very different growing seasons just a short distance apart. Tussock tundra covers much of the rolling ground, and willows grow taller in sheltered stream corridors.",
+      "scope": "Snow can blow clean off a ridge and pile up deep in the next hollow. That is part of why the rolling country below the Brooks Range has such different growing seasons from one hillside to the next.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -26,11 +26,11 @@
         "dwarfBirch",
         "dwarfFireweed"
       ],
-      "gardenNote": "For an exposed gravelly slope, look for locally propagated eightpetal mountain-avens or bearberry. Below the slope, try tussock cottongrass where acidic soil stays moist. An existing change in grade can give you both habitats without grading into intact tundra."
+      "gardenNote": "Try locally grown eightpetal mountain-avens on sunny gravel. Set tussock cottongrass lower down where acidic soil stays moist, using the slope you already have."
     },
     "2.2.3": {
       "name": "Subarctic Coastal Plains",
-      "scope": "Where western Alaska’s low coast meets the Bering Sea, water moves between tidal flats, salt-influenced meadows and inland freshwater wetlands. Small changes in elevation determine how often seawater reaches a site. Farther from the tide, sedges, peat-forming plants and willow thickets occupy a broad landscape broken by rivers and lagoons.",
+      "scope": "Along the Bering Sea, a small rise can put you beyond the reach of the tide. Salt meadows give way inland to fresh water, peat and willow thickets.",
       "plants": [
         "lyngbye",
         "waterSedge",
@@ -40,11 +40,11 @@
         "dwarfBirch",
         "dwarfFireweed"
       ],
-      "gardenNote": "Choose the sedge based on the water at the site. Water sedge fits saturated freshwater soils, while Lyngbye’s sedge fits brackish margins within its local range. On higher, disturbed gravel, Arctic willow is an option. Keep plantings out of intact tidal marsh and tundra."
+      "gardenNote": "Match the sedge to the water. Lyngbye’s sedge suits locally native brackish sites, while water sedge fits saturated freshwater soil. Keep established marsh vegetation in place."
     },
     "2.2.4": {
       "name": "Seward Peninsula",
-      "scope": "The Seward Peninsula projects into the Bering Strait, where marine weather reaches a landscape of tundra lowlands and inland mountain ranges. Exposed crests favor low alpine vegetation, while snow and moisture gather in valley bottoms and protected draws. Shrubs along streams can stand much taller than plants only a short climb uphill.",
+      "scope": "The Bering Strait brings wind off the water, and inland ridges stay low and open. Along a sheltered stream, shrubs can grow taller than anything you passed on the crest.",
       "plants": [
         "dryas",
         "crowberry",
@@ -55,11 +55,11 @@
         "dwarfBirch",
         "dwarfFireweed"
       ],
-      "gardenNote": "Use black crowberry on cool, acidic ground and eightpetal mountain-avens where an exposed gravel bed drains freely. In a pocket of moist peat, tussock cottongrass will add height and texture. Keep the gravel planting above places that stay saturated after snowmelt."
+      "gardenNote": "Black crowberry suits a cool, acidic bed. Give eightpetal mountain-avens a spot in sunny gravel above the pockets that stay wet after snowmelt."
     },
     "2.2.5": {
       "name": "Bristol Bay-Nushagak Lowlands",
-      "scope": "Rivers flowing into Bristol Bay cross a low landscape of lakes, bogs and wet meadows. Better-drained rises carry low heath, while peat and standing water limit what can grow in the hollows. The rivers link these wetlands to the bay, carrying returning salmon into a landscape where streams and floodplains are closely connected.",
+      "scope": "Salmon returning to Bristol Bay swim inland through a country of wet meadows, shallow lakes and bogs. The drier rises between them carry low heath.",
       "plants": [
         "crowberry",
         "lingonberry",
@@ -71,11 +71,11 @@
         "whiteSpruce",
         "dwarfFireweed"
       ],
-      "gardenNote": "On sunny, disturbed gravel, try locally sourced Nootka lupine. Lingonberry is better suited to the cool, acidic soil of a lightly shaded edge, and water sedge belongs in a much wetter freshwater pocket. Where the ground is already a functioning wetland, leave its grade and vegetation in place."
+      "gardenNote": "For sunny, disturbed gravel, look for locally grown Nootka lupine. In a cooler patch of acidic soil, try lingonberry. Let an intact wetland keep its natural grade."
     },
     "2.2.6": {
       "name": "Aleutian Islands",
-      "scope": "The Aleutian chain stretches into the North Pacific, and its cool maritime climate and strong winds favor low vegetation across exposed ground. Grassy coastal slopes and heath give way to bare rock and alpine ground on higher volcanic islands. Seabird colonies connect sea and land, bringing nutrients ashore on islands where birds can nest in relative safety.",
+      "scope": "Wind keeps much of the Aleutian vegetation close to the ground. Grassy slopes run down toward the sea, while rocky volcanic heights and seabird colonies give individual islands a character of their own.",
       "plants": [
         "crowberry",
         "beachRye",
@@ -85,11 +85,11 @@
         "alaskaYarrow",
         "dwarfFireweed"
       ],
-      "gardenNote": "On already disturbed ground, choose American dunegrass for salt-exposed sand with room for it to spread, or black crowberry for a stable, acidic heath bed. Nootka lupine can fit sunny gravel farther from the water. If you are planting on an island, ask for stock from that island or an appropriate nearby source."
+      "gardenNote": "American dunegrass can spread across disturbed, salt-exposed sand. Black crowberry fits a stable, acidic bed farther back. Ask for island-grown or locally appropriate stock."
     },
     "2.3.1": {
       "name": "Brooks Range/Richardson Mountains",
-      "scope": "The Brooks Range and Richardson Mountains form an Arctic mountain belt of exposed peaks, gravel ridges and glacially shaped valleys. Wind, snow cover and drainage help explain why sparse alpine plants occupy one slope while sedges and willows flourish below. Through the long summer daylight, plants in sheltered valleys use a short growing season to put on most of their annual growth.",
+      "scope": "In summer, long hours of Arctic light fall on bare ridges and the green valleys below. Plants still have a short window between snowmelt and the return of the cold.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -100,11 +100,11 @@
         "dwarfBirch",
         "dwarfFireweed"
       ],
-      "gardenNote": "A sunny gravel bed can suit eightpetal mountain-avens and Arctic willow sourced from similar elevations. Let water sedge take the wettest freshwater ground below the bed. Leave intact alpine vegetation in place, especially on thin soils where plants are slow to fill a disturbance."
+      "gardenNote": "In a disturbed sunny gravel bed, try eightpetal mountain-avens and Arctic willow from a similar elevation. Leave intact alpine vegetation rooted where it is."
     },
     "3.1.1": {
       "name": "Interior Forested Lowlands and Uplands",
-      "scope": "Much of interior Alaska lies far from the ocean’s moderating influence, with warm summer days and intensely cold winters. Drainage and exposure can matter as much as the regional climate. Well-drained sites support taller boreal woodland, while cold and wet soils, sometimes underlain by permafrost, favor slower-growing spruce and peat-forming vegetation.",
+      "scope": "A summer day in interior Alaska can feel far removed from its winter. Taller woodland grows on well-drained ground, while cold, wet peat favors black spruce.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -122,11 +122,11 @@
         "tamarack",
         "aspen"
       ],
-      "gardenNote": "Use fireweed in a sunny clearing where its spread is welcome and bunchberry in cool, moist shade beneath trees. If you have space for a conifer, choose white spruce for moist ground with drainage or black spruce for a cool, acidic site that stays wetter. Check how long spring water sits before choosing the tree."
+      "gardenNote": "Fireweed can fill a sunny clearing if you welcome its spread. Under trees, try bunchberry in cool, moist shade. White spruce suits a larger site with moist soil that drains."
     },
     "3.1.2": {
       "name": "Interior Bottomlands",
-      "scope": "Interior rivers repeatedly rearrange these lowlands, carving banks and depositing fresh silt on bars and terraces. Willows can establish on young deposits before longer-lived trees settle on higher, more stable ground. Older channels and backwaters hold wet meadows and ponds that remain distinct from the better-drained forest margins.",
+      "scope": "Interior rivers leave a fresh patchwork of silt bars and abandoned channels every time they shift. Young willows take hold on the bars, while more stable terraces give trees time to grow.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -142,11 +142,11 @@
         "tamarack",
         "aspen"
       ],
-      "gardenNote": "Use wild iris in a low meadow that stays moist and red-osier dogwood along a damp edge with room for a thicket. Put bunchberry under shade on cooler, humus-rich soil. On the higher gravelly ground, dwarf fireweed can fill a sunny opening within its local range."
+      "gardenNote": "Wild iris fits a damp meadow, and red-osier dogwood can fill a moist edge with room for a thicket. Try bunchberry beneath the trees in cool, moist soil."
     },
     "3.1.3": {
       "name": "Yukon Flats",
-      "scope": "The Yukon Flats spread across a broad low basin where the Yukon and its tributaries leave oxbows, marshes and shifting bars. Many ponds differ from year to year as flooding and water levels change. Forested terraces and willow-covered riverbanks sit close to open water and sedge wetlands, making the basin a major gathering place for summer waterbirds.",
+      "scope": "The Yukon and its tributaries leave ponds and curved backwaters across this broad basin. The amount of open water changes with the year, drawing summer waterbirds into a mix of forest and wetland.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -163,11 +163,11 @@
         "tamarack",
         "aspen"
       ],
-      "gardenNote": "Lingonberry fits a cool, acidic terrace edge, while fireweed can fill a sunny opening where it has room to spread. For a wet freshwater low spot, use water sedge and give it room to form a patch. Watch where spring floodwater settles before choosing a location for the drier plants."
+      "gardenNote": "Watch where the spring water settles. Water sedge can take a saturated freshwater pocket, while lingonberry fits a cooler, acidic terrace edge above it."
     },
     "3.2.1": {
       "name": "Ogilvie Mountains",
-      "scope": "In these mountains near the Alaska–Yukon border, ridges and exposed slopes sit above sheltered valleys with sparse boreal woodland. Loose rock and a short growing season limit plant cover on the high ground. Below, accumulated soil and protection from wind allow spruce and shrubs to take hold in places where the upper slopes remain open.",
+      "scope": "Near the Alaska–Yukon border, loose rock and wind keep the high slopes open. Spruce and shrubs find more shelter on the valley floor.",
       "plants": [
         "dryas",
         "lingonberry",
@@ -182,11 +182,11 @@
         "dwarfFireweed",
         "aspen"
       ],
-      "gardenNote": "On a bright, rocky site, try eightpetal mountain-avens in gravel or bearberry on a drained bank. Tuck lingonberry into a cooler pocket with acidic soil and light shade. For the exposed bed, look for stock from a similarly cold and windy site."
+      "gardenNote": "Eightpetal mountain-avens fits sunny gravel. Give lingonberry a cooler spot in acidic soil with light shade, and look for nursery stock used to the local winter."
     },
     "5.2.1": {
       "name": "Northern Lakes and Forests",
-      "scope": "Glaciers left behind the lakes, sandy deposits and poorly drained hollows that define this part of the upper Great Lakes country. Pine and other trees can establish on well-drained sand, while cool mixed forests occupy more sheltered ground. Along lake shores and in isolated bogs, the water table shapes plant communities almost from one step to the next.",
+      "scope": "The retreating ice left sandy stretches between the northern lakes. Pine can grow on the dry sand, while nearby bogs and shorelines follow the water table.",
       "plants": [
         "bluestem",
         "bunchberry",
@@ -211,11 +211,11 @@
         "aspen",
         "redMaple"
       ],
-      "gardenNote": "Pair little bluestem with prairie smoke on an open, well-drained bank. Around a shaded lake lot, try bunchberry on cool, acidic soil and northern blue flag in sunny ground that remains moist. Use the bank above the waterline for the grasses and keep undisturbed shoreline vegetation in place."
+      "gardenNote": "Little bluestem and prairie smoke fit an open, drained bank. For shade near the lake, choose bunchberry where the soil is cool, moist and acidic."
     },
     "5.2.2": {
       "name": "Northern Minnesota Wetlands",
-      "scope": "A nearly flat former glacial lakebed allowed water to drain slowly and peat to build over thousands of years. Some areas are rain-fed bogs, while others receive mineral-rich water moving through the landscape. Forested islands and old beach ridges rise slightly above the peatlands, creating strips of firmer ground through an otherwise wet region.",
+      "scope": "Old beach ridges thread through the peatlands of northern Minnesota, remnants of a glacial lake. A slight rise can be enough to carry trees above the surrounding bog.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -231,11 +231,11 @@
         "tamarack",
         "aspen"
       ],
-      "gardenNote": "In an already cultivated yard with wet ground, plant northern blue flag toward the bottom of a shallow swale and blue vervain along a sunnier, moist shoulder. Lingonberry fits a cooler acidic bed with drainage. Leave intact peatland undrained and use the yard’s existing low spots for wet-ground plants."
+      "gardenNote": "In an existing yard, northern blue flag can take the low part of a swale. Blue vervain fits its bright, moist shoulder. Leave neighboring peatland undrained."
     },
     "5.3.1": {
       "name": "Northern Appalachian and Atlantic Maritime Highlands",
-      "scope": "From northern Appalachian mountains to Atlantic-facing uplands, elevation and the ocean both influence temperature and moisture. Hardwood forests are common on many lower slopes, and cooler high ground favors spruce and fir. Glacially shaped lakes, streams and rocky openings interrupt the forest and bring wet and dry habitats into close contact.",
+      "scope": "From Atlantic-facing hills to the northern Appalachians, hardwood slopes give way to cooler spruce and fir. Rocky openings and glacial lakes break up the forest.",
       "plants": [
         "columbine",
         "bunchberry",
@@ -261,11 +261,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "Use bunchberry under cool, moist conifers and red columbine on a brighter woodland edge with good drainage. Northern blue flag suits an open freshwater margin. White wood aster can fill drier shade where the ground loses moisture quickly after rain."
+      "gardenNote": "Bunchberry likes the cool, moist floor under conifers. Red columbine fits a brighter rock edge with good drainage, and northern blue flag can take a wet freshwater margin."
     },
     "5.3.3": {
       "name": "North Central Appalachians",
-      "scope": "Streams have carved deep valleys into this elevated stretch of the Appalachian Plateau. The upland forest includes cool, moist stands, while steep slopes and stream bottoms offer different light and soil conditions. The high ground changes slowly, but the valleys concentrate runoff and connect habitats that can feel quite different from the plateaus above.",
+      "scope": "Streams cut deep into this stretch of the Appalachian Plateau. The wooded descent from the high ground into a ravine can take you from dry leaf litter to cool, damp soil.",
       "plants": [
         "bluestem",
         "geranium",
@@ -288,11 +288,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "Use foamflower and Canadian wild ginger in moist leaf litter under hardwoods. On an open shoulder that dries quickly, try little bluestem with foxglove beardtongue where the soil drains. Save great blue lobelia for a wetter pocket downslope."
+      "gardenNote": "Foamflower and Canadian wild ginger suit moist shade. Put foxglove beardtongue in a brighter opening with drainage, and keep great blue lobelia for a damper pocket."
     },
     "6.1.1": {
       "name": "Interior Highlands and Klondike Plateau",
-      "scope": "In these hills of interior Alaska and the Yukon, slope direction helps decide where forest grows and how tall it gets. Sunny exposed slopes warm and dry more readily than sheltered, cold ground. Spruce woodland, poorly drained tussock tundra and better-drained openings can therefore occur on different faces of the same hill.",
+      "scope": "Two faces of the same hill can look quite different in the Alaska and Yukon interior. The side in the sun dries first, while the cooler ground can stay wet under spruce and tundra.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -308,11 +308,11 @@
         "dwarfFireweed",
         "aspen"
       ],
-      "gardenNote": "Start with bearberry on a well-drained, exposed slope and lingonberry in a cooler acidic bed with light shade. Tussock cottongrass can occupy moist peat downslope. Choose nursery material from a climate with comparable winter cold and keep the existing drainage between the two beds."
+      "gardenNote": "Try bearberry on the exposed, well-drained side and lingonberry in cooler, lightly shaded acidic soil. Tussock cottongrass fits moist peat downslope."
     },
     "6.1.2": {
       "name": "Alaska Range",
-      "scope": "Glaciated peaks and braided rivers shape the Alaska Range, with moving ice and meltwater continually exposing new ground. Plants on the high slopes endure wind, cold and short summers. In sheltered lower valleys, deeper soils and a longer growing season allow taller shrubs and woodland to form patches along terraces and streams.",
+      "scope": "Meltwater from the Alaska Range braids across fresh gravel, even as snow lingers on the high slopes. Protected valleys give shrubs and trees a longer growing season.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -327,11 +327,11 @@
         "whiteSpruce",
         "aspen"
       ],
-      "gardenNote": "Use eightpetal mountain-avens in sunny, drained gravel and wild iris at a lower meadow edge that holds snowmelt. Nootka lupine may suit a sunny, disturbed bank within its local range. Choose stock from a similar elevation, especially where snow cover disappears early."
+      "gardenNote": "Eightpetal mountain-avens can take a sunny gravel bed. Wild iris fits a lower meadow edge that holds meltwater. Buy plants from a similar elevation where possible."
     },
     "6.1.3": {
       "name": "Copper Plateau",
-      "scope": "The Copper Plateau sits within a great ring of Alaskan mountain ranges, where glacial history left broad terraces and poorly drained low ground. The Copper River and its tributaries continue to move gravel and silt through the basin. Spruce woodland on firmer soils gives way to wet meadows and bogs below.",
+      "scope": "A ring of mountain ranges frames the Copper Plateau. The Copper River carries gravel through a basin where spruce woods sit beside wet meadows and bogs.",
       "plants": [
         "fireweed",
         "lingonberry",
@@ -347,11 +347,11 @@
         "dwarfFireweed",
         "aspen"
       ],
-      "gardenNote": "Try dwarf fireweed in a sunny gravelly opening and wild iris in a meadow pocket that stays moist. Lingonberry fits a sheltered, lightly shaded spot with acidic soil. On a large site, black spruce can suit cool, peaty ground that stays moist through the season."
+      "gardenNote": "Dwarf fireweed fits a sunny gravel opening, while wild iris suits a meadow pocket that stays moist. Look for lingonberry if the spot is cooler, acidic and lightly shaded."
     },
     "6.1.4": {
       "name": "Wrangell and St. Elias Mountains",
-      "scope": "Some of North America’s largest mountain glaciers lie in the Wrangell and St. Elias ranges. Ice, exposed rock and snow dominate the highest elevations, but meltwater also feeds river corridors where sediment accumulates in valleys. Low tundra and scattered woodland develop where surfaces are stable enough and the season long enough for roots to establish.",
+      "scope": "Ice covers the heights of the Wrangell and St. Elias mountains. Below, meltwater leaves gravel and silt in valleys where plants can take hold on more stable ground.",
       "plants": [
         "dryas",
         "arcticWillow",
@@ -366,11 +366,11 @@
         "whiteSpruce",
         "aspen"
       ],
-      "gardenNote": "Plant eightpetal mountain-avens on a sunny gravel bed and dwarf fireweed on disturbed, well-drained gravel within its local range. Where a low pocket stays saturated with freshwater, choose water sedge. Use plants from a similar elevation and give wet and gravelly beds separate watering schedules."
+      "gardenNote": "For disturbed, well-drained gravel in sun, try locally grown eightpetal mountain-avens or dwarf fireweed. Water sedge can fill a separate freshwater pocket that stays saturated."
     },
     "6.2.3": {
       "name": "Columbia Mountains/Northern Rockies",
-      "scope": "Rugged northern mountain ranges channel moisture into valleys while exposed slopes dry more quickly. Conifer forest gives way to openings on rocky ground and to wet meadows or streams at valley bottoms. A sunny south-facing slope can feel much warmer and drier than a forested slope across the same valley.",
+      "scope": "Across the northern ranges, a slope facing south can dry out well before the woods across the valley. Creeks and meadows catch moisture below both.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -390,11 +390,11 @@
         "ponderosaPine",
         "showyFleabane"
       ],
-      "gardenNote": "On a sunny, drained slope, pair sulphur-flower buckwheat with prairie smoke, whose feathery seed heads persist after flowering. Put western columbine on a cooler edge that holds some moisture, and reserve tufted hairgrass for the damp ground below. Shop for plants from a similar elevation and winter climate."
+      "gardenNote": "Pair sulphur-flower buckwheat with the feathery seed heads of prairie smoke on a sunny, drained slope. Western columbine suits a cooler edge where soil stays moist."
     },
     "6.2.4": {
       "name": "Canadian Rockies",
-      "scope": "Valleys cut by ice and rivers sit below the high, often bare ridges of the Canadian Rockies. Subalpine forests thrive where snow provides summer moisture and terrain offers shelter. Warm, exposed valley sides dry earlier, while meltwater can keep meadows and stream edges wet well into the growing season.",
+      "scope": "Snow is a summer water supply in these Rockies. Exposed valley sides dry early, while streams below the bare ridges can keep meadows damp into the growing season.",
       "plants": [
         "bluebunch",
         "barberry",
@@ -410,11 +410,11 @@
         "silkyLupine",
         "aspen"
       ],
-      "gardenNote": "Use bluebunch wheatgrass or prairie smoke on sunny, gravelly ground and creeping barberry among roots on a drier woodland edge. Where snowmelt lingers, try tufted hairgrass. Plant for the conditions at your elevation, since the moist valley floor and the exposed ridge may have very different growing seasons."
+      "gardenNote": "Prairie smoke and bluebunch wheatgrass suit sunny gravel. Where snowmelt lingers, give tufted hairgrass the damp ground. Look for plants grown at a similar elevation."
     },
     "6.2.5": {
       "name": "North Cascades",
-      "scope": "The Cascade crest divides weather as well as water. Moist Pacific air rises on the west side, helping sustain lush forests, while eastern slopes lie in a rain shadow and dry more readily. Snow lingers at elevation, making the season much shorter in high meadows than in even nearby lowland woods.",
+      "scope": "The North Cascades crest catches Pacific moisture on one side and leaves a drier slope on the other. Up high, patches of snow can outlast spring in the lowland woods.",
       "plants": [
         "buckwheat",
         "bunchberry",
@@ -435,11 +435,11 @@
         "redElderberry",
         "aspen"
       ],
-      "gardenNote": "On the west side, use western sword fern in moist shade or vine maple where it has room to arch. On drier eastern slopes, look for locally sourced sulphur-flower buckwheat for sunny gravel. Avoid using a wet west-side planting mix on an east-side site simply because both are in the North Cascades."
+      "gardenNote": "Western sword fern fits moist western shade. On the drier east side, try local sulphur-flower buckwheat on sunny gravel. Give vine maple room to arch where the soil stays cool and moist."
     },
     "6.2.7": {
       "name": "Cascades",
-      "scope": "Volcanic peaks, lava and ash helped build the Cascades, and streams continue to cut through the range. Conifer forests cover much of the lower and middle slopes, with snowmelt feeding meadow openings and streamside soils. Along the climb to a high ridge, forest thins and the growing season can shrink by weeks.",
+      "scope": "Volcanic peaks rise above the forest, and melting snow feeds streams and meadow openings below. A garden in the lower woods has a longer season than one near a high ridge.",
       "plants": [
         "woolly",
         "salal",
@@ -459,11 +459,11 @@
         "redElderberry",
         "aspen"
       ],
-      "gardenNote": "Plant redwood sorrel or inside-out flower where the forest floor stays cool and shaded. Give woolly sunflower an open, well-drained spot that dries in summer instead. At the bottom of a slope, where soil remains moist, Pacific ninebark can fill in a larger area."
+      "gardenNote": "In cool, moist shade, tuck redwood sorrel beneath trees. Woolly sunflower fits an opening that drains and dries in summer. Pacific ninebark can fill a larger damp edge."
     },
     "6.2.8": {
       "name": "Eastern Cascades Slopes and Foothills",
-      "scope": "East of the Cascade crest, summers are drier and the open woods often look very different from the rain-fed forests to the west. Ponderosa pine can share the uplands with grasses and low shrubs, especially where fire historically kept stands open. Creeks shelter wetter plants that rarely thrive on the exposed slopes above.",
+      "scope": "East of the crest, open ponderosa pine woods give way to grass and shrubs on dry ground. A creek can carry a strip of green through slopes that have already dried.",
       "plants": [
         "bluebunch",
         "barberry",
@@ -482,11 +482,11 @@
         "ponderosaPine",
         "scarletGilia"
       ],
-      "gardenNote": "Match a hot bank with bluebunch wheatgrass and blue flax. Scarlet gilia adds a taller, nectar-bearing flower where the soil drains freely. Along a creek or another reliably moist margin, use red-osier dogwood only where it has space to spread."
+      "gardenNote": "Build a sunny bank around bluebunch wheatgrass, with scarlet gilia rising above it where soil drains freely. Red-osier dogwood can spread at a separately watered, moist edge."
     },
     "6.2.9": {
       "name": "Blue Mountains",
-      "scope": "The Blue Mountains rise above arid interior basins. Their slopes catch enough moisture to support pine and other conifers, while drier ridges and lower ground carry bunchgrasses. Snowmelt collects in high meadows and valley bottoms, where wet spring conditions can give way to much drier soils by late summer.",
+      "scope": "Pine woods in the Blue Mountains catch more moisture than the dry basins around them. In high meadows, snowmelt may keep the grass wet through spring before summer dries it back.",
       "plants": [
         "bluebunch",
         "buckwheat",
@@ -506,11 +506,11 @@
         "ponderosaPine",
         "showyFleabane"
       ],
-      "gardenNote": "Try sulphur-flower buckwheat and bluebunch wheatgrass in an open slope planting. In a higher, cooler garden with moisture through spring, showy fleabane makes a better match for a meadow edge. Where snowmelt keeps the ground wet longer, use tufted hairgrass and keep the dry-slope plants uphill."
+      "gardenNote": "Bluebunch wheatgrass and sulphur-flower buckwheat share a sunny, drained slope. Try showy fleabane at a cooler, open meadow edge that stays moist through spring."
     },
     "6.2.10": {
       "name": "Middle Rockies",
-      "scope": "The Middle Rockies span several ranges and basin edges, so the landscape changes sharply along an elevation gradient. Dry foothills and open woodland transition to cooler conifer forests on higher slopes. Snow-fed streams and damp meadows thread through both, with steep changes in exposure and moisture across a single hillside.",
+      "scope": "Dry foothills and open pine woods sit below cooler forest in the Middle Rockies. A strip of wet meadow can wind through either wherever a snow-fed stream reaches it.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -532,11 +532,11 @@
         "showyFleabane",
         "scarletGilia"
       ],
-      "gardenNote": "Put scarlet gilia and blue flax in open ground with good drainage. Creeping barberry works under an open pine canopy, where the soil is drier than it is along a creek. Use tufted hairgrass in the low, damp part of the garden, rather than watering the whole bed on the same schedule."
+      "gardenNote": "Scarlet gilia suits open ground with good drainage. Try creeping barberry under an open pine canopy and tufted hairgrass in the low, damp part of the garden."
     },
     "6.2.11": {
       "name": "Klamath Mountains",
-      "scope": "The Klamath Mountains bring together steep terrain, a mix of rock types and influences from both the coast and the interior. Some soils derived from serpentine rock support distinctive plant communities. Dry oak openings can sit near cool conifer forest or lush stream corridors, a patchwork that helps explain the region’s botanical diversity.",
+      "scope": "Some of the Klamath’s distinctive flora grows on soils formed from serpentine rock. Add dry oak openings, cool conifer woods and green stream corridors, and the next slope can feel like a different place.",
       "plants": [
         "woolly",
         "oregonGrape",
@@ -559,11 +559,11 @@
         "pacificBleedingheart",
         "aspen"
       ],
-      "gardenNote": "Try woolly sunflower in a dry clearing and redwood sorrel under a moist, shaded canopy. On the edge between the two, western redbud can suit a warm, drained site within its local range. Allow established dry-site plants to follow a different watering schedule from the woodland bed."
+      "gardenNote": "Woolly sunflower likes a dry, drained clearing. Give redwood sorrel cool, moist shade. A warm woodland edge can suit western redbud where it grows locally."
     },
     "6.2.12": {
       "name": "Sierra Nevada",
-      "scope": "The Sierra Nevada rises from foothill grasslands and oak woods through bands of conifer forest, then reaches high meadows and sparse alpine ground. Winter snow helps supply water to streams and wet meadows long after the foothills dry. The east side drops more steeply toward the much drier Great Basin.",
+      "scope": "The Sierra climbs from oak foothills through conifer forest to alpine ground. The foothills can be dry while winter snow is still feeding the high meadows.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -583,11 +583,11 @@
         "aspen",
         "ponderosaPine"
       ],
-      "gardenNote": "On a warm lower slope, use western redbud or California poppy within their local ranges. Farther upslope, look for local forms of sulphur-flower buckwheat for rocky, freely draining ground. Tufted hairgrass fits a much wetter mountain site, such as a meadow edge that continues to hold snowmelt."
+      "gardenNote": "Western redbud fits warm, drained foothill soil within its range. For a rocky higher bed, look for local sulphur-flower buckwheat. Save tufted hairgrass for a moist meadow edge."
     },
     "6.2.13": {
       "name": "Wasatch and Uinta Mountains",
-      "scope": "The Wasatch and Uinta mountains rise above dry basins and foothills. Higher slopes catch and hold snow that feeds streams and mountain wetlands into the summer. Open, sunny lower ground can dry early, while north-facing slopes and high meadows remain cool, especially where water moves slowly through the valley floors.",
+      "scope": "The Wasatch and Uintas hold snow above the dry basins. A sunny foothill garden can be drying out while higher meadows are still taking up meltwater.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -607,11 +607,11 @@
         "scarletGilia",
         "scarletGlobemallow"
       ],
-      "gardenNote": "Plant Rocky Mountain penstemon and scarlet globemallow in sun where the soil drains readily. If a higher site holds spring moisture, try showy fleabane in the brighter meadow edge. Choose seed from a comparable elevation where possible, especially for exposed sites that lose snow cover early."
+      "gardenNote": "Try Rocky Mountain penstemon and scarlet globemallow in full sun with good drainage. At a higher meadow edge with spring moisture, leave a sunny patch for showy fleabane."
     },
     "6.2.14": {
       "name": "Southern Rockies",
-      "scope": "A climb through the Southern Rockies can take you from dry foothills through pine forests, up into spruce and fir, and finally past treeline. Elevation explains much of that change, but slope direction matters within each band. A shaded draw can hold snow into spring while a sun-facing bank nearby is already dry. That difference shapes the growing season as much as the regional climate does.",
+      "scope": "Pine gives way to spruce and fir as you climb, and eventually even the trees stop. Within one band of elevation, a shady draw can hold snow long after the sunny bank is dry.",
       "plants": [
         "blueGrama",
         "blueColumbine",
@@ -633,11 +633,11 @@
         "scarletGilia",
         "scarletGlobemallow"
       ],
-      "gardenNote": "Use blue grama or scarlet globemallow at sunny, dry foothill sites. Try showy fleabane on a cooler open meadow edge and Colorado blue columbine where the soil stays moist but drains. A foothill species list is a poor fit for a garden that still has snow on it in late spring."
+      "gardenNote": "Blue grama fits a dry foothill bed. At a cooler meadow edge, try showy fleabane or Colorado blue columbine where the soil stays moist and drains."
     },
     "6.2.15": {
       "name": "Idaho Batholith",
-      "scope": "The granitic Idaho Batholith underlies mountains and some of the deepest river canyons in the interior Northwest. Forest and meadow occupy the higher, cooler ground, while sun-baked canyon slopes can support open grass and shrubs. Narrow creeks and springs bring pockets of moisture into otherwise dry, rocky terrain.",
+      "scope": "Some of the Northwest’s deepest river canyons cut through this country’s granite. The climb out can take you from a sun-baked slope to forest and meadow above.",
       "plants": [
         "buckwheat",
         "barberry",
@@ -653,11 +653,11 @@
         "aspen",
         "ponderosaPine"
       ],
-      "gardenNote": "Pair sulphur-flower buckwheat and blue flax on sunny, well-drained ground. Use creeping barberry on an open woodland edge and western columbine where that edge stays cooler and moister. On steep lots, plant along the contour and keep existing ground cover wherever you can to help hold the slope."
+      "gardenNote": "Pair sulphur-flower buckwheat with blue flax on sunny, drained ground. Creeping barberry fits an open woodland edge. On a steep lot, keep existing ground cover between plantings."
     },
     "7.1.1": {
       "name": "Ahklun and Kilbuck Mountains",
-      "scope": "In southwestern Alaska, exposed ridges in the Ahklun and Kilbuck mountains stand above broad lowland valleys. Wind and a short season favor low tundra on the upper slopes. Streams and snowmelt keep parts of the valley floor wet long after the higher ground drains, supporting sedges and other moisture-loving vegetation.",
+      "scope": "Wind keeps plants low on these southwestern Alaska ridges. Down on the broad valley floors, streams and melting snow keep patches wet after the slopes have drained.",
       "plants": [
         "crowberry",
         "arcticWillow",
@@ -671,11 +671,11 @@
         "whiteSpruce",
         "dwarfFireweed"
       ],
-      "gardenNote": "For a garden with existing disturbed ground, use low-growing black crowberry on a cool, drained slope and wild iris on a moist meadow edge. Leave intact tundra and wetlands alone. The substrate and water movement in those places are difficult to recreate after grading."
+      "gardenNote": "On disturbed ground, black crowberry suits a cool, drained slope and wild iris fits a moist meadow edge. Leave intact tundra and wetlands in place."
     },
     "7.1.2": {
       "name": "Alaska Peninsula Mountains",
-      "scope": "Ocean weather reaches both sides of the Alaska Peninsula, where volcanic mountains rise close to the shore. Alpine heath occupies windswept slopes, with taller willows in sheltered drainages. Coastal meadows and lake margins offer lower, wetter ground in a landscape strongly shaped by wind and elevation.",
+      "scope": "Weather reaches the Alaska Peninsula from both coasts, and volcanic slopes rise close to the shore. Low heath takes the wind on exposed slopes, while willows grow taller in sheltered gullies.",
       "plants": [
         "crowberry",
         "arcticWillow",
@@ -688,11 +688,11 @@
         "alaskaYarrow",
         "dwarfFireweed"
       ],
-      "gardenNote": "On exposed coastal sand within its local range, consider American dunegrass where there is room for it to spread. On sheltered ground, low bearberry suits a drier patch. Use locally propagated material and keep planting out of intact dunes or tundra."
+      "gardenNote": "Use local American dunegrass where disturbed, exposed sand gives it room to spread. Bearberry suits a drier, sheltered bed. Give intact dunes and tundra their space."
     },
     "7.1.3": {
       "name": "Cook Inlet",
-      "scope": "Cook Inlet extends well inland between mountain ranges, and its surrounding lowlands preserve layers of glacial gravel, silt and clay. Spruce and birch grow on some well-drained surfaces, while peat builds slowly in freshwater bogs and marshes. Tidal influence along the inlet adds another set of conditions close to the shore.",
+      "scope": "Glaciers left gravel, silt and clay along Cook Inlet. Spruce and birch can take root on firmer ground just uphill from bogs where peat still builds.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -712,11 +712,11 @@
         "dwarfFireweed",
         "aspen"
       ],
-      "gardenNote": "Use fireweed on an open, disturbed site where its spread is welcome. Try bunchberry beneath a cool, shaded woodland canopy, and wild iris at a moist meadow edge. Let the existing drainage guide the design before putting in fill or making a wet spot drier."
+      "gardenNote": "Fireweed can fill a cleared sunny spot. Bunchberry fits cool, moist shade under trees, while wild iris suits an open meadow edge that stays damp."
     },
     "7.1.4": {
       "name": "Pacific Coastal Mountains",
-      "scope": "Pacific storms feed glaciers and dense lowland forests along the coastal mountains. In a short distance from sea level, the climate changes from mild and wet to snowy and exposed enough to limit tree growth. Meltwater moves through steep valleys, feeding streams and creating moist openings where the forest canopy breaks.",
+      "scope": "Pacific storms feed both lowland forests and the glaciers above them. Snow and exposure set a short growing season high on the same slopes that carry mild, wet woods near sea level.",
       "plants": [
         "crowberry",
         "bunchberry",
@@ -734,11 +734,11 @@
         "redElderberry",
         "dwarfFireweed"
       ],
-      "gardenNote": "Put western columbine on a moist, open forest edge and bunchberry on the cooler floor of the woods. On a larger property, red-osier dogwood can take up space near a damp streamside edge. Choose nursery stock from a similar coastal climate and leave sensitive streambanks undisturbed."
+      "gardenNote": "Try western columbine on a moist, open forest edge and bunchberry on the cooler woodland floor. Keep new plantings back from intact streambanks."
     },
     "7.1.5": {
       "name": "Coastal Western Hemlock-Sitka Spruce Forests",
-      "scope": "Coastal fog and frequent rain support tall western hemlock and Sitka spruce along the North Pacific. Downed trees can become seedbeds for new growth, giving the understory a varied structure. Beaches, estuaries and headlands break up the forests, exposing plants there to salt and wind that the forest interior largely escapes.",
+      "scope": "Fog and rain feed the tall hemlock and spruce along the North Pacific. Even fallen trunks have a second life as seedbeds, while the forest opens abruptly at beaches and headlands.",
       "plants": [
         "beachRye",
         "bunchberry",
@@ -754,11 +754,11 @@
         "fringecup",
         "redElderberry"
       ],
-      "gardenNote": "Use western sword fern in moist, sheltered shade and salmonberry on a larger woodland edge where it can spread. American dunegrass fits sand where it occurs naturally, while Lyngbye’s sedge belongs in very wet settings. An ordinary shaded yard can borrow from the forest understory without trying to reproduce a tidal habitat."
+      "gardenNote": "Western sword fern fits moist shade. Salmonberry can fill a woodland edge if it has room to spread. American dunegrass belongs out on coastal sand within its local range."
     },
     "7.1.7": {
       "name": "Strait of Georgia/Puget Lowland",
-      "scope": "Glaciers scoured these lowlands and left behind gravels as well as fine sediments. Dry outwash supported some open prairies and oak woodland, and Native burning helped maintain open habitats in parts of the region. Poorly drained hollows and marine shorelines support very different plants from the gravel terraces above.",
+      "scope": "Glacial gravel underlies some of the lowland prairies around Puget Sound and the Strait of Georgia. Indigenous burning helped keep open ground in places where woods might otherwise close in.",
       "plants": [
         "clarkia",
         "salal",
@@ -782,11 +782,11 @@
         "douglasAster",
         "oregonWhiteOak"
       ],
-      "gardenNote": "On a sunny site with good drainage and enough room for a broad crown, consider Oregon white oak where it occurs locally. Small camas suits ground that is moist in spring and dries in summer. In the cooler part of the yard, use western sword fern for shade or Douglas aster along a moist, sunny edge that can accommodate its spread."
+      "gardenNote": "Give small camas a sunny spot that is moist in spring and dry in summer. Oregon white oak can anchor a larger, sunny site where the species occurs locally."
     },
     "7.1.8": {
       "name": "Coast Range",
-      "scope": "The Coast Range takes the first brunt of many Pacific storms. Its wet forests send streams down steep valleys, while windswept headlands and forest openings experience more sun and exposure. Deep shade, winter rain and summer drying can all occur within this maritime region, depending on where a site sits.",
+      "scope": "Pacific storms hit the Coast Range first. Streams run down steep wooded valleys, and windswept headlands get the light and exposure the forest floor seldom sees.",
       "plants": [
         "woolly",
         "salal",
@@ -810,11 +810,11 @@
         "redElderberry",
         "douglasAster"
       ],
-      "gardenNote": "Try woolly sunflower at an exposed, well-drained opening. Western sword fern belongs where the soil stays cooler and shaded, and Douglas aster can fill a brighter moist edge with late-season flowers. Leave enough room for the aster to spread rather than tucking it into a narrow strip."
+      "gardenNote": "Woolly sunflower suits a sunny, drained opening. Put western sword fern in the cooler shade, or give Douglas aster a bright, moist edge where it can spread."
     },
     "7.1.9": {
       "name": "Willamette Valley",
-      "scope": "Between the Coast Range and the Cascades, winter rains once filled broad floodplains while upland prairies and oak savannas dried out in summer. Indigenous communities maintained many open prairies with fire. Farms and towns now occupy much of the valley, but the same seasonal swing still shapes what grows there. Ground that is saturated in February can be dry by August.",
+      "scope": "Winter rain once spread across wide floodplains between the Coast Range and Cascades, and Indigenous burning helped keep prairies open. Even now, ground soaked in February can be dry by August.",
       "plants": [
         "clarkia",
         "oregonGrape",
@@ -839,11 +839,11 @@
         "oregonWhiteOak",
         "woolly"
       ],
-      "gardenNote": "For a sunny bed, use Oregon iris and woolly sunflower on drained ground, and place small camas where winter and spring moisture gives way to a summer dry period. On a large sunny lot, Oregon white oak can anchor an open, savanna-style planting. Give its eventual canopy room and choose locally sourced plants, especially near the valley’s range edges."
+      "gardenNote": "Try Oregon iris and woolly sunflower in sunny soil that drains. Small camas fits ground moist in spring and dry in summer. Give Oregon white oak ample room on a sunny lot."
     },
     "8.1.1": {
       "name": "Eastern Great Lakes Lowlands",
-      "scope": "Ice and meltwater flattened parts of the eastern Great Lakes basin and laid down sand, gravel and fine lake sediments. Those deposits still influence which woods or wetlands can grow on a site. Much of the region is farmland today, but freshwater shores, old wetlands and mixed woods retain parts of the earlier landscape.",
+      "scope": "Old lake sediments underlie much of this corner of the Great Lakes. Where ice and meltwater left sand or gravel, the ground dries faster than the fine soil of the nearby flats.",
       "plants": [
         "bluestem",
         "geranium",
@@ -871,11 +871,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "Use little bluestem on the higher, sunny part of the yard and golden Alexanders in a meadow bed that holds spring moisture but drains between rains. Foxglove beardtongue can bridge those two conditions. For a low spot that stays wet longer, try northern blue flag with room to spread."
+      "gardenNote": "Little bluestem suits a high, sunny bed. Golden Alexanders work where spring moisture drains between rains. For ground that stays wet longer, leave room for northern blue flag."
     },
     "8.1.3": {
       "name": "Northern Allegheny Plateau",
-      "scope": "The Northern Allegheny Plateau looks gently rolling at its highest points, but streams have cut through it into a network of valleys. Hardwood forest is widespread, with sunnier, drier conditions on ridges and more shelter lower on the slopes. Soil depth and slope position often tell you more about a site’s moisture than the hill’s height alone.",
+      "scope": "The plateau rolls gently until you reach the valleys its streams have cut. Oak and other hardwoods cover much of the terrain, with leaf litter and moisture collecting in the sheltered hollows.",
       "plants": [
         "njTea",
         "columbine",
@@ -898,11 +898,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "On a sunny upper slope, give New Jersey tea room in dry, well-drained soil. Where a wooded hollow collects moisture and leaf litter, tuck foamflower beneath the canopy and use blue wood aster where shade gets drier. Put swamp milkweed in the open low ground if it stays moist into summer."
+      "gardenNote": "New Jersey tea can take a dry, sunny upper slope. Give foamflower the leafy shade below, or try blue wood aster where the soil under the trees dries sooner."
     },
     "8.1.4": {
       "name": "North Central Hardwood Forests",
-      "scope": "These glaciated hardwood uplands lie between the northern forests and the prairie country farther south and west. Oak openings share the region with richer hardwood woods and wetland pockets. Remnants often survive on terrain less suited to farming, including steep slopes, shallow soils and hollows where water collects.",
+      "scope": "Northern woods meet prairie country here. Some of the places that escaped the plow, including steep slopes and wet hollows, still hold a mix of oak openings and richer forest.",
       "plants": [
         "bergamot",
         "geranium",
@@ -930,11 +930,11 @@
         "burOak",
         "redMaple"
       ],
-      "gardenNote": "Plant prairie smoke and rough blazing star in sunny, well-drained openings. Use blue wood aster at the wooded edge and Canadian wild ginger in moister shade under the trees. On a larger lot, a bur oak can provide a broad canopy if given room away from the house."
+      "gardenNote": "Prairie smoke and rough blazing star fit an open, well-drained bed. At the woodland edge, let the shade carry blue wood aster into a moister patch of Canadian wild ginger."
     },
     "8.1.5": {
       "name": "Driftless Area",
-      "scope": "Much of the Driftless Area escaped the most recent ice sheets, leaving rivers time to carve steep bluffs and deep ravines. Prairie plants persist on some sunny, dry slopes, while shaded ravines stay cool and retain moisture. Floodplains and spring-fed streams add another kind of habitat at the bottom of the same slopes.",
+      "scope": "Much of this country escaped the last ice sheets. Rivers had time to cut steep bluffs and cool ravines, so a bluff prairie and a shaded stream can be a short walk apart.",
       "plants": [
         "sideoats",
         "columbine",
@@ -971,11 +971,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Use sideoats grama and leadplant on rocky, open slopes. In a crevice or ledge with light shade and good drainage, try red columbine. A wet valley-bottom bed can support fox sedge and cardinal flower, well downhill from the dry-slope plants."
+      "gardenNote": "Sideoats grama and leadplant fit the sunny, rocky slope. A partly shaded crevice with good drainage suits red columbine. Give fox sedge a wet spot lower down."
     },
     "8.1.6": {
       "name": "Southern Michigan/Northern Indiana Drift Plains",
-      "scope": "The retreating ice left this region with sandy outwash, rolling terrain and low basins where water lingers. Oak woodland and dry openings can occur on coarse deposits that drain quickly. Nearby wetlands and lake margins hold finer sediments or higher groundwater, helping explain the patchwork of vegetation across seemingly similar lowlands.",
+      "scope": "Retreating ice left both sandy rises and low basins in this country. Oaks can grow on ground that drains quickly just uphill from a wetland that holds water well after rain.",
       "plants": [
         "bluestem",
         "geranium",
@@ -1009,11 +1009,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Pair prairie dropseed with rough blazing star on a sunny, drained rise. In a depression that stays moist after a storm, use swamp milkweed and blue vervain. Look at the yard a day or two after heavy rain to see where the line between those beds falls."
+      "gardenNote": "Walk the yard a day or two after a heavy rain. Pair prairie dropseed and rough blazing star where the soil has drained. In the open dip that stays moist, try swamp milkweed and blue vervain."
     },
     "8.1.7": {
       "name": "Northeastern Coastal Zone",
-      "scope": "Glacial ice left behind shallow rocky soils, sandy deposits and kettle ponds across the northeastern coastal uplands. Oak and pine woods reflect that varied ground and the influence of a milder coastal climate. Freshwater wetlands and pond margins can sustain wetter vegetation even where nearby uplands dry early in summer.",
+      "scope": "Rocks and sandy soils left by glaciers shape much of the northeastern coast. Among the oak and pine woods, kettle ponds sit low enough to stay wet through summer.",
       "plants": [
         "njTea",
         "columbine",
@@ -1033,11 +1033,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "On sandy ground that gets salt spray, use seaside goldenrod in full sun. Inland, New Jersey tea can suit a sunny, well-drained bed within its local range, and foamflower fits humus-rich soil beneath a canopy. Keep northern blue flag for a freshwater low spot."
+      "gardenNote": "Seaside goldenrod takes salt spray on sunny sand. Farther inland, set foamflower beneath trees in rich, moist soil, and keep northern blue flag for a sunny freshwater pocket."
     },
     "8.1.8": {
       "name": "Acadian Plains and Hills",
-      "scope": "In coastal Maine and the adjacent Maritimes, glacial soils and a cool maritime climate help shape a landscape of mixed woods, lakes and streams. Bedrock exposures and thin soils leave scattered openings, while sheltered valleys and freshwater edges hold moisture. The ocean moderates the season along the coast, with stronger temperature swings inland.",
+      "scope": "The ocean softens the seasons along coastal Maine and the Maritimes. Mixed woods, lakes and bare patches of bedrock give way inland to stronger swings in temperature.",
       "plants": [
         "fireweed",
         "bunchberry",
@@ -1062,11 +1062,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "Use bunchberry on cool, acidic soil under trees and blue wood aster near the brighter, drier edge. Northern blue flag and common boneset fit lower ground that stays moist. On a large lot, consider tamarack for sunny, cool, acidic ground with steady moisture."
+      "gardenNote": "Bunchberry fits cool, acidic soil under trees, while blue wood aster handles a brighter edge. Where the ground stays wet, try northern blue flag with common boneset."
     },
     "8.1.10": {
       "name": "Erie Drift Plain",
-      "scope": "South of Lake Erie, glacial drift forms rolling uplands cut by streams. Beech and maple once covered much of the better-drained ground, while thicker sediments and poorly drained basins support wetland patches. Season, slope and drainage still distinguish these habitats even where farming and towns have changed the landscape.",
+      "scope": "South of Lake Erie, ice left rolling ground once wooded with beech and maple. Where finer sediments hold water in the low spots, there are still patches of wetland.",
       "plants": [
         "bergamot",
         "geranium",
@@ -1092,11 +1092,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Use woodland phlox and spotted geranium where trees cast light shade over moist, drained ground. Put wild bergamot on a brighter shoulder and fox sedge with great blue lobelia lower down, where heavier soil holds water between rains."
+      "gardenNote": "Pair woodland phlox and spotted geranium in moist, lightly shaded soil that drains. Wild bergamot can take the brighter shoulder, with fox sedge lower down where moisture lingers."
     },
     "8.2.1": {
       "name": "Southeastern Wisconsin Till Plains",
-      "scope": "Glacial till built much of southeastern Wisconsin’s rolling terrain, leaving mixtures of clay, sand and stone. Prairie and oak savanna historically occupied drier openings, while woods and wetlands grew where shade and water favored them. Slight changes in elevation can separate a well-drained oak site from a depression that stays wet well into summer.",
+      "scope": "Glaciers left clay, sand and stone mixed through these rolling plains. Open prairie and oak savanna once shared that ground with woods and wet hollows.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1129,11 +1129,11 @@
         "burOak",
         "whiteOak"
       ],
-      "gardenNote": "Use purple prairie clover and prairie dropseed on a fully sunny, drained rise. Keep swamp milkweed for a moist open swale and plant eastern bottlebrush grass along the dappled edge of a nearby grove. If the yard is small, these three zones can fit along a single slope."
+      "gardenNote": "Use a sunny rise for purple prairie clover and prairie dropseed. Swamp milkweed can take the open, moist swale. Eastern bottlebrush grass fits the dappled edge of a grove."
     },
     "8.2.2": {
       "name": "Huron/Erie Lake Plains",
-      "scope": "The Huron and Erie lake plains were once under larger glacial lakes. Their old shorelines survive as sandy beach ridges that rise above flatter, finer-grained ground. Those ridges drain quickly, while wet woods and marshes historically occupied many of the lower areas before widespread drainage and farming.",
+      "scope": "Old beach ridges cross farmland that once lay under glacial lakes. Their sand dries quickly, but finer soil in the flats below can hold water into spring.",
       "plants": [
         "bluestem",
         "geranium",
@@ -1160,11 +1160,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Plant fox sedge in shallow depressions and add dense blazing star on the sunnier edge where the soil still holds moisture but drains. Use little bluestem on a raised, better-drained spot. On heavy soil, check where water stands before setting out plugs."
+      "gardenNote": "After a rain, look for the depressions that stay wet and plant them with fox sedge. Dense blazing star fits the moist, sunny shoulder, and little bluestem can take the drier rise."
     },
     "8.2.3": {
       "name": "Central Corn Belt Plains",
-      "scope": "Deep soils and relatively flat ground made these former tallgrass prairies some of the most extensively farmed land in the country. Prairie remnants now often occupy small sites such as old rail corridors or protected reserves. Stream edges and low swales add wetter conditions to a landscape whose original plant communities formed along subtle differences in drainage.",
+      "scope": "Tallgrass prairie once covered much of what is now cropland. A rail corridor or protected remnant can still show how different the old prairie looked between a dry rise and a low swale.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1199,11 +1199,11 @@
         "whiteOak",
         "riverBirch"
       ],
-      "gardenNote": "For an open prairie bed, use prairie dropseed with purple prairie clover in the driest part and add rattlesnake master where the soil holds a bit more moisture. Swamp milkweed fits a wet swale below the bed. Leave enough room around the dropseed for its arching clumps."
+      "gardenNote": "Let prairie dropseed arch over purple prairie clover in a sunny, dry bed. Give rattlesnake master slightly moister soil and put swamp milkweed where runoff collects."
     },
     "8.2.4": {
       "name": "Eastern Corn Belt Plains",
-      "scope": "The eastern Corn Belt’s fertile glacial plains formerly held a mix of hardwood woods, wetlands and openings. As fields expanded and wet soils were drained, many of the surviving woods and marshes became isolated. Clay-rich low spots can hold water into spring, while gently rolling uplands dry earlier and support different plants.",
+      "scope": "Woods, wetlands and openings once shared these fertile glacial plains. Many of the remaining marshes and groves now stand apart in fields, and clay still holds spring water in low spots.",
       "plants": [
         "bergamot",
         "waterleaf",
@@ -1236,11 +1236,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Pair wild bergamot and prairie dropseed in a sunny, drained bed. Under the nearby canopy, use eastern waterleaf where soil stays moist and woodland phlox in brighter shade with good drainage. Fox sedge can take the runoff at the low end of the garden."
+      "gardenNote": "Wild bergamot and prairie dropseed make a sunny, drained planting. Eastern waterleaf fits moist shade nearby, while fox sedge can catch the runoff at the low end of the yard."
     },
     "8.3.1": {
       "name": "Northern Piedmont",
-      "scope": "The Northern Piedmont is the first rise of higher ground inland from the Atlantic Coastal Plain. Weathered crystalline rock and the red sandstone and shale of old rift basins leave very different soils on neighboring hills. Exposed slopes can be shallow and stony, while stream terraces collect deeper soil and sometimes flood in spring. Much of the region became farmland or suburbs, but oak and hickory woods still follow many stream corridors and rocky slopes.",
+      "scope": "The first hills inland from the Atlantic Coastal Plain hold pockets of oak and hickory between farms and suburbs. A stony bank can dry long before the deep soil along the nearest creek.",
       "plants": [
         "njTea",
         "columbine",
@@ -1269,11 +1269,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Use New Jersey tea and purple lovegrass on a sunny, well-drained bank. Beneath oaks, pair foamflower with spicebush where soil stays moist and use white wood aster in drier shade. In an open low spot that stays moist well after rain, try swamp milkweed or cardinal flower."
+      "gardenNote": "New Jersey tea and purple lovegrass suit a sunny, drained bank. Tuck foamflower beneath oaks where soil stays moist, or plant swamp milkweed in an open low spot that holds rain."
     },
     "8.3.2": {
       "name": "Interior River Valleys and Hills",
-      "scope": "Large interior rivers cross this region between wooded hills, dry bluffs and wide valley floors. High terraces may sit beyond ordinary flooding, while lower forests and wetlands are regularly renewed by sediment. The best clue to how much water a site will hold may be where it sits above the river, even when the land looks flat from a distance.",
+      "scope": "Dry bluffs look out over much wetter ground along these big interior rivers. Even a modest rise can lift a terrace beyond the reach of ordinary floods.",
       "plants": [
         "bluestem",
         "waterleaf",
@@ -1309,11 +1309,11 @@
         "whiteOak",
         "riverBirch"
       ],
-      "gardenNote": "Use little bluestem and leadplant on dry, open ground above the river valley. Below the slope, put inland sea oats in moist, drained shade and buttonbush at a sunny freshwater edge where it has room to grow. On small sites, cardinal flower can fill the wet spot with less space."
+      "gardenNote": "Little bluestem and leadplant can take the dry, open upper ground. For a sunny freshwater edge, use buttonbush if there is room for a shrub, or cardinal flower for a smaller bed."
     },
     "8.3.3": {
       "name": "Interior Plateau",
-      "scope": "Limestone underlies much of the Interior Plateau, and water can dissolve it to form caves, springs and sinkholes. Bare or shallow limestone glades may heat up and dry quickly, even as nearby woods and spring-fed stream valleys stay cool. That sharp moisture and soil contrast allows very different plant communities to share a small area.",
+      "scope": "Rain dissolves the limestone here, opening caves and sinkholes and feeding cool springs. Above ground, sunny glades can dry out even when the woods next door stay damp.",
       "plants": [
         "poppyMallow",
         "geranium",
@@ -1348,11 +1348,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "For a sunny, rocky opening, try purple poppymallow with rough blazing star in freely drained soil. On the wooded side, tuck dwarf crested iris into a lightly shaded bed. Keep buttonbush for a wet depression or pond margin with room for a large shrub."
+      "gardenNote": "Try purple poppymallow and rough blazing star in a rocky, freely drained opening. Dwarf crested iris suits light shade, while buttonbush needs a roomy wet edge."
     },
     "8.3.4": {
       "name": "Piedmont",
-      "scope": "The southern Piedmont rises gradually from the coastal plain toward the Appalachian foothills. Deeply weathered soils, old farmland and regenerating woods are common across its rolling terrain. The old pattern of mixed forest and wetlands is easiest to see along creeks, where flowing water and periodic flooding create cooler ground than the adjacent uplands.",
+      "scope": "Old fields and young woods share the rolling country between the coastal plain and the mountains. In the southern Piedmont, creeks still trace a cooler line through weathered upland soils.",
       "plants": [
         "butterflyMilkweed",
         "coralHoneysuckle",
@@ -1375,11 +1375,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Use butterfly milkweed on a sunny bank where clay is well drained, or plant foxglove beardtongue where the soil is seasonally moist. Dwarf crested iris suits a lightly shaded edge, and Virginia sweetspire can take a moister spot lower down. Keep butterfly milkweed out of the swale itself."
+      "gardenNote": "Butterfly milkweed can take a sunny clay bank if it drains well. Try dwarf crested iris on the lightly shaded side and Virginia sweetspire where soil stays moist."
     },
     "8.3.5": {
       "name": "Southeastern Plains",
-      "scope": "Across the Southeastern Plains, sandy and loamy sediments form low hills cut by shallow stream valleys. Pine woods occupy much of the better-drained ground, while hardwoods and wetlands follow streams. A sunny sandhill can dry rapidly after rain even when a low depression nearby holds fresh water for much of the season.",
+      "scope": "Pines occupy much of the sandy higher ground. Follow a shallow valley downhill and hardwoods gather around streams where the soil can hold water well into the season.",
       "plants": [
         "spottedBeebalm",
         "mistflower",
@@ -1401,11 +1401,11 @@
         "redMaple",
         "riverBirch"
       ],
-      "gardenNote": "Use spotted beebalm and purple lovegrass in sunny, sandy soil that dries between rains. On a damp woodland edge, try Virginia sweetspire, and put eastern rosemallow in open ground that stays moist. Check how long water lingers at the foot of the bed after a storm."
+      "gardenNote": "Spotted beebalm and purple lovegrass fit sand that dries between rains. On a damp woodland edge, try Virginia sweetspire, or choose eastern rosemallow for a wetter spot in the open."
     },
     "8.3.6": {
       "name": "Mississippi Valley Loess Plains",
-      "scope": "Wind deposited deep layers of silt along the eastern side of the Mississippi Valley. Streams carve that soft material into steep ravines and bluffs, where sheltered woodland can be cooler and moister than the exposed hilltops. The bluff edge drops toward terraces and floodplains that have a different water regime from the loess uplands.",
+      "scope": "Wind laid down deep silt east of the Mississippi Valley. Streams have since cut steep ravines into it, sheltering cool woods below the open bluffs.",
       "plants": [
         "whiteIndigo",
         "spicebush",
@@ -1425,11 +1425,11 @@
         "cypress",
         "riverBirch"
       ],
-      "gardenNote": "Set white wild indigo in a sunny, drained opening on the bluff and add spicebush or dwarf crested iris on a moist, partly shaded slope. At the bottom, buttonbush fits a wet freshwater edge with ample space. Cardinal flower can occupy a smaller opening with similar moisture."
+      "gardenNote": "White wild indigo fits a sunny, drained opening above the ravine. Try spicebush in moist part shade below, or cardinal flower where freshwater keeps a small clearing damp."
     },
     "8.3.7": {
       "name": "South Central Plains",
-      "scope": "In the South Central Plains, pine forest covers many uplands while broad river bottoms support more flood-tolerant hardwoods. Fire helped maintain openings in some upland woods, and flooding continues to shape lower forests. Sloughs, old channels and low flats can hold standing water after the surrounding ground has drained.",
+      "scope": "Pines occupy the higher ground, while slow-draining river bottoms carry flood-tolerant hardwoods. Old channels can stay full of water after the rest of the woods have drained.",
       "plants": [
         "spottedBeebalm",
         "coralHoneysuckle",
@@ -1448,11 +1448,11 @@
         "cypress",
         "riverBirch"
       ],
-      "gardenNote": "Use spotted beebalm and lanceleaf coreopsis in sunny, well-drained openings in the pine woods. Let coral honeysuckle climb a support at a bright woodland edge. Use Virginia sweetspire down where the soil stays moist, or buttonbush if the ground regularly floods and there is room for a large shrub."
+      "gardenNote": "Give spotted beebalm and lanceleaf coreopsis a sunny, drained opening. Coral honeysuckle can climb at the bright edge of the woods. Buttonbush fits a wet low spot with room to spread."
     },
     "8.3.8": {
       "name": "East Central Texas Plains",
-      "scope": "The Post Oak Savanna lies where eastern forests give way to more open Texas grasslands. Sandy uplands support post oak and grasses, with woodland shade and wetter soils along creeks. The balance between open grassland and woody cover has been shaped by fire, grazing and changes in how land is used.",
+      "scope": "Here the eastern woods begin to open into Texas grassland. Post oaks cast islands of shade on sandy uplands, and creeks carry wetter woods through the savanna.",
       "plants": [
         "sideoats",
         "redbud",
@@ -1465,11 +1465,11 @@
         "purpleLoveGrass",
         "fringeTree"
       ],
-      "gardenNote": "On a dry, sunny rise, use sideoats grama and purple lovegrass where the soil drains. Eastern redbud can shade the edge of the planting once it matures. Tuck inland sea oats into moist shade downhill, and use buttonbush only in low ground that stays wet and has room for it."
+      "gardenNote": "Sideoats grama and purple lovegrass can share a sunny, drained rise. Grow inland sea oats in moist shade lower down, or leave space for eastern redbud to shade a sunny edge as it matures."
     },
     "8.4.1": {
       "name": "Ridge and Valley",
-      "scope": "From above, this Appalachian region has a striped appearance, with ridges tracking bands of erosion-resistant rock and valleys carved in softer material. Some valleys have limestone soils while many ridges have more acidic, rocky ground. Those differences matter for vegetation, alongside the usual contrast between exposed ridges and sheltered stream bottoms.",
+      "scope": "From above, the Appalachians here look striped. Harder rock holds up the ridges, while softer rock and limestone weather into valleys where soils and drainage can be quite different.",
       "plants": [
         "bluestem",
         "mossPhlox",
@@ -1499,11 +1499,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Plant moss phlox on a sunny, freely draining bank. Put spicebush or foamflower in moist soil at the foot of a slope under trees, and use cardinal flower where freshwater keeps the soil damp. A single hillside yard can support all three plantings if you follow its drainage."
+      "gardenNote": "Moss phlox suits a sunny, fast-draining bank. In the moist shade at its foot, plant spicebush or foamflower. Cardinal flower can take an opening that stays damp."
     },
     "8.4.2": {
       "name": "Central Appalachians",
-      "scope": "Steep slopes and branching stream valleys divide the central Appalachian uplands. Cooler coves and north-facing slopes shelter plants that would struggle on dry, exposed ridges. Streams carry runoff from large forested areas through relatively narrow valley bottoms, making flood and moisture patterns important even within small stretches of woods.",
+      "scope": "Steep streams divide these wooded uplands into narrow valleys. A sheltered cove can stay cool and moist even when the exposed ridge above it dries out.",
       "plants": [
         "mossPhlox",
         "ragwort",
@@ -1529,11 +1529,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "Try moss phlox on an open, rocky ledge and golden ragwort at a moister woodland edge where its spread is welcome. Woodland phlox fits a leafy, partly shaded bed with drainage, while great blue lobelia can take the wettest pocket below."
+      "gardenNote": "Give moss phlox an open ledge and woodland phlox a leafy bed in part shade. Golden ragwort can spread along a moist edge where you have room for a patch."
     },
     "8.4.3": {
       "name": "Western Allegheny Plateau",
-      "scope": "The Western Allegheny Plateau is a dissected upland, with forested hills separated by deep stream valleys. Steep ground can keep woods intact where gentler slopes have been converted to farms or settlements. Rich soils accumulate in sheltered ravines and stream bottoms, while the exposed upper slopes often stay drier.",
+      "scope": "Farms and settlements often occupy the gentler ground, leaving woods on steeper hillsides and in ravines. Soil washed downslope collects in the shelter of the stream valleys.",
       "plants": [
         "njTea",
         "waterleaf",
@@ -1562,11 +1562,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Use New Jersey tea in a sunny dry clearing, and let eastern waterleaf spread on moist shaded soil at the foot of the slope. On a floodplain-style garden bed, Virginia bluebells bring spring color and great blue lobelia can flower later where the soil stays moist."
+      "gardenNote": "New Jersey tea suits a dry clearing. Lower down, Virginia bluebells bring spring color to moist ground, and great blue lobelia can bloom later where the soil stays damp."
     },
     "8.4.4": {
       "name": "Blue Ridge",
-      "scope": "The Blue Ridge rises steeply from the surrounding foothills, with strong differences in climate across elevations. Sun and wind dry out some ridges, while moisture and deeper soils collect in coves. These protected hollows can hold diverse hardwood forests, even close to places where high peaks and exposed slopes support a very different mix of plants.",
+      "scope": "The Blue Ridge climbs sharply from the foothills. Its sheltered coves hold some of the richest hardwood woods, even close to windy, exposed slopes.",
       "plants": [
         "mossPhlox",
         "ragwort",
@@ -1588,11 +1588,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "On a sunny, drained rock ledge, try moss phlox. In the moist, sheltered soil of a lower cove garden, pair foamflower and dwarf crested iris in part shade, and use northern blue flag at an open freshwater edge. Look for locally sourced plants from a similar elevation."
+      "gardenNote": "Try moss phlox on a sunny, drained ledge. Give foamflower and dwarf crested iris a moist, partly shaded bed in the manner of a lower cove."
     },
     "8.4.5": {
       "name": "Ozark Highlands",
-      "scope": "The Ozark Highlands are a plateau deeply cut by rivers, with limestone and dolomite close to the surface in many places. Thin soils on glades support open, sun-loving vegetation, often within a matrix of oak forest. Water can move underground through cracks and caves and reappear at springs that feed clear streams and valley wetlands.",
+      "scope": "Among the Ozarks’ oak woods are sunny glades where limestone or dolomite lies close to the surface. Water that vanishes into cracks can reappear farther downslope as a clear spring.",
       "plants": [
         "sideoats",
         "redbud",
@@ -1624,11 +1624,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Build a sunny glade planting around sideoats grama, rough blazing star and leadplant in shallow, well-drained soil. Along the cooler edge, use dwarf crested iris in part shade. Cardinal flower fits deep, moist soil at the base of the slope, away from the dry glade bed."
+      "gardenNote": "Build a sunny glade bed with sideoats grama, rough blazing star and leadplant in shallow, drained soil. Dwarf crested iris fits the partly shaded edge."
     },
     "8.4.6": {
       "name": "Boston Mountains",
-      "scope": "The Boston Mountains are the high, rugged edge of the Ozarks, with sandstone slopes and deeply cut streams. Rocky openings on the uplands can be hot and dry in summer. A sheltered ravine below may hold cooler air and moist soil, with hardwoods and understory plants that rarely occupy the exposed ridges.",
+      "scope": "Sandstone ridges make this the rugged edge of the Ozarks. Summer heat settles on the exposed rock, but shaded ravines below can hold cool air and damp soil.",
       "plants": [
         "bluestem",
         "geranium",
@@ -1648,11 +1648,11 @@
         "riverBirch",
         "blackCherry"
       ],
-      "gardenNote": "Use little bluestem on an open, well-drained slope and woodland phlox under trees where the soil is deeper and moist. Give buttonbush room at a wet freshwater edge, or choose cardinal flower for a smaller opening with dependable moisture."
+      "gardenNote": "Little bluestem takes a sunny, drained slope. Beneath trees with deeper, moist soil, try woodland phlox. Cardinal flower fits a small opening with dependable moisture."
     },
     "8.4.7": {
       "name": "Arkansas Valley",
-      "scope": "The Arkansas River crosses a broad valley between the Ozark and Ouachita uplands. Older river terraces and rolling hills sit above active floodplains, with drier oak habitat on some slopes. Along low banks and former channels, water and sediment create wetter soil than on terraces that may be only slightly higher.",
+      "scope": "The Arkansas River runs between the Ozarks and Ouachitas, leaving terraces above the active floodplain. A low bank can stay wet long after the next terrace has dried.",
       "plants": [
         "whiteIndigo",
         "redbud",
@@ -1672,11 +1672,11 @@
         "fringeTree",
         "riverBirch"
       ],
-      "gardenNote": "Plant lanceleaf coreopsis and white wild indigo on a sunny, drained terrace. On lower ground, use inland sea oats along a shaded freshwater edge and blue vervain in an open, moist swale. A river birch can shade the wetter area if there is space for a large tree."
+      "gardenNote": "Pair lanceleaf coreopsis with white wild indigo on a sunny, drained terrace. Along a moist creek edge, try inland sea oats in shade or blue vervain in an open swale."
     },
     "8.4.8": {
       "name": "Ouachita Mountains",
-      "scope": "Long ridges in the Ouachitas run broadly east to west. Across a single ridge, sunny slopes can support open pine and oak while sheltered slopes retain more moisture. The streams below cut through the rugged terrain and provide narrow corridors where soil and shade favor a different set of plants.",
+      "scope": "Ouachita ridges run mostly east to west. One side can be open, sunny pine and oak while the other stays cooler, with a narrow stream between ridges.",
       "plants": [
         "bluestem",
         "coralHoneysuckle",
@@ -1690,11 +1690,11 @@
         "fringeTree",
         "tickseed"
       ],
-      "gardenNote": "Use little bluestem and lanceleaf coreopsis on sunny, well-drained slopes. Beneath an open canopy, put woodland phlox in a cooler, moister pocket. In a bottomland garden that stays wet, use cardinal flower or common sneezeweed where they get adequate light."
+      "gardenNote": "Little bluestem and lanceleaf coreopsis suit sunny, drained slopes. Put woodland phlox beneath an open canopy, or choose cardinal flower for a bright spot down low that stays wet."
     },
     "8.4.9": {
       "name": "Southwestern Appalachians",
-      "scope": "Here the Appalachian uplands form forested plateaus, gorges and escarpments. Rocky ledges and exposed openings can be dry, even where tall forests occupy adjacent sheltered slopes. Streams join through deep ravines, supporting moist woodland and floodplain habitat well below the uplands.",
+      "scope": "Forested plateaus end at rock ledges and steep drops. Streams gather far below in gorges, where the woods stay moister than the sunny openings up top.",
       "plants": [
         "butterflyMilkweed",
         "ragwort",
@@ -1717,11 +1717,11 @@
         "redMaple",
         "blackCherry"
       ],
-      "gardenNote": "Plant butterfly milkweed on a sunny, well-drained slope and put green-and-gold in part shade on a moister woodland edge. Virginia sweetspire suits a damp lower bed, while eastern rosemallow can take the open, wetter pocket within its local range."
+      "gardenNote": "Butterfly milkweed fits a well-drained slope in sun. Green-and-gold suits moister shade under trees, and Virginia sweetspire can fill a damp lower bed."
     },
     "8.5.1": {
       "name": "Middle Atlantic Coastal Plain",
-      "scope": "The Middle Atlantic Coastal Plain is built of younger sediments laid down by rivers and seas. Sandy terraces drain quickly, while broad lowlands can hold seasonally high groundwater. Near the shore, tides and salt shape habitat, so a freshwater swamp and a tidal marsh may be close together while supporting quite different vegetation.",
+      "scope": "A freshwater swamp and a tidal marsh can be close neighbors along this coast. Sandy terraces sit just above low ground where groundwater rises seasonally.",
       "plants": [
         "beachPlum",
         "bayberry",
@@ -1746,11 +1746,11 @@
         "redMaple",
         "riverBirch"
       ],
-      "gardenNote": "Near the coast, put seaside goldenrod on exposed, well-drained sand and consider beach plum for a sunny site within its local range. In a sheltered freshwater bed with acidic soil, use sweet pepperbush or inkberry. Put saltmarsh mallow only where wet coastal conditions suit it."
+      "gardenNote": "Seaside goldenrod fits open sand with salt spray. Behind the shore, try sweet pepperbush or inkberry in moist, acidic freshwater soil. Saltmarsh mallow suits a wet, brackish spot."
     },
     "8.5.2": {
       "name": "Mississippi Alluvial Plain",
-      "scope": "The Mississippi and its tributaries deposited the sediments that make up this broad, flat plain. Old channels, natural levees and backswamps record repeated floods and shifts in the river’s course. Much of the historic bottomland forest is now farmland, but remaining patches still show how small differences in elevation determine the duration of flooding.",
+      "scope": "The Mississippi left old channels, low levees and backswamps as it shifted. Much of the bottomland forest is now farmland, but a slight rise still makes a difference in how long water stands.",
       "plants": [
         "switchgrass",
         "pecan",
@@ -1769,11 +1769,11 @@
         "fringeTree",
         "riverBirch"
       ],
-      "gardenNote": "On a broad sunny floodplain lot, consider bald cypress where freshwater floods seasonally and pecan on a higher terrace with deep, moist soil. For a smaller bed, try cardinal flower in moist ground and inland sea oats along a shaded edge that drains between floods."
+      "gardenNote": "Bald cypress can take a sunny site that floods with fresh water. Give pecan a higher terrace with deep, moist soil, or choose cardinal flower for a smaller damp bed."
     },
     "8.5.3": {
       "name": "Southern Coastal Plain",
-      "scope": "The Southern Coastal Plain includes sandy terraces, pine flatwoods and a network of freshwater wetlands. Flatwoods can flood or saturate in wet months and dry substantially in other seasons. Fire, along with that alternating water cycle, helped maintain open pine habitat and its understory in parts of the region.",
+      "scope": "Pine flatwoods can stand in water during wet months and dry out later. Fire helped keep some of those woods open, with sandier terraces and freshwater wetlands alongside.",
       "plants": [
         "spottedBeebalm",
         "clethra",
@@ -1795,11 +1795,11 @@
         "seaPurslane",
         "saltMarshMallow"
       ],
-      "gardenNote": "In a sunny, sandy opening, try spotted beebalm or purple lovegrass. Use sweet pepperbush in moist, acidic soil with some shelter and scarlet rosemallow in sunny freshwater ground that stays wet. At a salt-exposed sandy site, seaside goldenrod fits better than the freshwater plants."
+      "gardenNote": "Spotted beebalm and purple lovegrass suit a sunny sandy opening. For a wetter freshwater pocket, try scarlet rosemallow in sun, or sweet pepperbush in sheltered, acidic soil."
     },
     "8.5.4": {
       "name": "Atlantic Coastal Pine Barrens",
-      "scope": "The Pine Barrens take their name from sandy, acidic soils with low fertility. Pitch pine and scrub oak thrive in some of the driest places, where periodic fire has helped maintain open growth. Below those sand ridges, the high water table supports wetland vegetation along streams and in bogs, some only a short walk from dry barrens.",
+      "scope": "Pitch pine and scrub oak make a living on lean, acidic sand. It is easy to miss how wet the Pine Barrens can be until you walk down from a dry ridge to a bog or stream.",
       "plants": [
         "sweetfern",
         "beachPlum",
@@ -1813,11 +1813,11 @@
         "purpleLoveGrass",
         "redMaple"
       ],
-      "gardenNote": "Give sweetfern and purple lovegrass sun and lean, freely draining sand. Put inkberry at a moister acidic edge and sweet pepperbush where the soil stays reliably damp. Keep the existing grade so the dry-sand plants stay above the low spots that collect water."
+      "gardenNote": "Give sweetfern and purple lovegrass a sunny bed of lean sand. Let inkberry have the moister acidic edge, and put sweet pepperbush where the ground stays damp."
     },
     "9.2.1": {
       "name": "Aspen Parkland/Northern Glaciated Plains",
-      "scope": "Aspen groves and prairie meet across these rolling glaciated plains. The same ice that shaped the hills left depressions that collect rain and snowmelt, creating seasonal ponds important to breeding waterbirds. Sunny slopes dry quickly, while aspen edges and sheltered pond margins offer shade or moisture that the open prairie lacks.",
+      "scope": "Aspen groves interrupt the open prairie, and hollows left by ice catch snowmelt. The small seasonal ponds are breeding places for waterbirds.",
       "plants": [
         "prairieClover",
         "aspen",
@@ -1840,11 +1840,11 @@
         "plainsConeflower",
         "burOak"
       ],
-      "gardenNote": "Use prairie smoke and purple prairie clover on dry, sunny ground. Along the edge of an aspen grove, try Canadian anemone where the soil stays moist and there is space for it to spread. On a large lot, allow for quaking aspen to send up suckers beyond the original planting."
+      "gardenNote": "Prairie smoke and purple prairie clover fit a dry, sunny slope. Along a moist grove edge, try Canadian anemone where it has room to spread."
     },
     "9.2.2": {
       "name": "Lake Manitoba and Lake Agassiz Plain",
-      "scope": "This flat plain lay beneath glacial Lake Agassiz, whose fine sediments now support productive farmland. Old shorelines and river levees stand a little higher than much of the former lakebed. Prairie remnants and river woods share the region with low, poorly drained ground that historically held extensive wetlands.",
+      "scope": "Glacial Lake Agassiz left a broad, flat bed of fine soil. Old beach ridges and river levees still stand a little above ground that once held extensive wetlands.",
       "plants": [
         "bluestem",
         "burOak",
@@ -1863,11 +1863,11 @@
         "ironweed",
         "cottonwood"
       ],
-      "gardenNote": "Try prairie dropseed and little bluestem on a rise that drains after spring rains. In a lower, moister bed, pair blue vervain with Canadian anemone where its spread is welcome. A bur oak needs room and a higher spot with good drainage."
+      "gardenNote": "Prairie dropseed and little bluestem can share a rise that drains after spring rains. Pair blue vervain with Canadian anemone lower down if the anemone has room to spread."
     },
     "9.2.3": {
       "name": "Western Corn Belt Plains",
-      "scope": "Deep soils supported tallgrass prairie for thousands of years before much of the land was put into crops. Fire and grazing helped maintain the open landscape, while less exposed stream valleys could hold trees. Remnant slopes and swales still illustrate how subtly different soils and drainage create distinct prairie and wet meadow habitats.",
+      "scope": "The deep soils that grow crops here once carried tallgrass prairie. Fire and grazing kept much of it open, while trees found shelter along streams.",
       "plants": [
         "prairieClover",
         "bottlebrush",
@@ -1897,11 +1897,11 @@
         "burOak",
         "cottonwood"
       ],
-      "gardenNote": "Plant purple prairie clover with leadplant in sunny, well-drained soil. Along a woodland edge, use eastern bottlebrush grass where shade increases. Give swamp milkweed and blue vervain the open part of a swale where moisture lasts longest."
+      "gardenNote": "Plant leadplant and purple prairie clover in sunny, drained soil. Eastern bottlebrush grass can fill some shade, and swamp milkweed can take the open, moist swale."
     },
     "9.2.4": {
       "name": "Central Irregular Plains",
-      "scope": "The Central Irregular Plains extend across rolling country where prairie and eastern woodland meet. Oak woodland historically occupied some slopes and stream edges, with prairie on open, well-lit ground. Deeper soils and more reliable moisture along streams support vegetation that changes again beyond the better-drained terraces.",
+      "scope": "Prairie gives way to oak woods across this rolling country. Deeper soil near the streams holds moisture longer than the open ground on the terraces above.",
       "plants": [
         "sideoats",
         "burOak",
@@ -1926,11 +1926,11 @@
         "plainsConeflower",
         "cottonwood"
       ],
-      "gardenNote": "Use sideoats grama and rough blazing star in a sunny, drained opening. On lower ground near a stream or runoff path, put fox sedge in the wettest part with cardinal flower where the soil stays moist. Give a bur oak a broad, better-drained spot if you want a canopy."
+      "gardenNote": "Pair sideoats grama and rough blazing star in a sunny, drained bed. Put fox sedge where runoff collects, with cardinal flower on the moist edge beside it."
     },
     "9.3.1": {
       "name": "Northwestern Glaciated Plains",
-      "scope": "Glaciers left the northern plains with rolling terrain and shallow basins where snowmelt and rain collect. Some prairie potholes dry each summer and others hold water much longer. These wetlands are especially important for breeding ducks, while the ground between them supports dry mixed-grass prairie.",
+      "scope": "Snowmelt settles in shallow hollows the glaciers left behind. Some of these prairie potholes disappear by summer, while others hold water long enough for ducks to raise a brood.",
       "plants": [
         "blueGrama",
         "prairieClover",
@@ -1950,11 +1950,11 @@
         "burOak",
         "scarletGlobemallow"
       ],
-      "gardenNote": "Pair blue grama and blanketflower on a sunny, quick-draining slope, and add prairie smoke in a gravelly pocket. Where a depression holds freshwater after snowmelt, use Canadian anemone if it has room to spread. Keep the grasses up on the drier shoulder."
+      "gardenNote": "Blue grama and blanketflower fit a sunny, drained slope. If an open hollow stays moist after snowmelt, give Canadian anemone room to spread there."
     },
     "9.3.3": {
       "name": "Northwestern Great Plains",
-      "scope": "Broad mixed-grass plains in this drier region are cut by river valleys and rugged breaks. Water is concentrated in the valleys and along stream terraces, where shrubs and trees may form narrow strips of cover. Uplands away from those corridors see more wind and less dependable moisture, favoring drought-tolerant grasses.",
+      "scope": "River valleys and steep breaks cut across the open, windy grasslands. In the valleys, narrow strips of trees and shrubs follow the more dependable water.",
       "plants": [
         "blueGrama",
         "westernWheat",
@@ -1974,11 +1974,11 @@
         "burOak",
         "scarletGlobemallow"
       ],
-      "gardenNote": "On dry clay or loam, western wheatgrass can form the grassy base of a planting. Add scarlet globemallow or prairie coneflower in sunny, drained openings. In the reliably moist ground of a broad floodplain, eastern cottonwood is an option if it has room well away from buildings."
+      "gardenNote": "Western wheatgrass can form the base of a sunny planting on clay or loam. Fill drained openings with scarlet globemallow or prairie coneflower. Save eastern cottonwood for a roomy, moist floodplain."
     },
     "9.3.4": {
       "name": "Nebraska Sand Hills",
-      "scope": "Grass roots stabilize one of the continent’s largest dune landscapes. Rain readily sinks through the sand, helping recharge groundwater that can reach the surface in lower swales. The result is striking: dry, shifting-looking slopes can rise directly above wet meadows, ponds and marshes between the dunes.",
+      "scope": "Grass roots hold Nebraska’s dunes in place. Rain slips through their sand and can reach the surface again between dunes, where wet meadows sit below dry slopes.",
       "plants": [
         "sandBluestem",
         "blueGrama",
@@ -1995,11 +1995,11 @@
         "burOak",
         "cottonwood"
       ],
-      "gardenNote": "Use sand bluestem and blanketflower on sunny, deep sand, sourcing seed from a similar sandy site. Plant blue vervain at a freshwater swale edge with steady moisture. Inland saltgrass belongs in a separate saline or alkaline low spot where its spread is welcome."
+      "gardenNote": "Use sand bluestem and blanketflower in sunny, deep sand. Blue vervain suits a freshwater swale that stays moist. Inland saltgrass fits a separate saline or alkaline low spot."
     },
     "9.4.1": {
       "name": "High Plains",
-      "scope": "The High Plains slope eastward from the Rockies, with broad uplands that get more wind and less rain than much of the central Plains. Shortgrass prairie takes advantage of brief moisture pulses and can persist through long dry spells. Springs, draws and rivers interrupt the open landscape with narrow corridors of wetter soils.",
+      "scope": "East of the Rockies, wind crosses broad uplands where rain can come in brief spells. Low grasses dominate away from the greener strips along rivers and draws.",
       "plants": [
         "blueGrama",
         "buffaloGrass",
@@ -2018,11 +2018,11 @@
         "rabbitbrush",
         "scarletGlobemallow"
       ],
-      "gardenNote": "Try buffalograss or blue grama in a dry, sunny lawn or low meadow. Let scarlet globemallow or prairie coneflower break up the grass in well-drained openings. Water new plants to establish roots and keep them on a different schedule from plants in moist draws."
+      "gardenNote": "Buffalograss or blue grama can make a dry, sunny lawn or low meadow. Break up the grass with scarlet globemallow or prairie coneflower where the soil drains."
     },
     "9.4.2": {
       "name": "Central Great Plains",
-      "scope": "Between the shortgrass country and the former tallgrass prairies, these plains support a mix of grasses adapted to highly variable rainfall. Rivers are spaced far apart in some areas, so terraces and low spots can offer islands of moisture. Land use and soil depth also vary, from rocky slopes to deeper ground used for farms.",
+      "scope": "The grass changes across these plains as the dry, shortgrass country gives way to taller prairie. How long rain lasts in the soil depends on whether it falls on a stony slope or a deep swale.",
       "plants": [
         "blueGrama",
         "sideoats",
@@ -2044,11 +2044,11 @@
         "burOak",
         "cottonwood"
       ],
-      "gardenNote": "Use blue grama and sideoats grama to cover a sunny, dry bank, with leadplant where there is room for a low shrub. On the wetter shoulder of a swale, use switchgrass or blue vervain. Save any low ground that stays damp for the plants that can use the runoff."
+      "gardenNote": "Try blue grama and sideoats grama on a dry, sunny bank. Give leadplant room on the same slope, and save the moist ground below for blue vervain or switchgrass."
     },
     "9.4.3": {
       "name": "Southwestern Tablelands",
-      "scope": "Erosion cut through the edges of the Plains to leave broad tablelands, canyons and sharp escarpments. Exposed soils dry quickly in the wind, while runoff collects in draws and low spots that may also be alkaline. Grasses and low shrubs reflect those changes in soil chemistry and water availability as much as the region’s heat.",
+      "scope": "The Plains break into canyons and sharp edges here. Wind dries the tableland above, while draws collect rain that runs off the exposed ground.",
       "plants": [
         "blueGrama",
         "sideoats",
@@ -2064,11 +2064,11 @@
         "beeplant",
         "cottonwood"
       ],
-      "gardenNote": "Use sideoats grama, blackfoot daisy and chocolate flower on sunny, fast-draining gravel. Where a lower patch is alkaline and periodically wet, use alkali sacaton if its mature clump will fit. Keep the gravel-bed plants above that drainage line."
+      "gardenNote": "Chocolate flower, blackfoot daisy and sideoats grama can share sunny, fast-draining gravel. If runoff wets an alkaline low spot, give alkali sacaton room for its mature clump."
     },
     "9.4.4": {
       "name": "Flint Hills",
-      "scope": "Bands of limestone and chert make the Flint Hills stony and difficult to plow, helping preserve an unusually large area of tallgrass prairie. Fire and grazing help keep much of it open. Shallow rocky slopes can dry out faster than deeper upland soils, while moist swales and stream bottoms support taller, denser growth.",
+      "scope": "Stony limestone and chert made the Flint Hills hard to plow. That helped spare large stretches of tallgrass prairie, where fire and grazing still help keep the hills open.",
       "plants": [
         "bluestem",
         "bigBluestem",
@@ -2090,11 +2090,11 @@
         "burOak",
         "cottonwood"
       ],
-      "gardenNote": "Use little bluestem and leadplant on sunny, thin upland soil. Where the soil deepens and holds more water, let big bluestem grow with rattlesnake master, giving the tall grass room. Blue vervain belongs lower still, where a swale stays moist."
+      "gardenNote": "Little bluestem and leadplant fit a sunny, thin-soiled slope. On deeper soil with more moisture, give big bluestem room to grow beside rattlesnake master."
     },
     "9.4.5": {
       "name": "Cross Timbers",
-      "scope": "The Cross Timbers are a patchwork of dry oak woodland and prairie running through the southern Plains. Post oak and blackjack oak often grow where rocky or sandy soils drain readily. More open grassland occupies many adjacent sites, and the region’s history of fire helped shape how far the scattered woods extended into those openings.",
+      "scope": "Post oak and blackjack oak break up the prairie in the southern Plains. On a walk between groves, you can go from dry, open grass to the shade of a damp creek.",
       "plants": [
         "bluestem",
         "postOak",
@@ -2110,11 +2110,11 @@
         "tickseed",
         "plainsConeflower"
       ],
-      "gardenNote": "Plant little bluestem and antelope horns milkweed in sunny, drained gaps between oaks. Inland sea oats can fill in where a shaded creekside bed stays moist, while post oak needs a dry, open spot with space for a canopy. Keep the shady bed and the dry opening on separate watering schedules."
+      "gardenNote": "Little bluestem and antelope horns milkweed take sunny, drained gaps between oaks. Give inland sea oats a moist spot in shade. A post oak needs space for its canopy."
     },
     "9.4.6": {
       "name": "Edwards Plateau",
-      "scope": "Water dissolves and moves through the limestone of the Edwards Plateau, supplying springs and streams below its often dry surface. Thin upland soils support oak, juniper and open grassland. Canyons and spring-fed corridors create pockets of shade and persistent moisture that feel very different from the plateau above.",
+      "scope": "Water slips through the plateau’s limestone and emerges in springs below dry uplands. The canyon shade and moisture can feel far removed from the thin, rocky soil just above.",
       "plants": [
         "sideoats",
         "escarpmentOak",
@@ -2130,11 +2130,11 @@
         "texasLantana",
         "rockPenstemon"
       ],
-      "gardenNote": "On a sunny ledge with shallow, fast-draining limestone soil, try sideoats grama and blackfoot daisy. Autumn sage adds a taller flowering plant on the same warm, drained ground. Put inland sea oats in moist, shaded soil near a freshwater draw, and save buttonbush for the wet edge."
+      "gardenNote": "Sideoats grama, blackfoot daisy and autumn sage suit a sunny limestone ledge with good drainage. Lower down, inland sea oats fits shade near a freshwater draw."
     },
     "9.4.7": {
       "name": "Texas Blackland Prairies",
-      "scope": "The dark soils of the Texas Blackland Prairies contain clays that swell when wet and open deep cracks as they dry. Their fertility made most of the prairie attractive to farmers, leaving scattered remnants. Floodplain soils respond differently to rain and can support woods or wetlands where adjacent prairie soils dry in summer.",
+      "scope": "Blackland clay swells with rain and cracks as it dries. Much of the fertile prairie is now farmland, with different soils and moisture along the rivers.",
       "plants": [
         "bigBluestem",
         "switchgrass",
@@ -2154,11 +2154,11 @@
         "plainsConeflower",
         "cottonwood"
       ],
-      "gardenNote": "Use big bluestem and rattlesnake master where an open clay site drains between storms. Switchgrass and blue vervain can take a lower swale with seasonal moisture. If you have room for a large tree, put pecan on a deep, moist floodplain terrace."
+      "gardenNote": "Big bluestem and rattlesnake master can share an open clay bed that drains between storms. Put switchgrass and blue vervain in a lower swale where rain lingers."
     },
     "9.5.1": {
       "name": "Western Gulf Coastal Plain",
-      "scope": "The western Gulf Coast rises slowly from tidal marshes to coastal prairie and low woodland. Small changes in freshwater flow and salinity determine where particular marsh plants can grow. Farther inland, seasonally wet prairie can sit close to better-drained ground, and rivers carry freshwater down through both toward the Gulf.",
+      "scope": "The ground rises gently from Gulf marshes to coastal prairie. Freshwater flowing toward the sea and tides pushing inland can make neighboring sites quite different.",
       "plants": [
         "bluestem",
         "switchgrass",
@@ -2179,11 +2179,11 @@
         "texasLantana",
         "cypress"
       ],
-      "gardenNote": "Use little bluestem and purple lovegrass on raised, sunny ground that dries between rains. In a freshwater swale, try switchgrass or common boneset. Where salt is the main stress, choose inland saltgrass in a low area with room for it to spread or seaside goldenrod on drained coastal sand."
+      "gardenNote": "Little bluestem and purple lovegrass suit sunny ground that dries between rains. Try common boneset in a freshwater swale, or seaside goldenrod on drained sand in the salt spray."
     },
     "9.6.1": {
       "name": "Southern Texas Plains/Interior Plains and Hills with Xerophytic Shrub and Oak Forest",
-      "scope": "Dense thornscrub, open grass and scattered trees characterize these hot southern plains. Woody plants often grow close together on deep soils, while exposed, drier ground supports sparser cover. Flooding and occasional salt accumulation can create distinct conditions in low valleys, even where the surrounding uplands remain dry.",
+      "scope": "Thorny scrub grows thick in parts of the southern Texas plains, with open grass on drier ground. Rain can fill low valleys even when the surrounding country looks parched.",
       "plants": [
         "sideoats",
         "honeyMesquite",
@@ -2194,11 +2194,11 @@
         "plainsConeflower",
         "texasLantana"
       ],
-      "gardenNote": "Try sideoats grama and blackfoot daisy on open, fast-draining ground. Honey mesquite can cast light shade on a large hot site, but give its thorny branches space away from walkways. Use alkali sacaton where runoff temporarily wets a lower alkaline patch."
+      "gardenNote": "Blackfoot daisy and sideoats grama fit sunny ground with fast drainage. Honey mesquite can cast light shade on a large site. Keep its thorny branches well back from paths."
     },
     "10.1.2": {
       "name": "Columbia Plateau",
-      "scope": "The Columbia Plateau has two strikingly different surfaces. Ice Age floods stripped away soil in the Channeled Scablands, leaving channels cut into basalt. On the rounded hills of the Palouse, deep deposits of windblown silt stayed in place. A garden on shallow basalt will dry far sooner than one on deep soil, even under the same weather.",
+      "scope": "Ice Age floods stripped soil down to basalt in the Channeled Scablands. Over in the Palouse, windblown silt rounds out the hills and gives roots much deeper soil.",
       "plants": [
         "bluebunch",
         "idahoFescue",
@@ -2214,11 +2214,11 @@
         "rabbitbrush",
         "scarletGilia"
       ],
-      "gardenNote": "Use bluebunch wheatgrass and antelope bitterbrush on dry, open ground where there is room for the shrub. Scarlet gilia can add flowers in a sunny position with good drainage. At lower, reliably moist sites, red-osier dogwood can provide cover, but keep it off the dry basalt and gravel beds."
+      "gardenNote": "Bluebunch wheatgrass and scarlet gilia suit a sunny bed that drains quickly. Give antelope bitterbrush room on the same dry ground, or plant red-osier dogwood at a reliably moist edge."
     },
     "10.1.3": {
       "name": "Northern Basin and Range",
-      "scope": "The Northern Basin and Range is a series of dry interior valleys and isolated mountains. Sagebrush steppe occupies many valley floors, while snow and cooler summers support different vegetation at higher elevations. Springs or small streams stand out sharply against the dry ground and can sustain ribbons of sedge or willow.",
+      "scope": "Sagebrush fills many of the dry valleys between isolated ranges. Snow on the peaks and a green ribbon along a spring hint at how different the growing conditions can be.",
       "plants": [
         "bluebunch",
         "sagebrush",
@@ -2235,11 +2235,11 @@
         "rabbitbrush",
         "narrowleafMilkweed"
       ],
-      "gardenNote": "Great Basin sagebrush and bluebunch wheatgrass work in sunny, freely drained ground. Add firecracker penstemon to a warm, gravelly edge within its local range. Place it above any low spot that ponds through winter, and choose plants from a source that experiences comparable winter temperatures."
+      "gardenNote": "Great Basin sagebrush and bluebunch wheatgrass take sunny ground with good drainage. Firecracker penstemon adds red flowers to a warm gravel bed where it grows locally."
     },
     "10.1.4": {
       "name": "Wyoming Basin",
-      "scope": "The Wyoming Basin sits between ranges that capture much of the incoming moisture. Wind and cold winters shape open sagebrush country, while exposed rock and evaporating water help create local badlands and saline flats. Some protected draws hold more water, but most of the basin is shaped by scarcity rather than abundance of it.",
+      "scope": "Mountain ranges shut out much of the moisture that could reach this windy basin. Sagebrush country gives way in places to bare badlands and flats where salts accumulate.",
       "plants": [
         "blueGrama",
         "sagebrush",
@@ -2255,11 +2255,11 @@
         "rabbitbrush",
         "scarletGlobemallow"
       ],
-      "gardenNote": "Try scarlet globemallow with blue grama on dry, open soils and save inland saltgrass for a genuinely saline location where it can spread. Smooth penstemon adds flowers without needing the same conditions as a wetland edge. Match cold tolerance to your valley, especially in frost pockets."
+      "gardenNote": "Try scarlet globemallow with blue grama in dry, open soil. Smooth penstemon fits a sunny, drained bed. Use inland saltgrass only where salty ground gives it room to spread."
     },
     "10.1.5": {
       "name": "Central Basin and Range",
-      "scope": "Dry mountain ranges rise from broad basins, and streams coming down the slopes often lose water into gravel fans before reaching a basin floor. In enclosed valleys, evaporation can concentrate salts into playas. The shift from rocky slope to sandy fan to saline flat may change vegetation more completely than a long drive through any one of those settings.",
+      "scope": "Streams can vanish into fans of gravel before reaching the bottom of a basin. Where water does reach an enclosed flat, evaporation can leave its salts behind.",
       "plants": [
         "ricegrass",
         "fourwing",
@@ -2273,11 +2273,11 @@
         "beeplant",
         "rabbitbrush"
       ],
-      "gardenNote": "Plant Indian ricegrass in a sandy spot and desert globemallow on hot, draining ground within its local range. Use fourwing saltbush when you have a larger open site that needs a shrub. On heavy soil, prioritize natural drainage and keep those dryland choices out of a depression that holds water after a storm."
+      "gardenNote": "Indian ricegrass fits sandy ground, and desert globemallow can take a hot, drained bed within its local range. Give fourwing saltbush a larger open site with room to grow."
     },
     "10.1.6": {
       "name": "Colorado Plateaus",
-      "scope": "The Colorado Plateaus look dry from above, but water moving through sandstone can emerge halfway down a canyon wall. At Canyonlands, these seeps feed small hanging gardens surrounded by sun-baked rock. The difference between a cool, shaded seep and a ledge a few feet away can be as important to plants as the larger shift from warm river canyons to cooler upland woodland.",
+      "scope": "At Canyonlands, water that seeps through sandstone feeds small hanging gardens halfway down a cliff. The ledge a few feet away can be dry and sun-baked.",
       "plants": [
         "ricegrass",
         "buckwheat",
@@ -2296,11 +2296,11 @@
         "rabbitbrush",
         "scarletGlobemallow"
       ],
-      "gardenNote": "Use scarlet globemallow and Indian ricegrass in a dry, sunny planting. In a gravelly site with good drainage, firecracker penstemon adds height and red flowers. At higher elevations, choose locally adapted seed or starts, since cold winters on a mesa can rule out plants native to the much warmer canyon floor."
+      "gardenNote": "Scarlet globemallow and Indian ricegrass suit a sunny, dry bed. Firecracker penstemon can flower above them in drained gravel. On a cold mesa, shop for plants from a similar elevation."
     },
     "10.1.7": {
       "name": "Arizona/New Mexico Plateau",
-      "scope": "Broad plateaus, mesas and basins make up this dry Southwestern upland. Rainfall is uneven and often arrives in bursts, running quickly off stony ground or soaking into sandy soils. Grasslands and shrublands alternate with places where water collects and evaporates, leaving salts or alkaline soils in low basins.",
+      "scope": "Rain on these mesas often comes in bursts. It runs quickly over bare stone or soaks into sand, sometimes leaving a salt crust in the basins after it dries.",
       "plants": [
         "blueGrama",
         "fourwing",
@@ -2319,11 +2319,11 @@
         "rabbitbrush",
         "scarletGlobemallow"
       ],
-      "gardenNote": "Pair blue grama with blackfoot daisy and scarlet globemallow in open ground with room for air and water to move around the roots. Alkali sacaton fits a larger low spot with periodic moisture or alkaline soil. Allow colonizing grasses room to establish without crowding smaller flowering plants."
+      "gardenNote": "Blue grama, blackfoot daisy and scarlet globemallow suit a sunny bed with good drainage. Alkali sacaton can take a larger low spot with periodic moisture or alkaline soil."
     },
     "10.1.8": {
       "name": "Snake River Plain",
-      "scope": "Basalt lies just below much of the Snake River Plain and is exposed in some places as young lava flows. Sagebrush and bunchgrasses are part of the dry native landscape away from irrigated land. Cracks in the basalt can carry water underground, feeding large springs lower down along parts of the Snake River.",
+      "scope": "Young lava still shows through parts of the Snake River Plain. Water travels out of sight through cracks in the basalt, then feeds springs lower along the river.",
       "plants": [
         "bluebunch",
         "ricegrass",
@@ -2339,11 +2339,11 @@
         "beeplant",
         "rabbitbrush"
       ],
-      "gardenNote": "Use bluebunch wheatgrass and Indian ricegrass on dry, open ground. Plant firecracker penstemon only where it occurs locally in the broader region and the site drains well. In a deeper pocket with reliable moisture, red-osier dogwood can give a yard cover that the dry steppe choices cannot provide."
+      "gardenNote": "Bluebunch wheatgrass and Indian ricegrass fit a dry, sunny bed. Where firecracker penstemon occurs locally, give it good drainage. Red-osier dogwood needs a separately moist pocket."
     },
     "10.2.1": {
       "name": "Mojave Basin and Range",
-      "scope": "In Death Valley, winter snow can cover the high peaks while the basin below stays mild and gets very little rain. Storms that do reach the Mojave can send brief floods down otherwise dry washes. These washes collect runoff from a much larger area, so plants growing along them have access to water that seldom reaches the exposed gravel slopes nearby.",
+      "scope": "Death Valley’s peaks can wear snow while the floor stays mild and dry. When storms send water down the normally dry washes, plants there get a drink the exposed gravel slopes seldom see.",
       "plants": [
         "creosote",
         "desertMarigold",
@@ -2358,11 +2358,11 @@
         "ocotillo",
         "desertBluebells"
       ],
-      "gardenNote": "In a sunny, fast-draining bed, pair desert marigold with desert globemallow for perennial cover and sow desert bluebells for a seasonal flush of color. Give the annuals some open soil to reseed into. Keep all three out of a winter-wet pocket, and choose sources suited to the frost exposure at your elevation."
+      "gardenNote": "Pair desert marigold with desert globemallow in sunny, fast-draining soil. Sow desert bluebells in the gaps and leave some ground bare for them to reseed. Keep the bed out of winter puddles."
     },
     "10.2.2": {
       "name": "Sonoran Desert",
-      "scope": "Distinct rainy seasons can bring the Sonoran Desert moisture in both winter and summer, though their influence varies across the region. Cacti and woody desert plants use that water in different ways. Gravel fans, rocky slopes and sandy washes differ in how quickly runoff passes through or soaks in, so vegetation changes along subtle contours.",
+      "scope": "The Sonoran Desert can get both winter rain and summer storms, though the balance changes across its range. Sandy washes, gravel fans and rocky slopes each hold on to a storm’s water differently.",
       "plants": [
         "creosote",
         "fairyDuster",
@@ -2377,11 +2377,11 @@
         "ocotillo",
         "desertBluebells"
       ],
-      "gardenNote": "Grow desert globemallow or fairy duster on a hot, freely drained site. For a larger site resembling a wash, desert willow can add shade and summer flowers within its local range. In the western part of the desert, locally sourced desert bluebells can fill open soil seasonally. Keep irrigation away from the base of an established saguaro."
+      "gardenNote": "Desert globemallow and fairy duster suit hot, drained soil. Give desert willow more room in a site that drains like a wash. Locally sourced desert bluebells can fill gaps in the western part of the region."
     },
     "10.2.4": {
       "name": "Chihuahuan Desert",
-      "scope": "Across the Chihuahuan Desert, grasslands and shrublands occupy high basins separated by mountain ranges. Summer storms can send water briefly across washes and into closed flats, where evaporation sometimes leaves salty or alkaline ground. The high elevation can also bring winter freezes, even where summer temperatures are extreme.",
+      "scope": "Hot summers can give way to winter freezes on the Chihuahuan’s high basin floors. Summer storms rush down washes and sometimes leave salts behind in low flats.",
       "plants": [
         "blackGrama",
         "creosote",
@@ -2395,11 +2395,11 @@
         "rockPenstemon",
         "ocotillo"
       ],
-      "gardenNote": "Use black grama and blackfoot daisy on dry, sunny ground with good drainage. Chocolate flower can add color on an open edge, while alkali sacaton can take a lower site that periodically receives runoff. Establish the dryland species separately from plants that need more regular watering."
+      "gardenNote": "Black grama and blackfoot daisy fit dry, sunny ground. Add chocolate flower on a freely draining edge. Use alkali sacaton lower down where water collects periodically."
     },
     "11.1.1": {
       "name": "California Coastal Sage, Chaparral, and Oak Woodlands",
-      "scope": "The coast’s Mediterranean climate brings most rain in the cooler months, followed by summer drought. Fog can soften that drought near the ocean, while inland slopes experience stronger heat and drying. Coastal sage scrub, chaparral and oak woods occupy different parts of that gradient, with fire, slope and soil influencing which community grows where.",
+      "scope": "Cool-season rain carries the California coast into a long dry summer. Fog softens that stretch near the ocean, while inland hills can turn hot and dry.",
       "plants": [
         "calBuckwheat",
         "calFuchsia",
@@ -2418,11 +2418,11 @@
         "coffeeberry",
         "calSagebrush"
       ],
-      "gardenNote": "California sagebrush and California buckwheat fit open coastal scrub gardens with sun and drainage, where locally native. Use California coffeeberry on a larger, lightly shaded woodland edge or where you want evergreen structure. Water new plants while they establish, then adjust to site and species rather than irrigating the whole garden evenly through summer."
+      "gardenNote": "California sagebrush and California buckwheat fit sunny, drained coastal beds within their local ranges. Give California coffeeberry space on a lightly shaded woodland edge. Water new plants to establish them."
     },
     "11.1.2": {
       "name": "Central California Valley",
-      "scope": "The Sacramento and San Joaquin rivers once spread out seasonally across broad areas of the Central Valley, replenishing floodplain forest and wetlands. Farming and water control have changed much of that pattern. The remaining wet areas, along with vernal pools and alkaline flats, show how water and soil can vary across an otherwise very flat-looking setting.",
+      "scope": "The Sacramento and San Joaquin once spread across broad floodplains. Farms and water control changed the pattern, but spring pools and salty flats still mark patches with a different relationship to water.",
       "plants": [
         "calFuchsia",
         "calRose",
@@ -2437,11 +2437,11 @@
         "tidytips",
         "westernRedbud"
       ],
-      "gardenNote": "In a sunny, well-drained garden, use California fuchsia for late flowers or California poppy for seasonal color. Place deergrass where its mature clump will fit, and use red-osier dogwood only in the locally appropriate wetter parts of the valley. A seasonally flooded vernal pool is a specialized habitat, so leave an intact one undisturbed."
+      "gardenNote": "California poppy brings seasonal color to a sunny, well-drained bed, and California fuchsia flowers later. Give deergrass room for a full clump, and leave existing vernal pools alone."
     },
     "11.1.3": {
       "name": "Southern and Baja California Pine-Oak Mountains",
-      "scope": "The southern California and Baja ranges are high enough to catch more moisture than the surrounding lowlands. Chaparral and other drought-adapted vegetation occupy many lower slopes, with pine and oak woods higher up. Sheltered slopes can hold snow or stay moist well after sunny slopes at the same elevation have dried.",
+      "scope": "Climb above the warm chaparral and these mountains turn to pine and oak. Snow can linger on the sheltered side of a ridge after the sunny slopes have dried.",
       "plants": [
         "buckwheat",
         "calFuchsia",
@@ -2455,11 +2455,11 @@
         "blueEyedGrass",
         "coffeeberry"
       ],
-      "gardenNote": "Use locally occurring sulphur-flower buckwheat and California fuchsia on warm, drained ground. California coffeeberry can fit a lower woodland edge where the local form occurs and has enough room to mature. At higher elevations, check winter cold and local occurrence before buying plants from a warmer coastal source."
+      "gardenNote": "Try local sulphur-flower buckwheat and California fuchsia on a warm, drained slope. California coffeeberry can fill a lower woodland edge where locally native. Match nursery stock to your winter cold."
     },
     "12.1.1": {
       "name": "Madrean Archipelago",
-      "scope": "The Madrean Sky Islands rise abruptly from desert grasslands, with each range forming an island of cooler mountain habitat. Oak woodland and higher forests offer refuges in a region where the surrounding valleys can be hot and dry. The gaps between ranges help explain why the plant and animal communities of neighboring mountains can differ.",
+      "scope": "The Sky Islands rise out of desert grassland into cooler woods. The warm valleys between ranges help explain why neighboring mountains can carry different sets of plants.",
       "plants": [
         "blackGrama",
         "sideoats",
@@ -2474,11 +2474,11 @@
         "showyGoldeneye",
         "ocotillo"
       ],
-      "gardenNote": "On sunny, dry ground, try blackfoot daisy or sideoats grama. At an open foothill or woodland edge, Emory oak can provide a canopy where locally native and where it has room to mature. Use showy goldeneye in a bright opening within its local range, with stock sourced to a similar elevation if available."
+      "gardenNote": "Blackfoot daisy and sideoats grama suit dry, sunny foothill ground. If an open woodland edge has room for a canopy, consider Emory oak where it occurs locally."
     },
     "13.1.1": {
       "name": "Arizona/New Mexico Mountains",
-      "scope": "These Southwestern mountains rise from dry grasslands and shrublands into pine forest, then cooler mixed conifers in some higher and wetter places. Summer storms replenish streams and meadows, while sheltered slopes retain moisture longer than exposed ones. Vegetation can change markedly across the climb from a low valley to a wooded ridge.",
+      "scope": "Summer storms can turn a dry opening green in these mountains. Pine takes over above the grasslands, with cooler mixed woods higher up where more moisture reaches the slopes.",
       "plants": [
         "blueGrama",
         "buckwheat",
@@ -2498,11 +2498,11 @@
         "ponderosaPine",
         "scarletGilia"
       ],
-      "gardenNote": "Use Rocky Mountain penstemon on a sunny, drained slope and creeping barberry underneath an open woodland canopy. At appropriate local elevations, scarlet gilia provides a tall flower for dry openings. Put red-osier dogwood near reliable moisture within its local range, and leave enough space for its stems to spread."
+      "gardenNote": "Rocky Mountain penstemon fits a sunny, drained slope. Creeping barberry can grow under open woodland, while scarlet gilia adds height in dry openings at suitable local elevations."
     },
     "15.4.1": {
       "name": "Southern Florida Coastal Plain",
-      "scope": "In southern Florida, even a small rise can mark the difference between a pineland and months of standing water. The region contains freshwater marshes, cypress swamps and elevated islands of hardwoods, with tidal influence along the edges. Seasonal changes in water depth and duration shape the landscape as strongly as temperature does.",
+      "scope": "In southern Florida, a small rise can lift a pineland above months of standing water. Along the edges, tides add salt to a landscape otherwise shaped by the rise and fall of fresh water.",
       "plants": [
         "spottedBeebalm",
         "scarletMallow",
@@ -2514,11 +2514,11 @@
         "seaPurslane",
         "saltMarshMallow"
       ],
-      "gardenNote": "On dry coastal sand, use seaside goldenrod or sea purslane within their local ranges. Choose saltmarsh mallow for a wet, brackish bed, or scarlet rosemallow for a sunny freshwater pocket. Check the water source before planting, especially near canals or tidal creeks."
+      "gardenNote": "On open coastal sand, try seaside goldenrod or sea purslane within their ranges. Saltmarsh mallow suits a wet, brackish spot. For a sunny freshwater bed, choose scarlet rosemallow."
     },
     "OC0106": {
       "name": "Hawaiʻi Tropical Moist Forest",
-      "scope": "Trade winds bring moist air toward the islands’ mountains, and when that air rises it often drops rain on windward slopes. Humid forests can climb from lower elevations into cloudier uplands, with rainfall and substrate changing over short distances. Each island’s volcanic history creates its own mosaic of older soils and younger, rockier ground.",
+      "scope": "Trade winds leave rain on the windward mountains. Humid forest climbs toward the clouds, growing on both young volcanic rock and soils that have had much longer to form.",
       "plants": [
         "ohia",
         "uluhe",
@@ -2527,11 +2527,11 @@
         "ulei",
         "hapuu"
       ],
-      "gardenNote": "In a shaded garden with dependable moisture, consider kupukupu or hāpuʻu pulu where they occur naturally on the island. For a larger site, use island-appropriate, nursery-propagated ʻōʻhiʻa lehua only where it suits local conditions. Source plants on-island rather than moving soil or plant material between islands."
+      "gardenNote": "Kupukupu and hāpuʻu pulu suit moist shade where they grow naturally on the island. For a larger site, ask an on-island nursery about locally appropriate ʻōʻhiʻa lehua."
     },
     "OC0202": {
       "name": "Hawaiʻi Tropical Dry Forest",
-      "scope": "On many leeward slopes, mountains intercept the trade-wind rain before it reaches lower, warmer ground. Native dry forests evolved through long dry stretches and shorter wet intervals, with plants often rooted among porous volcanic rocks. Much of that forest has been lost, and surviving patches preserve some of Hawaiʻi’s distinctive lowland plant communities.",
+      "scope": "Leeward slopes miss much of the trade-wind rain. The surviving dry forests grow through long dry stretches, often on porous volcanic rock.",
       "plants": [
         "ilima",
         "aalii",
@@ -2542,11 +2542,11 @@
         "akia",
         "aweoweo"
       ],
-      "gardenNote": "Choose an open, drained site for ʻilima or locally sourced ʻāweoweo. Give a shrub such as ʻaʻaliʻi room to mature if you want height and shelter. Match island and rainfall zone when buying plants, because a plant from a wetter site may establish poorly on a leeward slope."
+      "gardenNote": "Choose island-grown ʻilima or ʻāweoweo for an open, drained bed within its native range. Give ʻaʻaliʻi room to mature if you want a taller shrub."
     },
     "OC0701": {
       "name": "Hawaiʻi Tropical High Shrubland",
-      "scope": "On some high Hawaiian volcanoes, cool temperatures, wind and exposure limit the growth of tall trees. Shrubs and other low plants occupy volcanic slopes that can range from loose young material to weathered ground with more developed soils. Moisture may arrive from mist or passing storms, often unevenly across ridges and sheltered depressions.",
+      "scope": "High on Hawaiʻi’s volcanoes, wind and cold can keep trees from taking hold. Low shrubs grow on open slopes that receive mist or passing rain.",
       "plants": [
         "pukiawe",
         "ohelo",
@@ -2556,11 +2556,11 @@
         "ulei",
         "aweoweo"
       ],
-      "gardenNote": "In suitable high-elevation, well-drained settings, consider island-appropriate pūkiawe or ʻōhelo ʻai. Ask a local native nursery about availability and provenance, and plan around what can be locally propagated. Leave native shrubland intact, especially where volcanic soils are thin or easily disturbed."
+      "gardenNote": "Try nursery-grown pūkiawe or ʻōhelo ʻai where they occur on your island at a similar elevation. Give them well-drained ground and leave intact shrubland alone."
     },
     "OC0702": {
       "name": "Hawaiʻi Tropical Low Shrubland",
-      "scope": "Near Hawaiʻi’s coasts, salt spray and strong winds can favor low vegetation with tough leaves or spreading stems. Young lava, older rock and coastal sands differ in how much water they hold. Along the shoreline, shallow pockets of soil can support vegetation very different from what grows in exposed cracks just a few feet away.",
+      "scope": "Wind and salt spray keep much of the shore vegetation low. Even within a few feet, a pocket of sand can hold more moisture than bare, cracked lava.",
       "plants": [
         "naupaka",
         "ilima",
@@ -2572,7 +2572,7 @@
         "akia",
         "aweoweo"
       ],
-      "gardenNote": "On salt-exposed coastal ground, use locally sourced naupaka kahakai for a spreading shrub or pōhuehue where its trailing stems have room. For a well-drained bed above the immediate shore, ʻilima can work where locally native. Buy propagated stock and keep plantings away from intact dunes and beach vegetation."
+      "gardenNote": "Naupaka kahakai suits a salt-exposed site with room for a shrub. Pōhuehue fits where its stems can trail. Source plants on-island and leave intact beach vegetation in place."
     }
   },
   "species": {
