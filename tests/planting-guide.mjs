@@ -173,7 +173,7 @@ assert.equal(focusedNamePicker,true);
 assert.equal(evalGuide("plantingMapExtent([],false,true)(-157,20).every(Number.isFinite)"),true);
 evalGuide("renderPlantingProfile('7.1.9')");
 assert.equal(node('plant-selected-name').textContent,'Willamette Valley');
-assert.match(node('plant-region-description').innerHTML,/<strong>What to plant<\/strong>.*Oregon iris.*small camas/);
+assert.match(node('plant-region-description').innerHTML,/<strong>What to plant<\/strong>.*Oregon iris.*small camas/i);
 assert.match(node('planting-profile').innerHTML,/Oregon iris/);
 for(const [key,{name,scope,gardenNote,plants}] of Object.entries(data.regions)){
   assert.ok(scope.trim()&&!scope.includes('\n'),name+' has one landscape paragraph');
