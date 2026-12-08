@@ -10,7 +10,8 @@
         "cloudberry",
         "dwarfBirch",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "On an already disturbed site, use Arctic willow on exposed gravel and water sedge where freshwater keeps the soil saturated. Tussock cottongrass fits a moist, peaty patch with room for its clumps. Keep the existing drainage and leave intact tundra and thaw ponds undisturbed."
     },
     "2.2.2": {
       "name": "Arctic Foothills",
@@ -24,7 +25,8 @@
         "labradorTea",
         "dwarfBirch",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "For an exposed gravelly slope, look for locally propagated eightpetal mountain-avens or bearberry. Below the slope, try tussock cottongrass where acidic soil stays moist. An existing change in grade can give you both habitats without grading into intact tundra."
     },
     "2.2.3": {
       "name": "Subarctic Coastal Plains",
@@ -37,7 +39,8 @@
         "labradorTea",
         "dwarfBirch",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "Choose the sedge based on the water at the site. Water sedge fits saturated freshwater soils, while Lyngbye’s sedge fits brackish margins within its local range. On higher, disturbed gravel, Arctic willow is an option. Keep plantings out of intact tidal marsh and tundra."
     },
     "2.2.4": {
       "name": "Seward Peninsula",
@@ -51,7 +54,8 @@
         "labradorTea",
         "dwarfBirch",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "Use black crowberry on cool, acidic ground and eightpetal mountain-avens where an exposed gravel bed drains freely. In a pocket of moist peat, tussock cottongrass will add height and texture. Keep the gravel planting above places that stay saturated after snowmelt."
     },
     "2.2.5": {
       "name": "Bristol Bay-Nushagak Lowlands",
@@ -66,7 +70,8 @@
         "dwarfBirch",
         "whiteSpruce",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "On sunny, disturbed gravel, try locally sourced Nootka lupine. Lingonberry is better suited to the cool, acidic soil of a lightly shaded edge, and water sedge belongs in a much wetter freshwater pocket. Where the ground is already a functioning wetland, leave its grade and vegetation in place."
     },
     "2.2.6": {
       "name": "Aleutian Islands",
@@ -79,7 +84,8 @@
         "cloudberry",
         "alaskaYarrow",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "On already disturbed ground, choose American dunegrass for salt-exposed sand with room for it to spread, or black crowberry for a stable, acidic heath bed. Nootka lupine can fit sunny gravel farther from the water. If you are planting on an island, ask for stock from that island or an appropriate nearby source."
     },
     "2.3.1": {
       "name": "Brooks Range/Richardson Mountains",
@@ -93,7 +99,8 @@
         "labradorTea",
         "dwarfBirch",
         "dwarfFireweed"
-      ]
+      ],
+      "gardenNote": "A sunny gravel bed can suit eightpetal mountain-avens and Arctic willow sourced from similar elevations. Let water sedge take the wettest freshwater ground below the bed. Leave intact alpine vegetation in place, especially on thin soils where plants are slow to fill a disturbance."
     },
     "3.1.1": {
       "name": "Interior Forested Lowlands and Uplands",
@@ -114,7 +121,8 @@
         "dwarfFireweed",
         "tamarack",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Use fireweed in a sunny clearing where its spread is welcome and bunchberry in cool, moist shade beneath trees. If you have space for a conifer, choose white spruce for moist ground with drainage or black spruce for a cool, acidic site that stays wetter. Check how long spring water sits before choosing the tree."
     },
     "3.1.2": {
       "name": "Interior Bottomlands",
@@ -133,7 +141,8 @@
         "dwarfFireweed",
         "tamarack",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Use wild iris in a low meadow that stays moist and red-osier dogwood along a damp edge with room for a thicket. Put bunchberry under shade on cooler, humus-rich soil. On the higher gravelly ground, dwarf fireweed can fill a sunny opening within its local range."
     },
     "3.1.3": {
       "name": "Yukon Flats",
@@ -153,7 +162,8 @@
         "dwarfFireweed",
         "tamarack",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Lingonberry fits a cool, acidic terrace edge, while fireweed can fill a sunny opening where it has room to spread. For a wet freshwater low spot, use water sedge and give it room to form a patch. Watch where spring floodwater settles before choosing a location for the drier plants."
     },
     "3.2.1": {
       "name": "Ogilvie Mountains",
@@ -171,7 +181,8 @@
         "whiteSpruce",
         "dwarfFireweed",
         "aspen"
-      ]
+      ],
+      "gardenNote": "On a bright, rocky site, try eightpetal mountain-avens in gravel or bearberry on a drained bank. Tuck lingonberry into a cooler pocket with acidic soil and light shade. For the exposed bed, look for stock from a similarly cold and windy site."
     },
     "5.2.1": {
       "name": "Northern Lakes and Forests",
@@ -199,7 +210,8 @@
         "tamarack",
         "aspen",
         "redMaple"
-      ]
+      ],
+      "gardenNote": "Pair little bluestem with prairie smoke on an open, well-drained bank. Around a shaded lake lot, try bunchberry on cool, acidic soil and northern blue flag in sunny ground that remains moist. Use the bank above the waterline for the grasses and keep undisturbed shoreline vegetation in place."
     },
     "5.2.2": {
       "name": "Northern Minnesota Wetlands",
@@ -218,7 +230,8 @@
         "whiteSpruce",
         "tamarack",
         "aspen"
-      ]
+      ],
+      "gardenNote": "In an already cultivated yard with wet ground, plant northern blue flag toward the bottom of a shallow swale and blue vervain along a sunnier, moist shoulder. Lingonberry fits a cooler acidic bed with drainage. Leave intact peatland undrained and use the yard’s existing low spots for wet-ground plants."
     },
     "5.3.1": {
       "name": "Northern Appalachian and Atlantic Maritime Highlands",
@@ -247,7 +260,8 @@
         "aspen",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use bunchberry under cool, moist conifers and red columbine on a brighter woodland edge with good drainage. Northern blue flag suits an open freshwater margin. White wood aster can fill drier shade where the ground loses moisture quickly after rain."
     },
     "5.3.3": {
       "name": "North Central Appalachians",
@@ -273,7 +287,8 @@
         "aspen",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use foamflower and Canadian wild ginger in moist leaf litter under hardwoods. On an open shoulder that dries quickly, try little bluestem with foxglove beardtongue where the soil drains. Save great blue lobelia for a wetter pocket downslope."
     },
     "6.1.1": {
       "name": "Interior Highlands and Klondike Plateau",
@@ -292,7 +307,8 @@
         "whiteSpruce",
         "dwarfFireweed",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Start with bearberry on a well-drained, exposed slope and lingonberry in a cooler acidic bed with light shade. Tussock cottongrass can occupy moist peat downslope. Choose nursery material from a climate with comparable winter cold and keep the existing drainage between the two beds."
     },
     "6.1.2": {
       "name": "Alaska Range",
@@ -310,7 +326,8 @@
         "dwarfFireweed",
         "whiteSpruce",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Use eightpetal mountain-avens in sunny, drained gravel and wild iris at a lower meadow edge that holds snowmelt. Nootka lupine may suit a sunny, disturbed bank within its local range. Choose stock from a similar elevation, especially where snow cover disappears early."
     },
     "6.1.3": {
       "name": "Copper Plateau",
@@ -329,7 +346,8 @@
         "whiteSpruce",
         "dwarfFireweed",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Try dwarf fireweed in a sunny gravelly opening and wild iris in a meadow pocket that stays moist. Lingonberry fits a sheltered, lightly shaded spot with acidic soil. On a large site, black spruce can suit cool, peaty ground that stays moist through the season."
     },
     "6.1.4": {
       "name": "Wrangell and St. Elias Mountains",
@@ -347,7 +365,8 @@
         "dwarfFireweed",
         "whiteSpruce",
         "aspen"
-      ]
+      ],
+      "gardenNote": "Plant eightpetal mountain-avens on a sunny gravel bed and dwarf fireweed on disturbed, well-drained gravel within its local range. Where a low pocket stays saturated with freshwater, choose water sedge. Use plants from a similar elevation and give wet and gravelly beds separate watering schedules."
     },
     "6.2.3": {
       "name": "Columbia Mountains/Northern Rockies",
@@ -851,7 +870,8 @@
         "whiteOak",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use little bluestem on the higher, sunny part of the yard and golden Alexanders in a meadow bed that holds spring moisture but drains between rains. Foxglove beardtongue can bridge those two conditions. For a low spot that stays wet longer, try northern blue flag with room to spread."
     },
     "8.1.3": {
       "name": "Northern Allegheny Plateau",
@@ -877,7 +897,8 @@
         "whiteOak",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "On a sunny upper slope, give New Jersey tea room in dry, well-drained soil. Where a wooded hollow collects moisture and leaf litter, tuck foamflower beneath the canopy and use blue wood aster where shade gets drier. Put swamp milkweed in the open low ground if it stays moist into summer."
     },
     "8.1.4": {
       "name": "North Central Hardwood Forests",
@@ -908,7 +929,8 @@
         "aspen",
         "burOak",
         "redMaple"
-      ]
+      ],
+      "gardenNote": "Plant prairie smoke and rough blazing star in sunny, well-drained openings. Use blue wood aster at the wooded edge and Canadian wild ginger in moister shade under the trees. On a larger lot, a bur oak can provide a broad canopy if given room away from the house."
     },
     "8.1.5": {
       "name": "Driftless Area",
@@ -948,7 +970,8 @@
         "whiteOak",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use sideoats grama and leadplant on rocky, open slopes. In a crevice or ledge with light shade and good drainage, try red columbine. A wet valley-bottom bed can support fox sedge and cardinal flower, well downhill from the dry-slope plants."
     },
     "8.1.6": {
       "name": "Southern Michigan/Northern Indiana Drift Plains",
@@ -985,7 +1008,8 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Pair prairie dropseed with rough blazing star on a sunny, drained rise. In a depression that stays moist after a storm, use swamp milkweed and blue vervain. Look at the yard a day or two after heavy rain to see where the line between those beds falls."
     },
     "8.1.7": {
       "name": "Northeastern Coastal Zone",
@@ -1008,7 +1032,8 @@
         "whiteOak",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "On sandy ground that gets salt spray, use seaside goldenrod in full sun. Inland, New Jersey tea can suit a sunny, well-drained bed within its local range, and foamflower fits humus-rich soil beneath a canopy. Keep northern blue flag for a freshwater low spot."
     },
     "8.1.8": {
       "name": "Acadian Plains and Hills",
@@ -1036,7 +1061,8 @@
         "aspen",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use bunchberry on cool, acidic soil under trees and blue wood aster near the brighter, drier edge. Northern blue flag and common boneset fit lower ground that stays moist. On a large lot, consider tamarack for sunny, cool, acidic ground with steady moisture."
     },
     "8.1.10": {
       "name": "Erie Drift Plain",
@@ -1065,7 +1091,8 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use woodland phlox and spotted geranium where trees cast light shade over moist, drained ground. Put wild bergamot on a brighter shoulder and fox sedge with great blue lobelia lower down, where heavier soil holds water between rains."
     },
     "8.2.1": {
       "name": "Southeastern Wisconsin Till Plains",
@@ -1101,7 +1128,8 @@
         "aspen",
         "burOak",
         "whiteOak"
-      ]
+      ],
+      "gardenNote": "Use purple prairie clover and prairie dropseed on a fully sunny, drained rise. Keep swamp milkweed for a moist open swale and plant eastern bottlebrush grass along the dappled edge of a nearby grove. If the yard is small, these three zones can fit along a single slope."
     },
     "8.2.2": {
       "name": "Huron/Erie Lake Plains",
@@ -1131,7 +1159,8 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Plant fox sedge in shallow depressions and add dense blazing star on the sunnier edge where the soil still holds moisture but drains. Use little bluestem on a raised, better-drained spot. On heavy soil, check where water stands before setting out plugs."
     },
     "8.2.3": {
       "name": "Central Corn Belt Plains",
@@ -1169,7 +1198,8 @@
         "burOak",
         "whiteOak",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "For an open prairie bed, use prairie dropseed with purple prairie clover in the driest part and add rattlesnake master where the soil holds a bit more moisture. Swamp milkweed fits a wet swale below the bed. Leave enough room around the dropseed for its arching clumps."
     },
     "8.2.4": {
       "name": "Eastern Corn Belt Plains",
@@ -1205,11 +1235,12 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Pair wild bergamot and prairie dropseed in a sunny, drained bed. Under the nearby canopy, use eastern waterleaf where soil stays moist and woodland phlox in brighter shade with good drainage. Fox sedge can take the runoff at the low end of the garden."
     },
     "8.3.1": {
       "name": "Northern Piedmont",
-      "scope": "The Northern Piedmont is the first rise of higher ground inland from the Atlantic Coastal Plain. Its bedrock varies from weathered crystalline rock to the red sandstone and shale of old rift basins. That variation helps explain why nearby hills can have very different soils, from shallow and stony on exposed slopes to deeper and better watered in creek valleys.\n\nMuch of this region became farmland or suburbs, yet stream corridors and wooded rocky slopes still hold patches of oak and hickory forest. Open fields and rocky outcrops receive full sun but can drain very differently, while lower stream terraces may flood in spring. Those differences are often more useful for choosing a planting site than the regional label alone.",
+      "scope": "The Northern Piedmont is the first rise of higher ground inland from the Atlantic Coastal Plain. Weathered crystalline rock and the red sandstone and shale of old rift basins leave very different soils on neighboring hills. Exposed slopes can be shallow and stony, while stream terraces collect deeper soil and sometimes flood in spring. Much of the region became farmland or suburbs, but oak and hickory woods still follow many stream corridors and rocky slopes.",
       "plants": [
         "njTea",
         "columbine",
@@ -1237,7 +1268,8 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use New Jersey tea and purple lovegrass on a sunny, well-drained bank. Beneath oaks, pair foamflower with spicebush where soil stays moist and use white wood aster in drier shade. In an open low spot that stays moist well after rain, try swamp milkweed or cardinal flower."
     },
     "8.3.2": {
       "name": "Interior River Valleys and Hills",
@@ -1276,7 +1308,8 @@
         "fringeTree",
         "whiteOak",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "Use little bluestem and leadplant on dry, open ground above the river valley. Below the slope, put inland sea oats in moist, drained shade and buttonbush at a sunny freshwater edge where it has room to grow. On small sites, cardinal flower can fill the wet spot with less space."
     },
     "8.3.3": {
       "name": "Interior Plateau",
@@ -1314,7 +1347,8 @@
         "whiteOak",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "For a sunny, rocky opening, try purple poppymallow with rough blazing star in freely drained soil. On the wooded side, tuck dwarf crested iris into a lightly shaded bed. Keep buttonbush for a wet depression or pond margin with room for a large shrub."
     },
     "8.3.4": {
       "name": "Piedmont",
@@ -1340,7 +1374,8 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use butterfly milkweed on a sunny bank where clay is well drained, or plant foxglove beardtongue where the soil is seasonally moist. Dwarf crested iris suits a lightly shaded edge, and Virginia sweetspire can take a moister spot lower down. Keep butterfly milkweed out of the swale itself."
     },
     "8.3.5": {
       "name": "Southeastern Plains",
@@ -1365,7 +1400,8 @@
         "cypress",
         "redMaple",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "Use spotted beebalm and purple lovegrass in sunny, sandy soil that dries between rains. On a damp woodland edge, try Virginia sweetspire, and put eastern rosemallow in open ground that stays moist. Check how long water lingers at the foot of the bed after a storm."
     },
     "8.3.6": {
       "name": "Mississippi Valley Loess Plains",
@@ -1388,7 +1424,8 @@
         "cottonwood",
         "cypress",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "Set white wild indigo in a sunny, drained opening on the bluff and add spicebush or dwarf crested iris on a moist, partly shaded slope. At the bottom, buttonbush fits a wet freshwater edge with ample space. Cardinal flower can occupy a smaller opening with similar moisture."
     },
     "8.3.7": {
       "name": "South Central Plains",
@@ -1410,7 +1447,8 @@
         "tickseed",
         "cypress",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "Use spotted beebalm and lanceleaf coreopsis in sunny, well-drained openings in the pine woods. Let coral honeysuckle climb a support at a bright woodland edge. Use Virginia sweetspire down where the soil stays moist, or buttonbush if the ground regularly floods and there is room for a large shrub."
     },
     "8.3.8": {
       "name": "East Central Texas Plains",
@@ -1426,7 +1464,8 @@
         "dwarfPalmetto",
         "purpleLoveGrass",
         "fringeTree"
-      ]
+      ],
+      "gardenNote": "On a dry, sunny rise, use sideoats grama and purple lovegrass where the soil drains. Eastern redbud can shade the edge of the planting once it matures. Tuck inland sea oats into moist shade downhill, and use buttonbush only in low ground that stays wet and has room for it."
     },
     "8.4.1": {
       "name": "Ridge and Valley",
@@ -1459,7 +1498,8 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Plant moss phlox on a sunny, freely draining bank. Put spicebush or foamflower in moist soil at the foot of a slope under trees, and use cardinal flower where freshwater keeps the soil damp. A single hillside yard can support all three plantings if you follow its drainage."
     },
     "8.4.2": {
       "name": "Central Appalachians",
@@ -1488,7 +1528,8 @@
         "whiteOak",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Try moss phlox on an open, rocky ledge and golden ragwort at a moister woodland edge where its spread is welcome. Woodland phlox fits a leafy, partly shaded bed with drainage, while great blue lobelia can take the wettest pocket below."
     },
     "8.4.3": {
       "name": "Western Allegheny Plateau",
@@ -1520,7 +1561,8 @@
         "redMaple",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use New Jersey tea in a sunny dry clearing, and let eastern waterleaf spread on moist shaded soil at the foot of the slope. On a floodplain-style garden bed, Virginia bluebells bring spring color and great blue lobelia can flower later where the soil stays moist."
     },
     "8.4.4": {
       "name": "Blue Ridge",
@@ -1545,7 +1587,8 @@
         "whiteOak",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "On a sunny, drained rock ledge, try moss phlox. In the moist, sheltered soil of a lower cove garden, pair foamflower and dwarf crested iris in part shade, and use northern blue flag at an open freshwater edge. Look for locally sourced plants from a similar elevation."
     },
     "8.4.5": {
       "name": "Ozark Highlands",
@@ -1580,7 +1623,8 @@
         "whiteOak",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Build a sunny glade planting around sideoats grama, rough blazing star and leadplant in shallow, well-drained soil. Along the cooler edge, use dwarf crested iris in part shade. Cardinal flower fits deep, moist soil at the base of the slope, away from the dry glade bed."
     },
     "8.4.6": {
       "name": "Boston Mountains",
@@ -1603,7 +1647,8 @@
         "whiteOak",
         "riverBirch",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Use little bluestem on an open, well-drained slope and woodland phlox under trees where the soil is deeper and moist. Give buttonbush room at a wet freshwater edge, or choose cardinal flower for a smaller opening with dependable moisture."
     },
     "8.4.7": {
       "name": "Arkansas Valley",
@@ -1626,7 +1671,8 @@
         "purpleConeflower",
         "fringeTree",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "Plant lanceleaf coreopsis and white wild indigo on a sunny, drained terrace. On lower ground, use inland sea oats along a shaded freshwater edge and blue vervain in an open, moist swale. A river birch can shade the wetter area if there is space for a large tree."
     },
     "8.4.8": {
       "name": "Ouachita Mountains",
@@ -1643,7 +1689,8 @@
         "sneezeweed",
         "fringeTree",
         "tickseed"
-      ]
+      ],
+      "gardenNote": "Use little bluestem and lanceleaf coreopsis on sunny, well-drained slopes. Beneath an open canopy, put woodland phlox in a cooler, moister pocket. In a bottomland garden that stays wet, use cardinal flower or common sneezeweed where they get adequate light."
     },
     "8.4.9": {
       "name": "Southwestern Appalachians",
@@ -1669,7 +1716,8 @@
         "whiteOak",
         "redMaple",
         "blackCherry"
-      ]
+      ],
+      "gardenNote": "Plant butterfly milkweed on a sunny, well-drained slope and put green-and-gold in part shade on a moister woodland edge. Virginia sweetspire suits a damp lower bed, while eastern rosemallow can take the open, wetter pocket within its local range."
     },
     "8.5.1": {
       "name": "Middle Atlantic Coastal Plain",
@@ -1697,7 +1745,8 @@
         "cypress",
         "redMaple",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "Near the coast, put seaside goldenrod on exposed, well-drained sand and consider beach plum for a sunny site within its local range. In a sheltered freshwater bed with acidic soil, use sweet pepperbush or inkberry. Put saltmarsh mallow only where wet coastal conditions suit it."
     },
     "8.5.2": {
       "name": "Mississippi Alluvial Plain",
@@ -1719,7 +1768,8 @@
         "cottonwood",
         "fringeTree",
         "riverBirch"
-      ]
+      ],
+      "gardenNote": "On a broad sunny floodplain lot, consider bald cypress where freshwater floods seasonally and pecan on a higher terrace with deep, moist soil. For a smaller bed, try cardinal flower in moist ground and inland sea oats along a shaded edge that drains between floods."
     },
     "8.5.3": {
       "name": "Southern Coastal Plain",
@@ -1744,7 +1794,8 @@
         "dwarfFothergilla",
         "seaPurslane",
         "saltMarshMallow"
-      ]
+      ],
+      "gardenNote": "In a sunny, sandy opening, try spotted beebalm or purple lovegrass. Use sweet pepperbush in moist, acidic soil with some shelter and scarlet rosemallow in sunny freshwater ground that stays wet. At a salt-exposed sandy site, seaside goldenrod fits better than the freshwater plants."
     },
     "8.5.4": {
       "name": "Atlantic Coastal Pine Barrens",
@@ -1761,7 +1812,8 @@
         "waxMyrtle",
         "purpleLoveGrass",
         "redMaple"
-      ]
+      ],
+      "gardenNote": "Give sweetfern and purple lovegrass sun and lean, freely draining sand. Put inkberry at a moister acidic edge and sweet pepperbush where the soil stays reliably damp. Keep the existing grade so the dry-sand plants stay above the low spots that collect water."
     },
     "9.2.1": {
       "name": "Aspen Parkland/Northern Glaciated Plains",
@@ -1787,7 +1839,8 @@
         "indianGrass",
         "plainsConeflower",
         "burOak"
-      ]
+      ],
+      "gardenNote": "Use prairie smoke and purple prairie clover on dry, sunny ground. Along the edge of an aspen grove, try Canadian anemone where the soil stays moist and there is space for it to spread. On a large lot, allow for quaking aspen to send up suckers beyond the original planting."
     },
     "9.2.2": {
       "name": "Lake Manitoba and Lake Agassiz Plain",
@@ -1809,7 +1862,8 @@
         "sneezeweed",
         "ironweed",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Try prairie dropseed and little bluestem on a rise that drains after spring rains. In a lower, moister bed, pair blue vervain with Canadian anemone where its spread is welcome. A bur oak needs room and a higher spot with good drainage."
     },
     "9.2.3": {
       "name": "Western Corn Belt Plains",
@@ -1842,7 +1896,8 @@
         "plainsConeflower",
         "burOak",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Plant purple prairie clover with leadplant in sunny, well-drained soil. Along a woodland edge, use eastern bottlebrush grass where shade increases. Give swamp milkweed and blue vervain the open part of a swale where moisture lasts longest."
     },
     "9.2.4": {
       "name": "Central Irregular Plains",
@@ -1870,7 +1925,8 @@
         "purpleConeflower",
         "plainsConeflower",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Use sideoats grama and rough blazing star in a sunny, drained opening. On lower ground near a stream or runoff path, put fox sedge in the wettest part with cardinal flower where the soil stays moist. Give a bur oak a broad, better-drained spot if you want a canopy."
     },
     "9.3.1": {
       "name": "Northwestern Glaciated Plains",
@@ -1893,7 +1949,8 @@
         "beeplant",
         "burOak",
         "scarletGlobemallow"
-      ]
+      ],
+      "gardenNote": "Pair blue grama and blanketflower on a sunny, quick-draining slope, and add prairie smoke in a gravelly pocket. Where a depression holds freshwater after snowmelt, use Canadian anemone if it has room to spread. Keep the grasses up on the drier shoulder."
     },
     "9.3.3": {
       "name": "Northwestern Great Plains",
@@ -1916,7 +1973,8 @@
         "rabbitbrush",
         "burOak",
         "scarletGlobemallow"
-      ]
+      ],
+      "gardenNote": "On dry clay or loam, western wheatgrass can form the grassy base of a planting. Add scarlet globemallow or prairie coneflower in sunny, drained openings. In the reliably moist ground of a broad floodplain, eastern cottonwood is an option if it has room well away from buildings."
     },
     "9.3.4": {
       "name": "Nebraska Sand Hills",
@@ -1936,7 +1994,8 @@
         "beeplant",
         "burOak",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Use sand bluestem and blanketflower on sunny, deep sand, sourcing seed from a similar sandy site. Plant blue vervain at a freshwater swale edge with steady moisture. Inland saltgrass belongs in a separate saline or alkaline low spot where its spread is welcome."
     },
     "9.4.1": {
       "name": "High Plains",
@@ -1958,7 +2017,8 @@
         "beeplant",
         "rabbitbrush",
         "scarletGlobemallow"
-      ]
+      ],
+      "gardenNote": "Try buffalograss or blue grama in a dry, sunny lawn or low meadow. Let scarlet globemallow or prairie coneflower break up the grass in well-drained openings. Water new plants to establish roots and keep them on a different schedule from plants in moist draws."
     },
     "9.4.2": {
       "name": "Central Great Plains",
@@ -1983,7 +2043,8 @@
         "beeplant",
         "burOak",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Use blue grama and sideoats grama to cover a sunny, dry bank, with leadplant where there is room for a low shrub. On the wetter shoulder of a swale, use switchgrass or blue vervain. Save any low ground that stays damp for the plants that can use the runoff."
     },
     "9.4.3": {
       "name": "Southwestern Tablelands",
@@ -2002,7 +2063,8 @@
         "chocolateFlower",
         "beeplant",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Use sideoats grama, blackfoot daisy and chocolate flower on sunny, fast-draining gravel. Where a lower patch is alkaline and periodically wet, use alkali sacaton if its mature clump will fit. Keep the gravel-bed plants above that drainage line."
     },
     "9.4.4": {
       "name": "Flint Hills",
@@ -2027,7 +2089,8 @@
         "plainsConeflower",
         "burOak",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Use little bluestem and leadplant on sunny, thin upland soil. Where the soil deepens and holds more water, let big bluestem grow with rattlesnake master, giving the tall grass room. Blue vervain belongs lower still, where a swale stays moist."
     },
     "9.4.5": {
       "name": "Cross Timbers",
@@ -2046,7 +2109,8 @@
         "spiderwort",
         "tickseed",
         "plainsConeflower"
-      ]
+      ],
+      "gardenNote": "Plant little bluestem and antelope horns milkweed in sunny, drained gaps between oaks. Inland sea oats can fill in where a shaded creekside bed stays moist, while post oak needs a dry, open spot with space for a canopy. Keep the shady bed and the dry opening on separate watering schedules."
     },
     "9.4.6": {
       "name": "Edwards Plateau",
@@ -2065,7 +2129,8 @@
         "chocolateFlower",
         "texasLantana",
         "rockPenstemon"
-      ]
+      ],
+      "gardenNote": "On a sunny ledge with shallow, fast-draining limestone soil, try sideoats grama and blackfoot daisy. Autumn sage adds a taller flowering plant on the same warm, drained ground. Put inland sea oats in moist, shaded soil near a freshwater draw, and save buttonbush for the wet edge."
     },
     "9.4.7": {
       "name": "Texas Blackland Prairies",
@@ -2088,7 +2153,8 @@
         "spiderwort",
         "plainsConeflower",
         "cottonwood"
-      ]
+      ],
+      "gardenNote": "Use big bluestem and rattlesnake master where an open clay site drains between storms. Switchgrass and blue vervain can take a lower swale with seasonal moisture. If you have room for a large tree, put pecan on a deep, moist floodplain terrace."
     },
     "9.5.1": {
       "name": "Western Gulf Coastal Plain",
@@ -2112,7 +2178,8 @@
         "beeblossom",
         "texasLantana",
         "cypress"
-      ]
+      ],
+      "gardenNote": "Use little bluestem and purple lovegrass on raised, sunny ground that dries between rains. In a freshwater swale, try switchgrass or common boneset. Where salt is the main stress, choose inland saltgrass in a low area with room for it to spread or seaside goldenrod on drained coastal sand."
     },
     "9.6.1": {
       "name": "Southern Texas Plains/Interior Plains and Hills with Xerophytic Shrub and Oak Forest",
@@ -2126,7 +2193,8 @@
         "blackfootDaisy",
         "plainsConeflower",
         "texasLantana"
-      ]
+      ],
+      "gardenNote": "Try sideoats grama and blackfoot daisy on open, fast-draining ground. Honey mesquite can cast light shade on a large hot site, but give its thorny branches space away from walkways. Use alkali sacaton where runoff temporarily wets a lower alkaline patch."
     },
     "10.1.2": {
       "name": "Columbia Plateau",
@@ -2445,7 +2513,8 @@
         "dwarfPalmetto",
         "seaPurslane",
         "saltMarshMallow"
-      ]
+      ],
+      "gardenNote": "On dry coastal sand, use seaside goldenrod or sea purslane within their local ranges. Choose saltmarsh mallow for a wet, brackish bed, or scarlet rosemallow for a sunny freshwater pocket. Check the water source before planting, especially near canals or tidal creeks."
     },
     "OC0106": {
       "name": "Hawaiʻi Tropical Moist Forest",
@@ -2487,7 +2556,7 @@
         "ulei",
         "aweoweo"
       ],
-      "gardenNote": "In suitable high-elevation, well-drained settings, consider island-appropriate pūkiawe or ʻōʻhelo ʻai. Ask a local native nursery about availability and provenance, and plan around what can be locally propagated. Leave native shrubland intact, especially where volcanic soils are thin or easily disturbed."
+      "gardenNote": "In suitable high-elevation, well-drained settings, consider island-appropriate pūkiawe or ʻōhelo ʻai. Ask a local native nursery about availability and provenance, and plan around what can be locally propagated. Leave native shrubland intact, especially where volcanic soils are thin or easily disturbed."
     },
     "OC0702": {
       "name": "Hawaiʻi Tropical Low Shrubland",

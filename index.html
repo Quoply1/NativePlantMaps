@@ -1751,11 +1751,9 @@
       selected.hidden=overview.hidden=!region;
       if(!region)return;
       document.getElementById('plant-selected-name').textContent=region.name;
-      const description=region.scope.split('\n\n').map(paragraph=>'<p>'+html(paragraph)+'</p>').join('');
-      const gardenNote=region.gardenNote
-        ?'<p class="ecoregion-garden-note"><strong>In the garden</strong> '+html(region.gardenNote)+'</p>'
-        :'';
-      document.getElementById('plant-region-description').innerHTML=description+gardenNote;
+      document.getElementById('plant-region-description').innerHTML=
+        '<p>'+html(region.scope)+'</p>'+
+        '<p class="ecoregion-garden-note"><strong>What to plant</strong> '+html(region.gardenNote)+'</p>';
       const source=document.getElementById('plant-region-source');
       const isHawaii=key.startsWith('OC');
       source.href=isHawaii?hawaiiSource:epaSource;
