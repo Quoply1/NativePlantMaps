@@ -70,8 +70,44 @@ function renderTrustDetails(v){
   const raw=v.sourceReview?.checkedOn||v.lastVerified||v.websiteProfile?.checkedOn||v.operationCheck?.checkedOn,date=/^\d{4}-\d{2}-\d{2}$/.test(raw||'')?raw:'';
   // Sourcing badges require an explicit claim with its own evidence link.
   const badges=(v.sourcingClaims||[]).filter(x=>x.label&&publicHttpUrl(x.url)).map(x=>'<a class="sourcing-badge" href="'+html(x.url)+'" target="_blank" rel="noreferrer">'+html(x.label)+'</a>').join('');
-  return '<div class="listing-trust">'+(date?'<p>Sources reviewed <time datetime="'+date+'">'+html(new Date(date+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}))+'</time></p>':'<p>Listing-specific check date not recorded.</p>')+badges+'<details><summary>What this listing confirms</summary><p>Linked sources document a native-plant offering. Other plants may be sold too; check each species’ local range, seed origin and current availability.</p></details></div>';
+  const checked=date?'<p>Sources reviewed <time datetime="'+date+'">'+html(new Date(date+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}))+'</time></p>':'';
+  return checked||badges?'<div class="listing-trust">'+checked+badges+'</div>':'';
 }
+function openContributionChooser(suggestionDialog){
+  const dialog=document.getElementById('community-dialog');
+  const body=document.getElementById('community-dialog-body');
+  document.getElementById('community-dialog-title').textContent='Suggest or review a place';
+  document.getElementById('community-dialog-description').textContent='';
+  body.innerHTML='<button type="button" class="plant-dialog-button" data-add-place>Suggest a new place</button>'+
+    '<div class="contribution-review"><label for="review-place-search">Find a place to review</label>'+
+    '<input id="review-place-search" type="search" placeholder="Nursery name or town" autocomplete="off">'+
+    '<p class="planning-note" id="review-place-status" role="status"></p><ul class="contribution-results"></ul></div>';
+  body.querySelector('[data-add-place]').addEventListener('click',()=>{
+    dialog.close();
+    suggestionDialog.showModal();
+    document.getElementById('sub-name').focus();
+  });
+  const search=body.querySelector('#review-place-search'),results=body.querySelector('.contribution-results');
+  const status=body.querySelector('#review-place-status');
+  search.addEventListener('input',()=>{
+    const query=search.value.toLowerCase().trim();
+    const words=query.split(/\s+/);
+    const matches=query.length<2?[]:vendors.filter(v=>{
+      const text=[v.name,v.area,v.state,stateLabels[v.state]].join(' ').toLowerCase();
+      return words.every(word=>text.includes(word));
+    }).sort((a,b)=>Number(b.name.toLowerCase().startsWith(query))-Number(a.name.toLowerCase().startsWith(query))||a.name.localeCompare(b.name));
+    status.textContent=query.length<2?'':!vendors.length?'The directory hasn’t loaded yet. Try again in a moment.':!matches.length?'No matching places. Try another name or town.':matches.length>8?'Showing the first 8 matches. Add a town or state to narrow your search.':'';
+    results.innerHTML=matches.slice(0,8).map(v=>'<li><button type="button" class="plant-dialog-button" data-review-place="'+html(v.id)+'"><strong>'+html(v.name)+'</strong><span>'+html([v.area,v.state].filter(Boolean).join(', '))+'</span></button></li>').join('');
+  });
+  results.addEventListener('click',event=>{
+    const target=event.target.closest('[data-review-place]');
+    if(!target)return;
+    openCommunityDialog(target.dataset.reviewPlace,'reviews');
+    body.querySelector('textarea[name="comment"]')?.focus();
+  });
+  if(!dialog.open)dialog.showModal();
+}
+
 function bindDirectoryExtras(root){
   root.querySelectorAll('.card').forEach(card=>{card.addEventListener('pointerenter',()=>highlightNursery(card.dataset.id,true));card.addEventListener('pointerleave',()=>highlightNursery(card.dataset.id,false));card.addEventListener('focusin',()=>highlightNursery(card.dataset.id,true));card.addEventListener('focusout',()=>highlightNursery(card.dataset.id,false));});
   root.querySelectorAll('[data-quick-report]').forEach(button=>button.addEventListener('click',()=>openQuickReport(button.dataset.vendorId,button.dataset.quickReport)));
