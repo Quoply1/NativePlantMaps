@@ -144,6 +144,9 @@ export default {
     if((request.method==="GET"||request.method==="HEAD")&&Object.hasOwn(ECOREGION_PAGES,path+"/")){
       return new Response(request.method==="HEAD"?null:ECOREGION_PAGES[path+"/"],{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=300","x-content-type-options":"nosniff"}});
     }
+    if((request.method==="GET"||request.method==="HEAD")&&url.pathname==="/google167de861c0a72184.html"){
+      return new Response(request.method==="HEAD"?null:__SITE_VERIFICATION__,{headers:{"content-type":"text/html; charset=utf-8"}});
+    }
     if((request.method==="GET"||request.method==="HEAD")&&path==="/sitemap.xml"){
       const paths=['/','/browse/',...Object.keys(STATIC_PAGES).filter(Boolean).map(code=>'/'+code.toLowerCase()+'/'),...Object.keys(ECOREGION_PAGES)];
       const xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>'<url><loc>https://nativeplantmaps.pages.dev'+p+'</loc></url>').join('')+'</urlset>';

@@ -61,7 +61,8 @@ const providerAssets = Object.fromEntries(await Promise.all(providerFiles.map(as
   {type:providerTypes[name.split('.').pop().toLowerCase()],...(embeddedProviderFiles.has(name)
     ? {data:(await readFile(resolve(root, 'assets/providers', name))).toString('base64')} : {})}
 ])));
-const worker = template.replace('__ECOREGION_PAGES__',()=>JSON.stringify(ecoregionPages)).replace('__STATIC_PAGES__',()=>JSON.stringify(staticPages)).replace('__PAGE__', () => JSON.stringify(html)).replace('__SEED__', () => JSON.stringify(seed)).replace('__FAVICON__', () => JSON.stringify(favicon)).replace('__PROVIDER_ASSETS__', () => JSON.stringify(providerAssets));
+const siteVerification = await readFile(resolve(root, 'google167de861c0a72184.html'), 'utf8');
+const worker = template.replace('__SITE_VERIFICATION__',()=>JSON.stringify(siteVerification)).replace('__ECOREGION_PAGES__',()=>JSON.stringify(ecoregionPages)).replace('__STATIC_PAGES__',()=>JSON.stringify(staticPages)).replace('__PAGE__', () => JSON.stringify(html)).replace('__SEED__', () => JSON.stringify(seed)).replace('__FAVICON__', () => JSON.stringify(favicon)).replace('__PROVIDER_ASSETS__', () => JSON.stringify(providerAssets));
 if (worker.includes('__PAGE__') || worker.includes('__SEED__') || worker.includes('__FAVICON__') || worker.includes('__PROVIDER_ASSETS__')) throw new Error('Worker template values were not embedded');
 const out = resolve(root, 'dist');
 await rm(out, { recursive: true, force: true });
