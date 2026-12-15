@@ -114,3 +114,34 @@ assert.equal(node('map-workspace').shown,true);
 assert.equal(locate.id,'both');
 assert.equal(locate.options.locateOnMap,true);
 console.log('Passed saved plant storage, count updates, and separate map and website actions for growers.');
+
+const areaButtons=Array.from({length:2},()=>({
+  hidden:true,
+  addEventListener(type,handler){assert.equal(type,'click');this.activate=handler;}
+}));
+assert.equal((page.match(/data-search-map-area hidden>Search this area<\/button>/g)||[]).length,2);
+context.document.querySelectorAll=selector=>selector==='[data-search-map-area]'?areaButtons:[];
+context.document.addEventListener=()=>{};
+node('provider-kind').addEventListener=()=>{};
+context.setInterval=()=>{};
+context.render=()=>{};
+context.refreshMapLayers=()=>{};
+context.setupConnectedExperience();
+const visibleBounds=[-90,42,-88,44];
+context.window.accessMap={
+  getCenter:()=>({lng:-89,lat:43}),getZoom:()=>7,
+  getBounds:()=>({getWest:()=>visibleBounds[0],getSouth:()=>visibleBounds[1],getEast:()=>visibleBounds[2],getNorth:()=>visibleBounds[3]})
+};
+node('map').clientWidth=600;
+context.mapWasMoved();
+assert.ok(areaButtons.every(button=>!button.hidden));
+areaButtons[0].activate();
+assert.deepEqual([...vm.runInContext('mapArea',context)],visibleBounds);
+assert.ok(areaButtons.every(button=>button.hidden));
+context.mapWasMoved();
+node('map').clientWidth=0;
+context.window.accessMap.getBounds=()=>{throw new Error('The hidden map should use its last visible bounds');};
+areaButtons[1].activate();
+assert.deepEqual([...vm.runInContext('mapArea',context)],visibleBounds);
+assert.ok(areaButtons.every(button=>button.hidden));
+console.log('Passed shared map and sidebar area search, including the mobile list with the map hidden.');

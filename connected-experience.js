@@ -4,7 +4,14 @@ const plantFilters={light:'',moisture:'',planttype:'',wildlife:''};
 const shoppingKey='nativeplantmaps-shopping-v1';
 function filtered(){return baseFiltered().filter(v=>(providerMode!=='garden'||isGardenStore(v))&&(providerMode!=='seasonal'||seasonalListing(v))&&(!mapArea||v.lat!=null&&v.lng!=null&&pointWithinArea(v.lng,v.lat,mapArea)));}
 function pointWithinArea(lng,lat,bounds){return lat>=bounds[1]&&lat<=bounds[3]&&(bounds[0]<=bounds[2]?lng>=bounds[0]&&lng<=bounds[2]:lng>=bounds[0]||lng<=bounds[2]);}
-function clearMapArea(){mapArea=null;manualMapPosition='';document.getElementById('search-map-area')?.setAttribute('hidden','');}
+let pendingMapBounds=null;
+function setAreaSearchVisible(visible){
+  document.querySelectorAll('[data-search-map-area]').forEach(button=>{button.hidden=!visible;});
+}
+function clearMapArea(){
+  mapArea=null;manualMapPosition='';pendingMapBounds=null;
+  setAreaSearchVisible(false);
+}
 function clearPlaceConnection(){++placeConnectionRequest;localEcoregion='';connectionStatus='';document.getElementById('place-summary').hidden=true;}
 async function connectPlaceToPlants(city){
   const request=++placeConnectionRequest;localEcoregion='';connectionStatus='Finding plants suited to this area…';renderPlaceSummary();
@@ -48,7 +55,8 @@ function mapWasMoved(){
   ++mapFrameRequest;
   const map=window.accessMap;if(map){const c=map.getCenter();manualMapPosition=['v',c.lng.toFixed(4),c.lat.toFixed(4),map.getZoom().toFixed(2)].join(',');}
   else manualMapPosition=['s',sketchView.x.toFixed(3),sketchView.y.toFixed(3),sketchView.w.toFixed(3),sketchView.h.toFixed(3)].join(',');
-  document.getElementById('search-map-area').hidden=false;scheduleDirectoryState();
+  pendingMapBounds=areaFromMap();
+  setAreaSearchVisible(true);scheduleDirectoryState();
 }
 function setupMapExperience(map){syncMapEcoregionSelection();map.addSource('directory-hover',{type:'geojson',data:{type:'FeatureCollection',features:[]}});map.addLayer({id:'directory-hover-ring',type:'circle',source:'directory-hover',paint:{'circle-color':'transparent','circle-radius':13,'circle-stroke-color':'#a34b24','circle-stroke-width':3}});map.on('moveend',event=>{if(event.originalEvent)mapWasMoved();});map.on('dragend',mapWasMoved);map.on('zoomend',event=>{if(event.originalEvent)mapWasMoved();});}
 function areaFromMap(){
@@ -240,11 +248,29 @@ function renderSales(){
   root.innerHTML=(upcoming.length?'<ul>'+upcoming.map(({v,e},i)=>'<li><strong>'+html(e.date)+(e.endDate&&e.endDate!==e.date?' – '+html(e.endDate):'')+'</strong> · <a href="'+html(publicHttpUrl(e.source))+'" target="_blank" rel="noreferrer">'+html(e.title||v.name)+'</a><p>'+html(e.location||v.address)+' · '+html(e.note||'Check current hours with the organizer.')+'</p> <button type="button" data-sale-calendar="'+i+'">Add to calendar</button></li>').join('')+'</ul>':'<p>No dated upcoming sales are confirmed for these filters.</p>')+'<details><summary>Seasonal growers with dates to check ('+undated.length+')</summary><ul>'+undated.map(v=>'<li>'+((nurseryPrimaryUrl(v))?'<a href="'+html(nurseryPrimaryUrl(v))+'" target="_blank" rel="noreferrer">'+html(v.name)+'</a>':html(v.name))+' · '+html(v.state)+'</li>').join('')+'</ul></details>';
   root.querySelectorAll('[data-sale-calendar]').forEach(button=>button.addEventListener('click',()=>{const {v,e}=upcoming[Number(button.dataset.saleCalendar)],url=URL.createObjectURL(new Blob([saleCalendar(v,e)],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download=v.id+'-sale.ics';a.click();URL.revokeObjectURL(url);}));
 }
+function searchVisibleMap(){
+  // In the mobile list, the hidden map can be resized after its last visible bounds.
+  const mapVisible=document.getElementById('map').clientWidth>0;
+  const bounds=mapVisible?areaFromMap():pendingMapBounds;
+  if(!bounds)return;
+  clearPlaceConnection();
+  nearbySearch=null;ecoregionSearch=null;stateSearch=null;listingSearch='';
+  document.getElementById('state-filter').value='';
+  document.getElementById('search').value='';
+  mapArea=bounds;pendingMapBounds=null;
+  renderPlantingProfile('');
+  selectedId=null;clusterFocusIds=null;currentPage=1;
+  document.getElementById('search-status').textContent='Showing nurseries in the visible map area.';
+  setAreaSearchVisible(false);
+  render();refreshMapLayers();
+  scheduleDirectoryState();
+}
+
 function setupConnectedExperience(){
   document.getElementById('provider-kind').addEventListener('change',event=>{providerMode=event.target.value;selectedId=null;currentPage=1;render();refreshMapLayers();scheduleDirectoryState();});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderSales()});setInterval(renderSales,15*60*1000);
   document.querySelectorAll('[data-directory-view]').forEach(button=>button.addEventListener('click',()=>setDirectoryView(button.dataset.directoryView)));
-  document.getElementById('search-map-area').addEventListener('click',()=>{const bounds=areaFromMap();clearPlaceConnection();nearbySearch=null;ecoregionSearch=null;stateSearch=null;listingSearch='';document.getElementById('state-filter').value='';document.getElementById('search').value='';mapArea=bounds;renderPlantingProfile('');selectedId=null;clusterFocusIds=null;currentPage=1;document.getElementById('search-status').textContent='Showing nurseries in the visible map area.';document.getElementById('search-map-area').hidden=true;render();refreshMapLayers();});
+  document.querySelectorAll('[data-search-map-area]').forEach(button=>button.addEventListener('click',searchVisibleMap));
   document.addEventListener('click',event=>{if(event.target.closest('[data-browse-nurseries]'))setDirectoryView('list');const link=event.target.closest('a[href^="#plant-"]');if(!link)return;const id=link.hash.slice(7);if(guideData.species[id]){Object.keys(plantFilters).forEach(key=>plantFilters[key]='');renderPlantingProfile(localEcoregion||selectedPlantingKey,'all');document.getElementById('state-info-tab').click();}});
 }
 
