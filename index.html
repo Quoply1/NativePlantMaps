@@ -784,20 +784,16 @@ body>footer{color:var(--muted);font-size:13px;line-height:1.5;border-color:var(-
   body>footer>span{max-width:none}
 }
 
-/* Match the map action in the directory and keep the two visit actions together. */
-.directory-header-actions{display:flex;align-items:flex-end;flex-direction:column;gap:8px}
-.directory-area-search,.visit-review-button{
+/* Keep the two nursery visit actions together. */
+.visit-review-button{
   min-height:44px;padding:8px 12px;border:1px solid var(--pine);border-radius:6px;
   background:var(--forest);color:#fff;font:650 14px/1.25 var(--site-font);cursor:pointer
 }
-.directory-area-search:hover,.visit-review-button:hover{background:var(--pine)}
-.directory-area-search[hidden]{display:none}
+.visit-review-button:hover{background:var(--pine)}
 .visit-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:start;gap:12px;margin-block:10px 12px}
 .visit-row .detail-section{overflow-wrap:anywhere}
 .visit-review-button{width:100%;max-width:12rem}
 @media(max-width:440px){
-  .workspace .dirhead{flex-wrap:wrap}
-  .directory-header-actions{align-items:center;flex-direction:row;flex-wrap:wrap}
   .visit-row{grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:8px}
   .visit-review-button{padding-inline:8px}
 }
@@ -887,10 +883,10 @@ body>footer{color:var(--muted);font-size:13px;line-height:1.5;border-color:var(-
     <section class="workspace" id="map-workspace" tabindex="-1" data-mobile-view="list" aria-label="Map and place directory">
       <div class="mapwrap">
         <div class="panelhead"><div><h2>Nursery map</h2></div></div>
-        <div class="mapbox"><button type="button" id="search-map-area" class="search-map-area" data-search-map-area hidden>Search this area</button><div id="map" role="application" aria-label="Interactive map of native plant sources across the United States"></div><div class="mapcontrols" aria-label="Map controls"><button id="zoom-in" type="button" aria-label="Zoom in">+</button><button id="zoom-out" type="button" aria-label="Zoom out">−</button><button id="reset-map" type="button" aria-label="Show all U.S. sources" title="Show all U.S. sources">⌂</button><button id="reset-map-filters" type="button" aria-label="Reset filters" title="Reset filters"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 7v6l-4 3v-9z"/><path d="m17 16 4 4m0-4-4 4"/></svg></button><button id="toggle-map-fullscreen" type="button" aria-label="Expand map" title="Expand map" aria-pressed="false">⛶</button></div><div class="maptip">Numbered circles group nurseries; dashed or gold-ringed pins are approximate.</div></div>
+        <div class="mapbox"><button type="button" id="search-map-area" class="search-map-area" hidden>Search this area</button><div id="map" role="application" aria-label="Interactive map of native plant sources across the United States"></div><div class="mapcontrols" aria-label="Map controls"><button id="zoom-in" type="button" aria-label="Zoom in">+</button><button id="zoom-out" type="button" aria-label="Zoom out">−</button><button id="reset-map" type="button" aria-label="Show all U.S. sources" title="Show all U.S. sources">⌂</button><button id="reset-map-filters" type="button" aria-label="Reset filters" title="Reset filters"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 7v6l-4 3v-9z"/><path d="m17 16 4 4m0-4-4 4"/></svg></button><button id="toggle-map-fullscreen" type="button" aria-label="Expand map" title="Expand map" aria-pressed="false">⛶</button></div><div class="maptip">Numbered circles group nurseries; dashed or gold-ringed pins are approximate.</div></div>
       </div>
       <div class="directory">
-        <div class="panelhead dirhead"><div><h2 id="directory-title">Providers across the U.S.</h2><p>Check hours, ordering options, and stock before visiting.</p><button type="button" id="clear-ecoregion" class="clear-cluster" hidden>Clear ecoregion</button><button type="button" id="clear-cluster-focus" class="clear-cluster" hidden>Show all locations</button></div><div class="directory-header-actions"><span id="resultCount" class="resultcount" aria-live="polite" aria-atomic="true">__INITIAL_COUNT__ providers</span><button type="button" class="directory-area-search" data-search-map-area hidden>Search this area</button></div></div>
+        <div class="panelhead dirhead"><div><h2 id="directory-title">Providers across the U.S.</h2><p>Check hours, ordering options, and stock before visiting.</p><button type="button" id="clear-ecoregion" class="clear-cluster" hidden>Clear ecoregion</button><button type="button" id="clear-cluster-focus" class="clear-cluster" hidden>Show all locations</button></div><span id="resultCount" class="resultcount" aria-live="polite" aria-atomic="true">__INITIAL_COUNT__ providers</span></div>
         <div id="cards" class="cards" aria-busy="true">__INITIAL_CARDS__</div><div class="loading-skeleton" aria-hidden="true"><span></span><span></span><span></span></div><p class="html-directory-link"><a href="/browse/">Browse the directory by state</a></p><nav id="pagination" class="pagination" aria-label="Directory pages" hidden></nav>
       </div>
     </section>
