@@ -3,7 +3,7 @@
 <head><script>document.documentElement.classList.add('has-js');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#c9e59f">
+  <meta name="theme-color" content="#dce9cf">
   <meta name="description" content="Find native plant nurseries, native-stock garden centers, seasonal plant sales, and community notes across the United States. Search by town or ZIP code and find native plants for your ecoregion.">
   <link rel="canonical" href="https://nativeplantmaps.pages.dev/">
   <meta property="og:type" content="website">
@@ -24,7 +24,7 @@
   <style>
     .explore-ecoregions{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;font-weight:700;color:#254c3c;text-underline-offset:3px}
 
-    :root{--site-font:Roboto,system-ui,sans-serif;--forest:#183e35;--pine:#285b4b;--moss:#66836a;--lime:#dbe5be;--paper:#e8efe5;--white:#fbfcf8;--ink:#203b30;--muted:#66766d;--line:#b8c9b3;--gold:#d99537;--red:#a8563e;--shadow:0 8px 26px rgba(26,54,44,.09);--map-panel:#dce8d8}
+    :root{--site-font:Roboto,system-ui,sans-serif;--forest:#1d4032;--pine:#2c5944;--moss:#627c60;--lime:#dce9cf;--paper:#f6f5ee;--white:#fffefa;--ink:#263b31;--muted:#4e6256;--line:#c5d1c1;--gold:#d99537;--red:#a8563e;--shadow:0 8px 26px rgba(26,54,44,.09);--map-panel:#eaf1e5}
     *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 var(--site-font)}button,input,textarea{font:inherit}a{color:#28614e}a:hover{color:#173d34}
     .topline{height:7px;background:linear-gradient(90deg,#426b52 0 26%,#b7c893 26% 48%,#d79d52 48% 62%,#426b52 62%)}
     header{background:var(--forest);color:#f9f7ef;padding:25px max(28px,calc((100vw - 1480px)/2)) 22px;position:relative;overflow:hidden}
@@ -42,7 +42,7 @@
     @media(max-width:900px){main{padding:18px 16px 34px}.workspace{grid-template-columns:1fr}.mapbox{height:420px}.directory{min-height:auto}.cards{max-height:none}.toolbar{align-items:flex-start;flex-direction:column}.toolactions{width:100%}.city-search{flex:1;width:auto}.search{flex:1;width:auto}.summary{gap:7px}.stat{padding:10px}.below{grid-template-columns:1fr}header{padding-left:18px;padding-right:18px}footer{padding-left:16px;padding-right:16px}}
     @media(max-width:520px){.headnav{gap:10px}.headnav :is(a,.nav-suggest){font-size:11px}.formgrid{grid-template-columns:1fr}.formfield.full{grid-column:auto}.toolactions{flex-wrap:wrap}.datepill{display:none}.hero{margin-top:29px}.hero p{font-size:14px}.summary{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}.mapbox{height:360px}.mapkey{margin-top:5px}.panelhead{display:block}.mapkey{gap:7px}.filters{gap:6px}.filter{padding:7px 9px;font-size:11px}.toolactions{gap:6px}.export{padding:0 9px}}
     /* Field-atlas visual system */
-    :root{--forest:#183e35;--pine:#285b4b;--moss:#66836a;--lime:#dbe5be;--paper:#e8efe5;--white:#fbfcf8;--ink:#203b30;--muted:#66766d;--line:#b8c9b3;--gold:#d99537;--red:#a8563e;--shadow:0 8px 26px rgba(26,54,44,.09);--map-panel:#dce8d8}
+    :root{--forest:#1d4032;--pine:#2c5944;--moss:#627c60;--lime:#dce9cf;--paper:#f6f5ee;--white:#fffefa;--ink:#263b31;--muted:#4e6256;--line:#c5d1c1;--gold:#d99537;--red:#a8563e;--shadow:0 8px 26px rgba(26,54,44,.09);--map-panel:#eaf1e5}
     body{background-color:var(--paper);color:#252c27;font-family:var(--site-font)}
     .topline{height:5px;background:#b8713d}
     header{padding:20px max(32px,calc((100vw - 1520px)/2)) 34px;background:#203a31;isolation:isolate}
@@ -681,11 +681,11 @@
 /* Align the introduction and filters so search reads as one task. */
 .home-search.search-shell{padding:0 clamp(14px,3vw,36px) 18px!important}
 .home-search .home-intro,.home-search .toolbar{width:min(100%,1236px)!important;margin-inline:auto!important}
-.home-intro{display:grid;grid-template-columns:minmax(0,3fr) minmax(180px,1fr);align-items:center;gap:clamp(18px,5vw,72px);padding:clamp(32px,5vw,64px) 0 clamp(24px,4vw,44px)}
+.home-intro{display:grid;grid-template-columns:minmax(0,3fr) minmax(190px,1fr);align-items:center;gap:clamp(18px,4vw,58px);padding:clamp(28px,4vw,52px) 0 24px}
 .home-intro-copy{min-width:0}
-.home-intro h1{max-width:18ch;margin:0;color:var(--forest);font:500 clamp(33px,4.6vw,61px)/1.05 var(--site-font);letter-spacing:-.035em}
+.home-intro h1{max-width:18ch;margin:0;color:var(--forest);font:500 clamp(34px,4.2vw,58px)/1.08 var(--site-font);letter-spacing:-.035em}
 .home-intro-copy>p:not(.searchstatus){max-width:54ch;margin:14px 0 20px;color:#405747;font:400 clamp(15px,1.35vw,17px)/1.5 var(--site-font)}
-.home-intro-art{display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.5vw,22px);margin:auto;width:min(100%,305px)}
+.home-intro-art{display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.5vw,18px);margin:auto;width:min(100%,310px);padding:12px;border-radius:18px;background:#edf1e2}
 .intro-sprig{display:block;min-width:0;width:44%;height:clamp(128px,17vw,220px);object-fit:contain;mix-blend-mode:multiply}
 .intro-sprig-left{transform:translateY(10px)}
 .home-search-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(125px,155px) auto;gap:8px;align-items:stretch;max-width:710px}
@@ -694,8 +694,8 @@
 .home-search-row #search-area:enabled:hover{background:var(--pine)!important;border-color:var(--pine)!important}
 .home-search-row :is(#search,#search-radius,#search-area):focus-visible{outline:2px solid var(--pine);outline-offset:2px}
 .home-intro .searchstatus{margin:9px 0 0;text-align:left;font:400 13px/1.5 var(--site-font)}
-.home-search.search-shell .toolbar{padding:0!important;border:0;gap:12px!important}
-.home-search .directory-filters{padding-top:16px}
+.home-search.search-shell .toolbar{padding:14px clamp(12px,2vw,20px)!important;border:1px solid var(--line);border-radius:10px;background:var(--white);gap:12px!important}
+.home-search .directory-filters{padding:0;border:0;grid-template-columns:minmax(max-content,1fr) repeat(3,minmax(130px,170px))}
 .site-header .brandrow{width:min(100%,1236px);max-width:none;margin-inline:auto;padding-inline:0}
 .site-wordmark{color:#fffdf3;text-decoration:none;font:700 clamp(20px,2vw,25px)/1.15 var(--site-font);letter-spacing:-.025em}
 .site-wordmark:hover{color:#e6efd8}
@@ -730,14 +730,14 @@
 @media(max-width:520px){.home-intro-tools .contribute-button{width:100%}}
 
 /* Shared brand and press feedback for the directory and planting tools. */
-.site-header{background:#c9e59f;color:#203d23;border-bottom:1px solid #a6c77f}
+.site-header{background:var(--lime);color:var(--forest);border-bottom:1px solid #becfb4}
 .site-header .brandrow,.site-header .brand{align-items:center!important}
 .site-header .brand{display:inline-flex;width:auto;gap:10px;flex:none}
 .site-header .brandmark{display:block;width:40px;height:40px;border-radius:8px;background:none}
 .site-header .site-wordmark{color:#203d23;font-weight:750;letter-spacing:-.02em}
 .site-header .headnav{gap:4px 8px!important}
 .site-header .headnav a{display:inline-flex;align-items:center;min-height:40px;padding:6px 9px;color:#203d23;font-size:14px}
-.site-header .headnav a:hover{background:#b4d484;color:#203d23;border-radius:5px;text-decoration:none}
+.site-header .headnav a:hover{background:#c9ddbc;color:#203d23;border-radius:5px;text-decoration:none}
 .home-intro h1{font-weight:750;line-height:1.04;letter-spacing:-.035em;max-width:21ch}
 .site-wordmark:hover{color:#183e35;text-decoration:underline;text-underline-offset:4px}
 body :is(button:not(:disabled),.explore-ecoregions,.plant-dialog-button,.nursery-website):not(.maplibregl-ctrl button,.maplibregl-popup-close-button,.marker,.tab,.listing-pin){
@@ -755,6 +755,39 @@ body :is(button,a,select):focus-visible{outline:2px solid #244d2a;outline-offset
   .site-header .headnav a{min-height:44px}
   .site-header .headnav a:first-child{margin-inline-start:-9px}
 }
+
+/* Align the reading width and keep controls with the task they affect. */
+.home-search.search-shell{background:var(--paper)!important;border-bottom:0;padding-bottom:20px!important}
+#directory,body>footer{max-width:1308px;padding-inline:clamp(14px,3vw,36px)}
+.workspace:not(.map-fullscreen){margin-top:0!important;gap:16px!important}
+.workspace .panelhead{border-bottom:1px solid var(--line)}
+.workspace .panelhead h2{color:var(--forest);font-weight:700!important}
+.workspace .panelhead p,.card .desc{color:var(--muted);font-size:14px!important}
+.card .cardplace,.resultcount{color:var(--muted);font-size:13px!important}
+.card.selected{background:var(--map-panel)}
+.directory>.html-directory-link{margin:0;padding:12px 20px;border-top:1px solid var(--line);font-size:14px}
+.directory-filters button:hover{background:var(--map-panel)}
+.directory-filters button[aria-pressed="true"]:hover{background:var(--pine)}
+#site-resources{background:var(--white);border:1px solid var(--line);border-radius:10px}
+#site-resources .info-tabbar{padding-inline:clamp(8px,2vw,22px);border-bottom:1px solid var(--line)}
+#site-resources .info-panel{padding-inline:clamp(14px,3vw,30px)}
+#site-resources #state-info-panel{padding-inline:clamp(14px,3vw,30px)!important;border:0;background:var(--white)}
+#flora-guide .flora-heading{display:block;margin-bottom:12px}
+#flora-guide .flora-heading p{margin:6px 0 0;color:var(--muted);font-size:16px!important}
+#flora-guide .directory-plant-actions{margin-bottom:22px}
+#flora-guide .ecoregion-overview{background:var(--map-panel)}
+body>footer{color:var(--muted);font-size:13px;line-height:1.5;border-color:var(--line)}
+@media(max-width:900px){
+  .home-search .directory-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:520px){
+  .home-intro-tools .contribute-button{width:auto;min-height:44px}
+  .home-search .directory-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-search .directory-filter-group:last-child{grid-column:1/-1}
+  .home-search .directory-filter-group:last-child button{width:auto}
+  .home-search .directory-evidence-options button{min-width:0;white-space:normal}
+  body>footer>span{max-width:none}
+}
 </style>
 </head>
 <body>
@@ -763,14 +796,14 @@ body :is(button,a,select):focus-visible{outline:2px solid #244d2a;outline-offset
   <header class="site-header">
     <div class="brandrow">
       <a class="brand site-wordmark" href="/"><img class="brandmark" src="/favicon.svg" width="40" height="40" alt="">NativePlantMaps</a>
-      <nav class="headnav" aria-label="Main navigation"><a href="#directory">Map & directory</a><a href="#flora-guide">What to plant</a><a href="#about">About the map</a></nav>
+      <nav class="headnav" aria-label="Main navigation"><a href="#directory">Nursery directory</a><a href="#flora-guide">What to plant</a><a href="#about">About the map</a></nav>
     </div>
     </header>
   <section class="search-shell home-search" aria-label="Search and filters">
     <div class="home-intro">
       <div class="home-intro-copy">
         <h1>Find native plant nurseries near you</h1>
-        <p>Search a town or ZIP code to find nearby growers, garden centers, and seasonal plant sales.</p>
+        <p>Search by town or ZIP code to find growers, garden centers, and seasonal plant sales.</p>
         <div class="home-intro-tools">
           <div class="home-search-row" role="search" aria-label="Find nurseries">
             <div class="city-search"><label class="visually-hidden" for="search">Search by town, ZIP, state, ecoregion or nursery</label><input id="search" class="search" disabled type="search" placeholder="Madison, WI or 53703" aria-label="Search by city, ZIP, state, ecoregion or nursery" autocomplete="off" aria-autocomplete="list" aria-controls="city-suggestions"><div id="city-suggestions" class="city-suggestions" role="listbox" hidden></div></div>
@@ -812,10 +845,6 @@ body :is(button,a,select):focus-visible{outline:2px solid #244d2a;outline-offset
               <button id="ecoregion-toggle" type="button" aria-pressed="false">EPA ecoregions</button>
             </div>
           </div>
-          <div class="directory-plant-actions" role="group" aria-label="Plant guide">
-            <button type="button" class="find-ecoregion" data-find-ecoregion aria-haspopup="dialog" aria-controls="ecoregion-finder" disabled>Find my ecoregion</button><a class="explore-ecoregions" href="#flora-guide">Explore Ecoregion Plants</a>
-            <button type="button" class="saved-plant-button" data-open-saved-plants aria-haspopup="dialog" aria-controls="community-dialog">Saved plants (0)</button>
-          </div>
           <p class="search-attribution">Town suggestions use <a href="https://open-meteo.com/en/docs/geocoding-api" target="_blank" rel="noreferrer">GeoNames via Open-Meteo</a>; ZIP lookups use <a href="https://docs.zippopotam.us/docs/getting-started/" target="_blank" rel="noreferrer">Zippopotam.us</a>.</p>
               
     </div>
@@ -848,8 +877,8 @@ body :is(button,a,select):focus-visible{outline:2px solid #244d2a;outline-offset
         <div class="mapbox"><button type="button" id="search-map-area" class="search-map-area" hidden>Search this area</button><div id="map" role="application" aria-label="Interactive map of native plant sources across the United States"></div><div class="mapcontrols" aria-label="Map controls"><button id="zoom-in" type="button" aria-label="Zoom in">+</button><button id="zoom-out" type="button" aria-label="Zoom out">−</button><button id="reset-map" type="button" aria-label="Show all U.S. sources" title="Show all U.S. sources">⌂</button><button id="reset-map-filters" type="button" aria-label="Reset filters" title="Reset filters"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 7v6l-4 3v-9z"/><path d="m17 16 4 4m0-4-4 4"/></svg></button><button id="toggle-map-fullscreen" type="button" aria-label="Expand map" title="Expand map" aria-pressed="false">⛶</button></div><div class="maptip">Numbered circles group nurseries; dashed or gold-ringed pins are approximate.</div></div>
       </div>
       <div class="directory">
-        <div class="panelhead dirhead"><div><h2 id="directory-title">Providers across the U.S.</h2><p>Nursery websites appear first. Check current hours, ordering options and stock before visiting.</p><button type="button" id="clear-ecoregion" class="clear-cluster" hidden>Clear ecoregion</button><button type="button" id="clear-cluster-focus" class="clear-cluster" hidden>Show all locations</button></div><span id="resultCount" class="resultcount" aria-live="polite" aria-atomic="true">__INITIAL_COUNT__ providers</span></div>
-        <div id="cards" class="cards" aria-busy="true">__INITIAL_CARDS__</div><div class="loading-skeleton" aria-hidden="true"><span></span><span></span><span></span></div><p class="html-directory-link"><a href="/browse/">Browse the full text directory by state</a></p><nav id="pagination" class="pagination" aria-label="Directory pages" hidden></nav>
+        <div class="panelhead dirhead"><div><h2 id="directory-title">Providers across the U.S.</h2><p>Check hours, ordering options, and stock before visiting.</p><button type="button" id="clear-ecoregion" class="clear-cluster" hidden>Clear ecoregion</button><button type="button" id="clear-cluster-focus" class="clear-cluster" hidden>Show all locations</button></div><span id="resultCount" class="resultcount" aria-live="polite" aria-atomic="true">__INITIAL_COUNT__ providers</span></div>
+        <div id="cards" class="cards" aria-busy="true">__INITIAL_CARDS__</div><div class="loading-skeleton" aria-hidden="true"><span></span><span></span><span></span></div><p class="html-directory-link"><a href="/browse/">Browse the directory by state</a></p><nav id="pagination" class="pagination" aria-label="Directory pages" hidden></nav>
       </div>
     </section>
     <section id="seasonal-sales" class="seasonal-view"><details><summary>Seasonal sales &amp; events</summary><p>Dates appear only when confirmed in a source. Undated seasonal growers are listed separately; check their sale pages.</p><div id="sale-results"></div></details></section><section id="selected-state-resources" class="selected-state-resources" aria-live="polite" hidden>
@@ -863,12 +892,19 @@ body :is(button,a,select):focus-visible{outline:2px solid #244d2a;outline-offset
       </div>
       <div class="info-panel" id="state-info-panel" role="tabpanel" aria-labelledby="state-info-tab">
     <section id="flora-guide" class="flora-guide" aria-labelledby="flora-title">
-      <div class="flora-heading"><div><h2 id="flora-title">What to plant here</h2><p>Find your ecoregion with a town or ZIP, or choose an area on the map. <a href="/ecoregions/">Browse all regional planting guides</a>.</p></div></div>
+      <div class="flora-heading">
+        <h2 id="flora-title">What to plant here</h2>
+        <p>Find your ecoregion by town or ZIP, or choose one on the map below.</p>
+      </div>
+      <div class="directory-plant-actions" role="group" aria-label="Plant guide tools">
+            <button type="button" class="find-ecoregion" data-find-ecoregion aria-haspopup="dialog" aria-controls="ecoregion-finder" disabled>Find my ecoregion</button><a class="explore-ecoregions" href="/ecoregions/">Browse regional guides</a>
+            <button type="button" class="saved-plant-button" data-open-saved-plants aria-haspopup="dialog" aria-controls="community-dialog">Saved plants (0)</button>
+          </div>
       <div class="ecoregion-selected" id="plant-selected-ecoregion" hidden>
         <p role="status">Selected ecoregion<strong id="plant-selected-name"></strong></p>
         <a class="plant-dialog-button" id="plant-recommendations-link" href="#planting-profile">View plant recommendations</a>
       </div>
-      <div class="ecoregion-picker"><button type="button" class="find-ecoregion" data-find-ecoregion aria-haspopup="dialog" aria-controls="ecoregion-finder" disabled>Find my ecoregion</button>
+      <div class="ecoregion-picker">
         <p class="eco-region-title" id="plant-region-title">Which part of the U.S. are you in?</p>
         <div class="eco-regions" id="plant-regions" role="group" aria-labelledby="plant-region-title"></div>
         <div class="ecoregion-map-layout">

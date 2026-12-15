@@ -18,15 +18,30 @@ function renderTextPage(title, path, description, content) {
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400..800&amp;display=swap">
 <style>
-body{margin:0;background:#faf8f0;color:#243e33;font:16px/1.6 Roboto,system-ui,sans-serif}
-header{background:#c9e59f;border-bottom:1px solid #a6c77f}
-.brand,main{max-width:900px;margin:auto;padding:0 22px}
-.brand{display:flex;align-items:center;gap:10px;padding-block:12px;font-weight:750;color:#203d23;text-decoration:none}
-main{margin-block:30px 50px}h1,h2,h3{line-height:1.2}a{color:#245a42;text-underline-offset:3px}
-nav{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.card{padding:22px 0;border-top:1px solid #c5cebc}
-.cardtitle{margin:0;font-size:22px}.meta{font-size:14px;color:#4d6050}
-.regions{padding-left:22px;columns:2;column-gap:30px}.regions li{break-inside:avoid;margin-bottom:8px}
-.plants li{margin-bottom:12px}.plants span{display:block;color:#4d6050}main>p{max-width:72ch}
+body{margin:0;background:#f6f5ee;color:#263b31;font:16px/1.6 Roboto,system-ui,sans-serif}
+header{background:#dce9cf;border-bottom:1px solid #becfb4}
+.brand,main{width:min(calc(100% - 36px),900px);margin-inline:auto}
+.brand{display:flex;align-items:center;gap:10px;min-height:58px;font-weight:750;color:#1d4032;text-decoration:none}
+main{margin-block:clamp(24px,5vw,54px) 56px}
+h1,h2,h3{color:#1d4032;line-height:1.18}
+h1{max-width:26ch;margin:0 0 14px;font-size:clamp(32px,5vw,48px);letter-spacing:-.02em}
+h2{margin:32px 0 12px}
+a{color:#245a42;text-underline-offset:3px}
+a:hover{color:#1d4032;text-decoration-thickness:2px}
+main>p{max-width:68ch}
+nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin:18px 0}
+nav[aria-label="Browse states"]{padding:14px;border:1px solid #c5d1c1;background:#fffefa;border-radius:8px}
+nav[aria-label="Browse states"] a{padding:2px 6px}
+nav a[aria-current="page"]{background:#eaf1e5;border-radius:4px;font-weight:700}
+.card{padding:20px 0;border-top:1px solid #c5d1c1}
+.card p{margin:8px 0;max-width:68ch}
+.cardtitle{margin:0;font-size:22px}
+.meta,footer{font-size:14px;color:#4e6256}
+.regions,.plants{padding:16px 24px 16px 40px;border:1px solid #c5d1c1;border-radius:8px;background:#fffefa}
+.regions{columns:2;column-gap:32px}
+.regions li{break-inside:avoid;margin-bottom:8px}
+.plants li+li{margin-top:12px;padding-top:12px;border-top:1px solid #e2e9de}
+.plants span{display:block;color:#4e6256}
 :focus-visible{outline:2px solid #244d2a;outline-offset:3px}
 @media(max-width:600px){.regions{columns:1}}
 </style></head><body><header><a class="brand" href="/"><img src="/favicon.svg" width="40" height="40" alt="">NativePlantMaps</a></header>
@@ -41,7 +56,7 @@ export function renderTextDirectory(vendors, code='') {
   const stateLinks=Object.entries(states).sort((a,b)=>a[1].localeCompare(b[1])).map(([id,name])=>'<a href="/'+id.toLowerCase()+'/" '+(id===code?'aria-current="page"':'')+'>'+escape(name)+'</a>').join('');
   return renderTextPage(title,path,description,`
 <h1>${escape(title)}</h1><p>${places.length} sources. This directory works without JavaScript.</p>
-<p><a href="/">Open the nursery map</a> · <a href="/ecoregions/">Regional planting guides</a></p>
+<nav aria-label="Directory resources"><a href="/">Open the nursery map</a><a href="/ecoregions/">Regional planting guides</a></nav>
 <nav aria-label="Browse states"><a href="/browse/">All states</a>${stateLinks}</nav>
 ${code?'<p><a href="/?state='+code+'">View '+escape(states[code])+' on the map</a></p>':''}
 ${places.map(card).join('')}
@@ -58,7 +73,7 @@ export function renderEcoregionPages(guide) {
   const pages={'/ecoregions/':renderTextPage('Native plants by ecoregion','/ecoregions/',
     'Find local native plants and practical planting advice for 108 U.S. ecoregions.',
     `<h1>Native plants by ecoregion</h1><p>Choose a region to see native plants and where to grow them.</p>
-<p><a href="/#flora-guide">Find your ecoregion on the map</a> · <a href="/browse/">Browse native plant nurseries</a></p>
+<nav aria-label="Plant guide resources"><a href="/#flora-guide">Find your ecoregion on the map</a><a href="/browse/">Browse native plant nurseries</a></nav>
 <ul class="regions">${regionList}</ul>`)};
   for(const [key,region] of regions){
     const path=ecoregionPath(region.name);
