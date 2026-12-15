@@ -15,6 +15,23 @@ const states=JSON.parse(read('state-labels.json'));
 for(const code of Object.keys(states)){const r=await worker.fetch(new Request('https://test/'+code.toLowerCase()+'/'),{});assert.equal(r.status,200);const content=await r.text();assert.match(content,/works without JavaScript/);for(const v of vendors.filter(v=>v.state===code))assert.ok(content.includes('id="nursery-'+v.id+'"'),v.id);assert.ok(!/<script/.test(content));}
 const full=await(await worker.fetch(new Request('https://test/browse/'),{})).text();assert.equal((full.match(/id="nursery-/g)||[]).length,580);
 const sitemap=await(await worker.fetch(new Request('https://test/sitemap.xml'),{})).text();assert.match(sitemap,/\/wi\//);assert.equal((await worker.fetch(new Request('https://test/zz/'),{})).status,404);
+assert.match(page,/href="\/ecoregions\/"/);
+const guideUrls=[...sitemap.matchAll(/<loc>(https:\/\/nativeplantmaps\.pages\.dev\/ecoregions\/[^<]+)<\/loc>/g)].map(match=>match[1]);
+assert.equal(new Set(guideUrls).size,Object.keys(guide.regions).length);
+const regionIndex=await(await worker.fetch(new Request('https://test/ecoregions/'),{})).text();
+assert.match(regionIndex,/<h1>Native plants by ecoregion<\/h1>/);
+for(const url of guideUrls){
+  assert.ok(regionIndex.includes('href="'+new URL(url).pathname+'"'));
+  const response=await worker.fetch(new Request(url),{});
+  assert.equal(response.status,200);
+  const content=await response.text();
+  assert.ok(content.includes('<link rel="canonical" href="'+url+'">'));
+  assert.match(content,/<h2>What to plant<\/h2><p>.+<\/p>/);
+  const key=decodeURIComponent(content.match(/href="\/\?garden=([^#]+)#flora-guide"/)[1]);
+  assert.match(content,/<h1>Native plants for /);
+  assert.ok(content.includes(guide.species[guide.regions[key].plants[0]][1]));
+}
+assert.equal((await worker.fetch(new Request('https://test/ecoregions/missing/'),{})).status,404);
 let exportedBlob,downloadName='';const downloadURL={createObjectURL(blob){exportedBlob=blob;return 'blob:test'},revokeObjectURL(){}};const nodes=new Map();const node=id=>{if(!nodes.has(id))nodes.set(id,{dataset:{},hidden:true,innerHTML:'',textContent:'',setAttribute(k,v){this[k]=v},querySelectorAll(){return []},getAttribute(){return 'true'},click(){}});return nodes.get(id)};
 let base=vendors,features=[],requested=[],profiles=[],frameCount=0;
 const memory=new Map(),context=vm.createContext({URL:Object.assign(URL,downloadURL),URLSearchParams,Math,Number,Date,Set,Map,JSON,Blob,TextEncoder,guideData:guide,baseFiltered:()=>base,seasonalListing:v=>v.category==='seasonal',isGardenStore:v=>/garden center/i.test(v.name),

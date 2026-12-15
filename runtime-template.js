@@ -1,4 +1,5 @@
 const STATIC_PAGES = __STATIC_PAGES__;
+const ECOREGION_PAGES = __ECOREGION_PAGES__;
 const PAGE = __PAGE__;
 const FAVICON = __FAVICON__;
 const PROVIDER_ASSETS = __PROVIDER_ASSETS__;
@@ -140,8 +141,17 @@ export default {
     }
     if(request.method==="GET"&&(path==="/browse"||/^\/[a-z]{2}$/.test(path))){const code=path==='/browse'?'':path.slice(1,3).toUpperCase();return STATIC_PAGES[code]?new Response(STATIC_PAGES[code],{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=300","x-content-type-options":"nosniff"}}):json({error:"State not found."},404);}
     if(request.method==="GET"&&path==="/social-preview.png"&&env.ASSETS)return env.ASSETS.fetch(request);
-    if(request.method==="GET"&&path==="/sitemap.xml")return new Response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/browse/',...Object.keys(STATIC_PAGES).filter(Boolean).map(code=>'/'+code.toLowerCase()+'/')].map(p=>'<url><loc>https://nativeplantmaps.pages.dev'+p+'</loc></url>').join('')+'</urlset>',{headers:{'content-type':'application/xml'}});
-    if(request.method==="GET"&&path==="/robots.txt")return new Response('User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nSitemap: https://nativeplantmaps.pages.dev/sitemap.xml\n');
+    if((request.method==="GET"||request.method==="HEAD")&&Object.hasOwn(ECOREGION_PAGES,path+"/")){
+      return new Response(request.method==="HEAD"?null:ECOREGION_PAGES[path+"/"],{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=300","x-content-type-options":"nosniff"}});
+    }
+    if((request.method==="GET"||request.method==="HEAD")&&path==="/sitemap.xml"){
+      const paths=['/','/browse/',...Object.keys(STATIC_PAGES).filter(Boolean).map(code=>'/'+code.toLowerCase()+'/'),...Object.keys(ECOREGION_PAGES)];
+      const xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>'<url><loc>https://nativeplantmaps.pages.dev'+p+'</loc></url>').join('')+'</urlset>';
+      return new Response(request.method==="HEAD"?null:xml,{headers:{'content-type':'application/xml; charset=utf-8'}});
+    }
+    if((request.method==="GET"||request.method==="HEAD")&&path==="/robots.txt"){
+      return new Response(request.method==="HEAD"?null:'User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nSitemap: https://nativeplantmaps.pages.dev/sitemap.xml\n',{headers:{'content-type':'text/plain; charset=utf-8'}});
+    }
     if(request.method==="GET"&&(path==="/"||path==="/index.html"))return new Response(PAGE,{headers:{"content-type":"text/html; charset=utf-8","x-content-type-options":"nosniff"}});
     if((request.method==="GET"||request.method==="HEAD")&&path==="/favicon.svg")return new Response(request.method==="HEAD"?null:FAVICON,{headers:{"content-type":"image/svg+xml","cache-control":"public, max-age=86400","x-content-type-options":"nosniff"}});
     if(request.method==="GET"&&path==="/admin")return await isAdmin(request,env)?new Response(ADMIN_PAGE,{headers:{"content-type":"text/html; charset=utf-8","cache-control":"no-store","x-content-type-options":"nosniff"}}):json({error:"Editor sign-in is required."},401);
