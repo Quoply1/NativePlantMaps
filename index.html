@@ -24,7 +24,7 @@
   <style>
     .explore-ecoregions{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;font-weight:700;color:#254c3c;text-underline-offset:3px}
 
-    :root{--site-font:Roboto,var(--site-font);--forest:#183e35;--pine:#285b4b;--moss:#66836a;--lime:#dbe5be;--paper:#e8efe5;--white:#fbfcf8;--ink:#203b30;--muted:#66766d;--line:#b8c9b3;--gold:#d99537;--red:#a8563e;--shadow:0 8px 26px rgba(26,54,44,.09);--map-panel:#dce8d8}
+    :root{--site-font:Roboto,system-ui,sans-serif;--forest:#183e35;--pine:#285b4b;--moss:#66836a;--lime:#dbe5be;--paper:#e8efe5;--white:#fbfcf8;--ink:#203b30;--muted:#66766d;--line:#b8c9b3;--gold:#d99537;--red:#a8563e;--shadow:0 8px 26px rgba(26,54,44,.09);--map-panel:#dce8d8}
     *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 var(--site-font)}button,input,textarea{font:inherit}a{color:#28614e}a:hover{color:#173d34}
     .topline{height:7px;background:linear-gradient(90deg,#426b52 0 26%,#b7c893 26% 48%,#d79d52 48% 62%,#426b52 62%)}
     header{background:var(--forest);color:#f9f7ef;padding:25px max(28px,calc((100vw - 1480px)/2)) 22px;position:relative;overflow:hidden}
@@ -43,7 +43,7 @@
     @media(max-width:520px){.headnav{gap:10px}.headnav :is(a,.nav-suggest){font-size:11px}.formgrid{grid-template-columns:1fr}.formfield.full{grid-column:auto}.toolactions{flex-wrap:wrap}.datepill{display:none}.hero{margin-top:29px}.hero p{font-size:14px}.summary{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}.mapbox{height:360px}.mapkey{margin-top:5px}.panelhead{display:block}.mapkey{gap:7px}.filters{gap:6px}.filter{padding:7px 9px;font-size:11px}.toolactions{gap:6px}.export{padding:0 9px}}
     /* Field-atlas visual system */
     :root{--forest:#183e35;--pine:#285b4b;--moss:#66836a;--lime:#dbe5be;--paper:#e8efe5;--white:#fbfcf8;--ink:#203b30;--muted:#66766d;--line:#b8c9b3;--gold:#d99537;--red:#a8563e;--shadow:0 8px 26px rgba(26,54,44,.09);--map-panel:#dce8d8}
-    body{background-color:var(--paper);background-image:radial-gradient(#75816b17 .6px,transparent .6px);background-size:8px 8px;color:#252c27;font-family:Arial,Helvetica,sans-serif}
+    body{background-color:var(--paper);color:#252c27;font-family:var(--site-font)}
     .topline{height:5px;background:#b8713d}
     header{padding:20px max(32px,calc((100vw - 1520px)/2)) 34px;background:#203a31;isolation:isolate}
     header:after{content:none}
